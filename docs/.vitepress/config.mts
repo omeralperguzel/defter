@@ -1,0 +1,137 @@
+import { defineConfig } from 'vitepress'
+import { writeLegacyRedirects } from './redirects.mts'
+
+const programs = '/programlar/'
+const tedu = { text: 'TEDÜ Bilgisayar Mühendisliği', link: programs + 'tedu-cmpe-ug/' }
+const hacettepe = { text: 'Hacettepe Bilgisayar Mühendisliği', link: programs + 'hu-ceng-grad/' }
+const cmp634 = hacettepe.link + 'cmp634/'
+const chip = '/cip-tasarimi/'
+const glossary = '/sozluk/'
+
+function courseLinks(directory: string, codes: string[]) {
+  return codes.map((code) => ({
+    text: code,
+    link: directory + code.replace(' ', '').toLowerCase() + '/',
+  }))
+}
+
+export default defineConfig({
+  lang: 'tr',
+  title: 'Defter',
+  description: 'Üniversite ders notları ve çip tasarımı için Türkçe teknik wiki.',
+  base: '/defter/',
+  markdown: { math: true },
+  buildEnd: writeLegacyRedirects,
+  themeConfig: {
+    nav: [
+      { text: 'Programlar', link: programs, activeMatch: '^/programlar/' },
+      { text: 'Çip Tasarımı Eğitimi', link: chip },
+      { text: 'Sözlük', link: glossary },
+    ],
+    sidebar: {
+      [programs]: [
+        { text: 'Programlar', link: programs },
+        {
+          text: 'Lisans',
+          items: [
+            tedu,
+            { text: 'Grafik Tasarımı', link: programs + 'gra-ug/' },
+            { text: 'Siyaset Bilimi ve Uluslararası İlişkiler', link: programs + 'psir-ug/' },
+          ],
+        },
+        { text: 'Lisansüstü', items: [hacettepe] },
+      ],
+      [tedu.link]: [
+        { text: 'Programlar', link: programs },
+        {
+          ...tedu,
+          items: courseLinks(tedu.link, [
+            'CMPE 113', 'CMPE 114', 'CMPE 223', 'CMPE 224', 'CMPE 232',
+            'CMPE 252', 'CMPE 327', 'CMPE 361', 'CMPE 382', 'CMPE 421',
+            'CMPE 453', 'CMPE 472', 'SENG 214',
+          ]),
+        },
+      ],
+      [hacettepe.link]: [
+        { text: 'Programlar', link: programs },
+        {
+          ...hacettepe,
+          items: [
+            {
+              text: 'CMP634',
+              link: cmp634,
+              collapsed: false,
+              items: [
+                { text: 'Önbellek Mimarisi ve Adres Bitleri', link: cmp634 + 'onbellek-mimarisi-ve-adres-bitleri' },
+                { text: 'Cache Performansı ve AMAT', link: cmp634 + 'cache-performansi-ve-amat' },
+                { text: 'Sanal Bellek ve TLB', link: cmp634 + 'sanal-bellek-ve-tlb' },
+                { text: 'MIPS Adresleme ve Bellek Erişimi', link: cmp634 + 'mips-adresleme-ve-bellek-erisimi' },
+                { text: 'Komut Boru Hattı ve Tehlikeler', link: cmp634 + 'komut-boru-hatti-ve-tehlikeler' },
+              ],
+            },
+            ...courseLinks(hacettepe.link, ['CMP642', 'CMP674', 'CMP712', 'CMP720', 'CMP741', 'CMP784']),
+          ],
+        },
+      ],
+      [chip]: [
+        {
+          text: 'Çip Tasarımı Eğitimi',
+          link: chip,
+          items: [
+            { text: 'Sayısal tasarım temelleri', link: chip + '#sayisal-tasarim' },
+            { text: 'HDL ve RTL tasarımı', link: chip + '#hdl-ve-rtl' },
+            { text: 'Simülasyon ve doğrulama', link: chip + '#simulasyon-ve-dogrulama' },
+            { text: 'Sentez ve zamanlama analizi', link: chip + '#sentez-ve-zamanlama' },
+            { text: 'Fiziksel tasarım ve RTL’den GDSII’ye akış', link: chip + '#fiziksel-tasarim' },
+          ],
+        },
+      ],
+      [glossary]: [
+        {
+          text: 'Sözlük',
+          link: glossary,
+          items: [
+            { text: 'Önbellek ve performans', link: glossary + '#onbellek-ve-performans' },
+            { text: 'Sanal bellek', link: glossary + '#sanal-bellek' },
+            { text: 'Sayısal tasarım', link: glossary + '#sayisal-tasarim' },
+          ],
+        },
+      ],
+    },
+    outline: { level: [2, 3], label: 'Bu sayfada' },
+    search: {
+      provider: 'local',
+      options: {
+        locales: {
+          root: {
+            translations: {
+              button: { buttonText: 'Ara', buttonAriaLabel: 'Defter’de ara' },
+              modal: {
+                displayDetails: 'Ayrıntıları göster',
+                resetButtonTitle: 'Aramayı temizle',
+                backButtonTitle: 'Aramayı kapat',
+                noResultsText: 'Sonuç bulunamadı',
+                footer: {
+                  selectText: 'seç',
+                  selectKeyAriaLabel: 'Enter',
+                  navigateText: 'gezin',
+                  navigateUpKeyAriaLabel: 'Yukarı ok',
+                  navigateDownKeyAriaLabel: 'Aşağı ok',
+                  closeText: 'kapat',
+                  closeKeyAriaLabel: 'Esc',
+                },
+              },
+            },
+          },
+        },
+      },
+    },
+    docFooter: { prev: 'Önceki sayfa', next: 'Sonraki sayfa' },
+    darkModeSwitchLabel: 'Görünüm',
+    lightModeSwitchTitle: 'Açık temaya geç',
+    darkModeSwitchTitle: 'Koyu temaya geç',
+    sidebarMenuLabel: 'Menü',
+    returnToTopLabel: 'Başa dön',
+    skipToContentLabel: 'İçeriğe geç',
+  },
+})

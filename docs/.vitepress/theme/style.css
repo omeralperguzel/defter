@@ -1,0 +1,24 @@
+@font-face {
+  font-family: 'Playwrite AU SA';
+  src: url('/fonts/playwrite-au-sa/playwrite-au-sa-regular.ttf') format('truetype');
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+.VPNavBarTitle .title > span,
+.VPHero .heading .name {
+  font-family: 'Playwrite AU SA', var(--vp-font-family-base);
+  font-weight: 400;
+  font-synthesis: none;
+}
+
+.VPNavBarTitle .title > span {
+  font-size: 1.25rem;
+}
+
+.VPHero .heading .name {
+  margin-bottom: 0.15em;
+  line-height: 1.5;
+  letter-spacing: normal;
+}
