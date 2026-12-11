@@ -22,6 +22,13 @@
 
 | Terim | Anlamı |
 | --- | --- |
-| [HDL](/cip-tasarimi/#hdl-ve-rtl) | *Hardware Description Language*, sayısal donanımı tanımlamak için kullanılan dil. |
-| [RTL](/cip-tasarimi/#hdl-ve-rtl) | *Register-Transfer Level*, yazmaçlar arasındaki veri akışını ve bu akışı yöneten mantığı ifade eden tasarım düzeyi. |
-| [GDSII](/cip-tasarimi/#fiziksel-tasarim) | Tümleşik devrenin fiziksel yerleşim geometrisini saklamak ve aktarmak için kullanılan dosya biçimi. |
+| [HDL](/egitimler/cip-tasarimi/#hdl-ve-rtl) | *Hardware Description Language*, sayısal donanımı tanımlamak için kullanılan dil. |
+| [RTL](/egitimler/cip-tasarimi/#hdl-ve-rtl) | *Register-Transfer Level*, yazmaçlar arasındaki veri akışını ve bu akışı yöneten mantığı ifade eden tasarım düzeyi. |
+| [GDSII](/egitimler/cip-tasarimi/#fiziksel-tasarim) | Tümleşik devrenin fiziksel yerleşim geometrisini saklamak ve aktarmak için kullanılan dosya biçimi. |
+
+## Transkriptomik {#transkriptomik}
+
+| Terim | Anlamı |
+| --- | --- |
+| [Sayım matrisi (count matrix)](/arastirma/tek-hucre-ve-mekansal-transkriptomik/fare-beyni-orneginden-anndata-ya#temel-kavramlar) | Bu tek hücre örneğinde her hücre ve gen çifti için ölçülen sayımı içeren tablo. |
+| [AnnData](/arastirma/tek-hucre-ve-mekansal-transkriptomik/fare-beyni-orneginden-anndata-ya#anndata-yerlesimi) | Gözlem × değişken matrisini, satır ve sütunlara hizalanmış açıklamalarla birlikte saklayan veri yapısı. |

@@ -17,13 +17,19 @@ export async function writeLegacyRedirects({ pages, outDir, site }: SiteConfig) 
       const legacyPath = pageFile === 'index.html'
         ? former + '/index.html'
         : former + '/' + department + '/' + pageFile
-      const target = encodeURI((site.base + programRoot + pageFile).replace(/\/index\.html$/, '/'))
-      const output = join(outDir, legacyPath)
-
-      await mkdir(dirname(output), { recursive: true })
-      await writeFile(output, redirectHtml(target), { flag: 'wx' })
+      await writeRedirect(outDir, legacyPath, site.base + programRoot + pageFile)
     }))
   }
+
+  await writeRedirect(outDir, 'cip-tasarimi/index.html', site.base + 'egitimler/cip-tasarimi/')
+}
+
+async function writeRedirect(outDir: string, legacyPath: string, destination: string) {
+  const target = encodeURI(destination.replace(/\/index\.html$/, '/'))
+  const output = join(outDir, legacyPath)
+
+  await mkdir(dirname(output), { recursive: true })
+  await writeFile(output, redirectHtml(target), { flag: 'wx' })
 }
 
 function redirectHtml(target: string) {
