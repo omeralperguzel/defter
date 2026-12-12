@@ -5,6 +5,7 @@ const programs = '/programlar/'
 const tedu = { text: 'TEDÜ Bilgisayar Mühendisliği', link: programs + 'tedu-cmpe-ug/' }
 const hacettepe = { text: 'Hacettepe Bilgisayar Mühendisliği', link: programs + 'hu-ceng-grad/' }
 const cmp634 = hacettepe.link + 'cmp634/'
+const cmp716 = hacettepe.link + 'cmp716/'
 const trainings = '/egitimler/'
 const chip = trainings + 'cip-tasarimi/'
 const research = '/arastirma/'
@@ -78,7 +79,20 @@ export default defineConfig({
                 { text: 'Komut Boru Hattı ve Tehlikeler', link: cmp634 + 'komut-boru-hatti-ve-tehlikeler' },
               ],
             },
-            ...courseLinks(hacettepe.link, ['CMP642', 'CMP674', 'CMP712', 'CMP720', 'CMP741', 'CMP784']),
+            ...courseLinks(hacettepe.link, ['CMP642', 'CMP674', 'CMP712']),
+            {
+              text: 'CMP716',
+              link: cmp716,
+              collapsed: false,
+              items: [
+                { text: 'Evrimsel hesaplamaya giriş', link: cmp716 + 'evrimsel-hesaplamaya-giris' },
+                { text: 'Genetik algoritmalar ve problem gösterimi', link: cmp716 + 'genetik-algoritmalar-ve-problem-gosterimi' },
+                { text: 'Karmaşıklık sınıfları ve CLIQUE', link: cmp716 + 'karmasiklik-siniflari-ve-clique' },
+                { text: 'Genetik programlama: ağaçlar ve işleçler', link: cmp716 + 'genetik-programlama-agaclar-ve-islecler' },
+                { text: 'Genetik programlama: türler ve ağaç büyümesi', link: cmp716 + 'genetik-programlama-turler-ve-agac-buyumesi' },
+              ],
+            },
+            ...courseLinks(hacettepe.link, ['CMP720', 'CMP741', 'CMP784']),
           ],
         },
       ],
@@ -115,6 +129,7 @@ export default defineConfig({
             { text: 'Sanal bellek', link: glossary + '#sanal-bellek' },
             { text: 'Sayısal tasarım', link: glossary + '#sayisal-tasarim' },
             { text: 'Transkriptomik', link: glossary + '#transkriptomik' },
+            { text: 'Evrimsel hesaplama', link: glossary + '#evrimsel-hesaplama' },
           ],
         },
       ],

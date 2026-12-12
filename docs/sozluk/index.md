@@ -32,3 +32,14 @@
 | --- | --- |
 | [Sayım matrisi (count matrix)](/arastirma/tek-hucre-ve-mekansal-transkriptomik/fare-beyni-orneginden-anndata-ya#temel-kavramlar) | Bu tek hücre örneğinde her hücre ve gen çifti için ölçülen sayımı içeren tablo. |
 | [AnnData](/arastirma/tek-hucre-ve-mekansal-transkriptomik/fare-beyni-orneginden-anndata-ya#anndata-yerlesimi) | Gözlem × değişken matrisini, satır ve sütunlara hizalanmış açıklamalarla birlikte saklayan veri yapısı. |
+
+## Evrimsel hesaplama {#evrimsel-hesaplama}
+
+| Terim | Anlamı |
+| --- | --- |
+| [Popülasyon (population)](/programlar/hu-ceng-grad/cmp716/evrimsel-hesaplamaya-giris#temel-kavramlar) | Bir kuşakta değerlendirilen çözüm adayları topluluğu. |
+| [Uygunluk (fitness)](/programlar/hu-ceng-grad/cmp716/evrimsel-hesaplamaya-giris#temel-kavramlar) | Bir adayın hedefe göre ölçülen kalitesi. |
+| [Genetik algoritma (genetic algorithm)](/programlar/hu-ceng-grad/cmp716/genetik-algoritmalar-ve-problem-gosterimi) | Kodlanmış adayları seçilim ve çeşitlilik işleçleriyle geliştiren evrimsel yöntem. |
+| [Tam çizge (clique)](/programlar/hu-ceng-grad/cmp716/karmasiklik-siniflari-ve-clique) | Seçilen her iki düğümü arasında kenar bulunan çizge alt kümesi. |
+| [Genetik programlama (genetic programming)](/programlar/hu-ceng-grad/cmp716/genetik-programlama-agaclar-ve-islecler) | Aday çözümü program olarak temsil eden evrimsel yöntem. |
+| [Gereksiz büyüme (bloat)](/programlar/hu-ceng-grad/cmp716/genetik-programlama-turler-ve-agac-buyumesi) | Program boyutunun kayda değer kalite artışı olmadan büyümesi. |

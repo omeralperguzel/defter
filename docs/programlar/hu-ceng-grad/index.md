@@ -12,6 +12,7 @@ Lisansüstü
 | [CMP642](./cmp642/) | İşletim Sistemleri Teorisi | Not eklenecek |
 | [CMP674](./cmp674/) | GPU ile Koşut Hesaplama | Not eklenecek |
 | [CMP712](./cmp712/) | Makine Öğrenmesi | Not eklenecek |
+| [CMP716](./cmp716/) | Evrimsel Hesaplama | Notlar var |
 | [CMP720](./cmp720/) | Adanmış Sistem Tasarımı | Not eklenecek |
 | [CMP741](./cmp741/) | İleri Algoritma Çözümleme I | Not eklenecek |
 | [CMP784](./cmp784/) | Derin Öğrenme | Not eklenecek |
