@@ -1,6 +1,6 @@
 # Düzenli ifadeler ve metin normalleştirme
 
-Bu sayfa `lec02-1-BasicTextProcessing.pdf` sunumunun 1–36. sayfalarını aynı sırayla anlatır. Sunumun kalanı [alt sözcük sözcükleme ve BPE](./02-1b-alt-sozcuk-sozcukleme-ve-bpe) sayfasındadır.
+Bu sayfa `lec02-1-BasicTextProcessing.pdf` sunumunun 1–36. sayfalarını aynı sırayla anlatır. Sunumun kalanı [alt sözcük sözcükleme ve BPE](./02-1b-alt-sozcuk-sozcukleme-ve-bpe.md) sayfasındadır.
 
 ## Düzenli ifadeler {#duzenli-ifadeler}
 
@@ -299,6 +299,6 @@ Birden çok biçim tek biçime indirgenir: `USA` ve `US` gibi. Bilgi erişiminde
 
 ## İlgili konular
 
-- [Doğal dil işlemeye giriş](./01-dogal-dil-islemeye-giris)
-- [Alt sözcük sözcükleme ve BPE](./02-1b-alt-sozcuk-sozcukleme-ve-bpe)
-- [CMP711 ders dizini](./)
+- [Doğal dil işlemeye giriş](./01-dogal-dil-islemeye-giris.md)
+- [Alt sözcük sözcükleme ve BPE](./02-1b-alt-sozcuk-sozcukleme-ve-bpe.md)
+- [CMP711 ders dizini](./index.md)

@@ -269,7 +269,7 @@ Cümle kabul edilir.
 **Hayır.** Tarayıcı yalnızca noktadan sonra **beklenen** sözcük türlerini tarar. 0 konumunda beklenenler Det, ProperNoun, Aux ve Verb'dür, Noun beklenmez. Yukarıdan aşağıya tahmin, gereksiz okumayı böyle eler.
 :::
 
-**Genel belirsizlik** (s. 61): Dilbilgisi `S → Verb` ve `S → Noun` ise "book" için Chart[1]'de iki tamamlanmış S bulunur: `S → Verb •` ve `S → Noun •`. Earley ikisini de saklar, **hangisinin doğru olduğunu söylemez**. Seçim için [olasılıksal modeller](./13-2-istatistiksel-ayristirma) gerekir.
+**Genel belirsizlik** (s. 61): Dilbilgisi `S → Verb` ve `S → Noun` ise "book" için Chart[1]'de iki tamamlanmış S bulunur: `S → Verb •` ve `S → Noun •`. Earley ikisini de saklar, **hangisinin doğru olduğunu söylemez**. Seçim için [olasılıksal modeller](./13-2-istatistiksel-ayristirma.md) gerekir.
 
 ## Özet {#ozet}
 
@@ -286,6 +286,6 @@ Cümle kabul edilir.
 
 ## İlgili konular
 
-- [İstatistiksel ayrıştırma](./13-2-istatistiksel-ayristirma)
-- [Sözcük türü etiketleme](./04-2-sozcuk-turu-etiketleme)
-- [CMP711 ders dizini](./)
+- [İstatistiksel ayrıştırma](./13-2-istatistiksel-ayristirma.md)
+- [Sözcük türü etiketleme](./04-2-sozcuk-turu-etiketleme.md)
+- [CMP711 ders dizini](./index.md)

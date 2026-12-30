@@ -1,8 +1,8 @@
 # Yapay sinir ağları
 
-Bu sayfa `lec08-NN_NeuralLanguageModels.pdf` sunumunun 1–55. sayfalarını aynı sırayla anlatır. Devamı [İleri beslemeli sinirsel dil modeli](./08b-ileri-beslemeli-sinirsel-dil-modeli) sayfasındadır.
+Bu sayfa `lec08-NN_NeuralLanguageModels.pdf` sunumunun 1–55. sayfalarını aynı sırayla anlatır. Devamı [İleri beslemeli sinirsel dil modeli](./08b-ileri-beslemeli-sinirsel-dil-modeli.md) sayfasındadır.
 
-**Yapay sinir ağı** (*neural network*), küçük hesaplama birimlerinden oluşan bir ağdır. Matematiği [lojistik regresyonla](./06-lojistik-regresyon) büyük ölçüde ortaktır ama daha güçlüdür. Çok katmanlı ağların kullanımına **derin öğrenme** (*deep learning*) denir (s. 3).
+**Yapay sinir ağı** (*neural network*), küçük hesaplama birimlerinden oluşan bir ağdır. Matematiği [lojistik regresyonla](./06-lojistik-regresyon.md) büyük ölçüde ortaktır ama daha güçlüdür. Çok katmanlı ağların kullanımına **derin öğrenme** (*deep learning*) denir (s. 3).
 
 ## Birimler {#birimler}
 
@@ -88,7 +88,7 @@ Gizli katman (0,1) ile (1,0) noktalarını aynı yere taşır ve problemi ayrıl
 
 ## İleri beslemeli ağlar {#ileri-beslemeli}
 
-**İleri beslemeli ağda** (*feedforward network*) döngü yoktur, her katman çıktısını bir sonrakine verir. Katmanlar **tam bağlantılıdır** (*fully connected*) (s. 16). Döngülü ağlar [RNN](./09a-tekrarlayan-sinir-aglari) sayfasındadır.
+**İleri beslemeli ağda** (*feedforward network*) döngü yoktur, her katman çıktısını bir sonrakine verir. Katmanlar **tam bağlantılıdır** (*fully connected*) (s. 16). Döngülü ağlar [RNN](./09a-tekrarlayan-sinir-aglari.md) sayfasındadır.
 
 ![Girdi, gizli ve çıktı katmanları](./gorseller/08-04-ileri-beslemeli-ag.svg)
 
@@ -152,7 +152,7 @@ Ortalama: $[3/3;3/3]=[\mathbf1;\mathbf1]$. En büyük: $[\mathbf4;\mathbf2]$.
 
 ## Eğitim {#egitim}
 
-Kayıp yine [çapraz entropidir](./06-lojistik-regresyon#capraz-entropi), eniyileme gradyan inişiyle yapılır (s. 32). Zorluk şudur: Kayıp ağın **sonunda** hesaplanır, ama ilk katmandaki ağırlıkların da türevi gerekir. Çözüm **hatanın geri yayılımıdır** (*error backpropagation*) (s. 33, 39).
+Kayıp yine [çapraz entropidir](./06-lojistik-regresyon.md#capraz-entropi), eniyileme gradyan inişiyle yapılır (s. 32). Zorluk şudur: Kayıp ağın **sonunda** hesaplanır, ama ilk katmandaki ağırlıkların da türevi gerekir. Çözüm **hatanın geri yayılımıdır** (*error backpropagation*) (s. 33, 39).
 
 Her $(x,y)$ örneği için (s. 34–36):
 
@@ -252,6 +252,6 @@ $z^{[1]}_1$ negatif olsaydı birinci gizli birimin bütün gradyanları 0 olurdu
 
 ## İlgili konular
 
-- [Lojistik regresyon](./06-lojistik-regresyon)
-- [İleri beslemeli sinirsel dil modeli](./08b-ileri-beslemeli-sinirsel-dil-modeli)
-- [CMP711 ders dizini](./)
+- [Lojistik regresyon](./06-lojistik-regresyon.md)
+- [İleri beslemeli sinirsel dil modeli](./08b-ileri-beslemeli-sinirsel-dil-modeli.md)
+- [CMP711 ders dizini](./index.md)

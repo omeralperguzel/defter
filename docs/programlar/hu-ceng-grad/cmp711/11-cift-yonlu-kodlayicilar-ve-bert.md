@@ -15,7 +15,7 @@ Bu sayfa `lec11-BidirectionalTransformerEncoders.pdf` sunumunu aynı sırayla an
 
 Amaç metin üretmek değil, her belirteç için yararlı **bağlamsal gösterim** hesaplamaktır. Bu yüzden Transformer'ın yalnızca **kodlayıcı** tarafı kullanılır (s. 4–5).
 
-Mimari [Transformer](./10a-transformer-mimarisi) ile aynıdır, tek fark **maskeleme olmamasıdır** (s. 6): Softmax bütün $j=1,\dots,n$ konumlarını kapsar.
+Mimari [Transformer](./10a-transformer-mimarisi.md) ile aynıdır, tek fark **maskeleme olmamasıdır** (s. 6): Softmax bütün $j=1,\dots,n$ konumlarını kapsar.
 
 $$
 \text{SelfAttention}(Q,K,V)=\text{softmax}\left(\frac{QK^\top}{\sqrt{d_k}}\right)V
@@ -155,6 +155,6 @@ Görev için uygun modeli seç: (a) Öykü yazma (b) İki cümle çelişiyor mu?
 
 ## İlgili konular
 
-- [Transformer mimarisi](./10a-transformer-mimarisi)
-- [Sözcük türü etiketleme](./04-2-sozcuk-turu-etiketleme)
-- [CMP711 ders dizini](./)
+- [Transformer mimarisi](./10a-transformer-mimarisi.md)
+- [Sözcük türü etiketleme](./04-2-sozcuk-turu-etiketleme.md)
+- [CMP711 ders dizini](./index.md)

@@ -169,7 +169,7 @@ $$
 v_1(s)=\pi_s\,b_s(o_1),\qquad v_t(s)=\max_{s'}\;v_{t-1}(s')\,a_{s',s}\,b_s(o_t)
 $$
 
-Her hücrede en iyi önceki durum **geri işaretçi** (*backpointer*) olarak saklanır. Son sütundaki en büyük değerden başlanıp işaretçiler geriye izlenir. [Düzenleme uzaklığındaki](./02-2-en-kucuk-duzenleme-uzakligi#geri-izleme) geri izlemeyle aynı düşüncedir.
+Her hücrede en iyi önceki durum **geri işaretçi** (*backpointer*) olarak saklanır. Son sütundaki en büyük değerden başlanıp işaretçiler geriye izlenir. [Düzenleme uzaklığındaki](./02-2-en-kucuk-duzenleme-uzakligi.md#geri-izleme) geri izlemeyle aynı düşüncedir.
 
 ::: tip Örnek 4 — Soru
 "Janet will back the bill" cümlesini aşağıdaki olasılıklarla etiketle (s. 40–53).
@@ -287,6 +287,6 @@ Zengin çekimli dillerde durum, kişi gibi bilgiler sözcüğün içindedir. Eti
 
 ## İlgili konular
 
-- [N-gram dil modelleri](./03a-n-gram-dil-modelleri)
-- [Doğal dil işlemeye giriş](./01-dogal-dil-islemeye-giris#pos-etiketleme)
-- [CMP711 ders dizini](./)
+- [N-gram dil modelleri](./03a-n-gram-dil-modelleri.md)
+- [Doğal dil işlemeye giriş](./01-dogal-dil-islemeye-giris.md#pos-etiketleme)
+- [CMP711 ders dizini](./index.md)

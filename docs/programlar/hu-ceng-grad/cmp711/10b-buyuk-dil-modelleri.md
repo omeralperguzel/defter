@@ -1,6 +1,6 @@
 # Büyük dil modelleri
 
-Bu sayfa `lec10-Transformers_LLMs.pdf` sunumunun 25–41. sayfalarını aynı sırayla anlatır. Öncesi [Transformer mimarisi](./10a-transformer-mimarisi) sayfasındadır.
+Bu sayfa `lec10-Transformers_LLMs.pdf` sunumunun 25–41. sayfalarını aynı sırayla anlatır. Öncesi [Transformer mimarisi](./10a-transformer-mimarisi.md) sayfasındadır.
 
 ## Görevleri sözcük tahminine çevirme {#sozcuk-tahmini}
 
@@ -65,7 +65,7 @@ Dağılım 0,20; 0,18; 0,16; 0,14; 0,12; 0,11; 0,09 ise $k=3$ ve $p=0{,}8$ ne tu
 
 ## Eğitim {#egitim}
 
-Eğitim [RNN dil modelindeki](./09a-tekrarlayan-sinir-aglari#egitim) gibidir: **kendi kendine gözetim**, çapraz entropi ve **öğretmen zorlaması** (s. 35). Dizinin kaybı, konumların ortalamasıdır (s. 36):
+Eğitim [RNN dil modelindeki](./09a-tekrarlayan-sinir-aglari.md#egitim) gibidir: **kendi kendine gözetim**, çapraz entropi ve **öğretmen zorlaması** (s. 35). Dizinin kaybı, konumların ortalamasıdır (s. 36):
 
 $$
 L=-\frac1T\sum_{t=1}^{T}\log\hat y_t[w_{t+1}]
@@ -132,6 +132,6 @@ Açgözlü çözme kullanmak halüsinasyonu ortadan kaldırır mı?
 
 ## İlgili konular
 
-- [Transformer mimarisi](./10a-transformer-mimarisi)
-- [N-gram dil modelleri](./03a-n-gram-dil-modelleri)
-- [CMP711 ders dizini](./)
+- [Transformer mimarisi](./10a-transformer-mimarisi.md)
+- [N-gram dil modelleri](./03a-n-gram-dil-modelleri.md)
+- [CMP711 ders dizini](./index.md)

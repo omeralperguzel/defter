@@ -216,5 +216,5 @@ Her satır yalnızca bir önceki satıra bağlıdır. İki satır saklamak yeter
 
 ## İlgili konular
 
-- [Alt sözcük sözcükleme ve BPE](./02-1b-alt-sozcuk-sozcukleme-ve-bpe)
-- [CMP711 ders dizini](./)
+- [Alt sözcük sözcükleme ve BPE](./02-1b-alt-sozcuk-sozcukleme-ve-bpe.md)
+- [CMP711 ders dizini](./index.md)

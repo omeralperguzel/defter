@@ -92,7 +92,7 @@ Bütün çekimli biçimleri sözlüğe yazmak çözüm değildir. Sayıları ço
 
 ![Düzenli ve düzensiz adları ayıran sonlu durum otomatı](./gorseller/12-01-ingilizce-ad-cekimi.svg)
 
-Kaynak: s. 12. Bu [sonlu durum otomatı](./02-1a-duzenli-ifadeler-ve-metin-normallestirme) sözlükle birleştirilince yalnızca **evet/hayır** der, çözüm vermez. Üstelik yanlış `foxs` sözcüğünü kabul eder, çünkü yazım kuralı yoktur (s. 13).
+Kaynak: s. 12. Bu [sonlu durum otomatı](./02-1a-duzenli-ifadeler-ve-metin-normallestirme.md) sözlükle birleştirilince yalnızca **evet/hayır** der, çözüm vermez. Üstelik yanlış `foxs` sözcüğünü kabul eder, çünkü yazım kuralı yoktur (s. 13).
 
 ::: tip Alıştırma 2 — Soru
 Bu otomat şunlardan hangilerini kabul eder: `cats`, `gooses`, `mice`, `mices`, `foxs`, `foxes`?
@@ -243,7 +243,7 @@ Sunumdaki kural listesi bir kesittir. `D` ve kaynaştırma satırları orada aç
 - `kitap+Noun+A3sg+P3sg+Nom`: "Onun **kitabı** kalın."
 - `kitap+Noun+A3sg+Pnon+Acc`: "**Kitabı** okudum."
 
-`sH` ve `yH` eklerinin kaynaştırma ünsüzü p'den sonra düşer, ikisi de `ı` olur. Kökün p'si ünlüden önce **b**'ye yumuşar. Doğru çözümü seçmek için [bağlam](./04-2-sozcuk-turu-etiketleme#diger-diller) gerekir.
+`sH` ve `yH` eklerinin kaynaştırma ünsüzü p'den sonra düşer, ikisi de `ı` olur. Kökün p'si ünlüden önce **b**'ye yumuşar. Doğru çözümü seçmek için [bağlam](./04-2-sozcuk-turu-etiketleme.md#diger-diller) gerekir.
 :::
 
 ::: tip Alıştırma 6 — Soru
@@ -272,6 +272,6 @@ Sunumdaki kural listesi bir kesittir. `D` ve kaynaştırma satırları orada aç
 
 ## İlgili konular
 
-- [Düzenli ifadeler ve metin normalleştirme](./02-1a-duzenli-ifadeler-ve-metin-normallestirme)
-- [Alt sözcük sözcükleme ve BPE](./02-1b-alt-sozcuk-sozcukleme-ve-bpe)
-- [CMP711 ders dizini](./)
+- [Düzenli ifadeler ve metin normalleştirme](./02-1a-duzenli-ifadeler-ve-metin-normallestirme.md)
+- [Alt sözcük sözcükleme ve BPE](./02-1b-alt-sozcuk-sozcukleme-ve-bpe.md)
+- [CMP711 ders dizini](./index.md)

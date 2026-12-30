@@ -1,8 +1,8 @@
 # Tekrarlayan sinir ağları
 
-Bu sayfa `lec09-RNNs_LSTMs.pdf` sunumunun 1–27. sayfalarını aynı sırayla anlatır. Devamı [LSTM, kodlayıcı-çözücü ve dikkat](./09b-lstm-ve-kodlayici-cozucu) sayfasındadır.
+Bu sayfa `lec09-RNNs_LSTMs.pdf` sunumunun 1–27. sayfalarını aynı sırayla anlatır. Devamı [LSTM, kodlayıcı-çözücü ve dikkat](./09b-lstm-ve-kodlayici-cozucu.md) sayfasındadır.
 
-Dil zaman içinde akan bir dizidir. HMM etiketleyici sözcükleri sırayla işler. [İleri beslemeli dil modeli](./08b-ileri-beslemeli-sinirsel-dil-modeli) ise zamanı sabit boylu, kayan bir pencereyle taklit eder (s. 3).
+Dil zaman içinde akan bir dizidir. HMM etiketleyici sözcükleri sırayla işler. [İleri beslemeli dil modeli](./08b-ileri-beslemeli-sinirsel-dil-modeli.md) ise zamanı sabit boylu, kayan bir pencereyle taklit eder (s. 3).
 
 ## Yalın RNN {#rnn}
 
@@ -98,7 +98,7 @@ $$
 L=-\tfrac13(\ln0{,}5+\ln0{,}2+\ln0{,}1)=\tfrac13(0{,}693+1{,}609+2{,}303)\approx\mathbf{1{,}535}
 $$
 
-Üçüncü adımın girdisi `ago` değil, doğru sözcük **`and`**'dir (öğretmen zorlaması). Bu kayıp $e^{1{,}535}\approx4{,}64$ [perplexity](./03a-n-gram-dil-modelleri) değerine karşılık gelir.
+Üçüncü adımın girdisi `ago` değil, doğru sözcük **`and`**'dir (öğretmen zorlaması). Bu kayıp $e^{1{,}535}\approx4{,}64$ [perplexity](./03a-n-gram-dil-modelleri.md) değerine karşılık gelir.
 :::
 
 ## RNN ile diğer görevler {#diger-gorevler}
@@ -155,6 +155,6 @@ Etiketlemede bütün cümle baştan bellidir, sağ bağlam belirsizliği çözme
 
 ## İlgili konular
 
-- [LSTM, kodlayıcı-çözücü ve dikkat](./09b-lstm-ve-kodlayici-cozucu)
-- [İleri beslemeli sinirsel dil modeli](./08b-ileri-beslemeli-sinirsel-dil-modeli)
-- [CMP711 ders dizini](./)
+- [LSTM, kodlayıcı-çözücü ve dikkat](./09b-lstm-ve-kodlayici-cozucu.md)
+- [İleri beslemeli sinirsel dil modeli](./08b-ileri-beslemeli-sinirsel-dil-modeli.md)
+- [CMP711 ders dizini](./index.md)

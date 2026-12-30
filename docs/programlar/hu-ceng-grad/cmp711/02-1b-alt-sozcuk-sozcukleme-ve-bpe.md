@@ -1,6 +1,6 @@
 # Alt sözcük sözcükleme ve BPE
 
-Bu sayfa `lec02-1-BasicTextProcessing.pdf` sunumunun 37–53. sayfalarını anlatır. Önceki bölüm: [Düzenli ifadeler ve metin normalleştirme](./02-1a-duzenli-ifadeler-ve-metin-normallestirme).
+Bu sayfa `lec02-1-BasicTextProcessing.pdf` sunumunun 37–53. sayfalarını anlatır. Önceki bölüm: [Düzenli ifadeler ve metin normalleştirme](./02-1a-duzenli-ifadeler-ve-metin-normallestirme.md).
 
 ## Neden alt sözcük? {#neden-alt-sozcuk}
 
@@ -173,6 +173,6 @@ Eğitim verisinin çoğu İngilizce olduğu için birleştirmelerin çoğu İngi
 
 ## İlgili konular
 
-- [Düzenli ifadeler ve metin normalleştirme](./02-1a-duzenli-ifadeler-ve-metin-normallestirme)
-- [En küçük düzenleme uzaklığı](./02-2-en-kucuk-duzenleme-uzakligi)
-- [CMP711 ders dizini](./)
+- [Düzenli ifadeler ve metin normalleştirme](./02-1a-duzenli-ifadeler-ve-metin-normallestirme.md)
+- [En küçük düzenleme uzaklığı](./02-2-en-kucuk-duzenleme-uzakligi.md)
+- [CMP711 ders dizini](./index.md)

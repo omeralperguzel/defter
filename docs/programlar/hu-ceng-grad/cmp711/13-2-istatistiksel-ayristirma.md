@@ -2,7 +2,7 @@
 
 Bu sayfa `lec13-2-StatisticalParsing.pdf` sunumunu aynı sırayla anlatır.
 
-**Sorun:** Bir cümlenin birden çok [ayrıştırması](./13-1-sozdizimsel-ayristirma) varsa doğru anlama karşılık gelen nasıl seçilir? Kurallara olasılık verilir ve en olası ağaç seçilir (s. 2).
+**Sorun:** Bir cümlenin birden çok [ayrıştırması](./13-1-sozdizimsel-ayristirma.md) varsa doğru anlama karşılık gelen nasıl seçilir? Kurallara olasılık verilir ve en olası ağaç seçilir (s. 2).
 
 ## Olasılıksal CFG {#pcfg}
 
@@ -208,6 +208,6 @@ Bu yalın bağımsızlık varsayımı "ate pizza with a fork" ile "ate pizza wit
 
 ## İlgili konular
 
-- [Sözdizimsel ayrıştırma](./13-1-sozdizimsel-ayristirma)
-- [Dil modellerinde düzleştirme](./03b-dil-modellerinde-duzlestirme)
-- [CMP711 ders dizini](./)
+- [Sözdizimsel ayrıştırma](./13-1-sozdizimsel-ayristirma.md)
+- [Dil modellerinde düzleştirme](./03b-dil-modellerinde-duzlestirme.md)
+- [CMP711 ders dizini](./index.md)

@@ -1,10 +1,10 @@
 # Transformer mimarisi
 
-Bu sayfa `lec10-Transformers_LLMs.pdf` sunumunun 1–24. sayfalarını aynı sırayla anlatır. Devamı [Büyük dil modelleri](./10b-buyuk-dil-modelleri) sayfasındadır.
+Bu sayfa `lec10-Transformers_LLMs.pdf` sunumunun 1–24. sayfalarını aynı sırayla anlatır. Devamı [Büyük dil modelleri](./10b-buyuk-dil-modelleri.md) sayfasındadır.
 
 ## Transformer nedir? {#transformer}
 
-**Transformer**, büyük dil modellerinin standart mimarisidir. Temelinde, RNN'lerdeki [dikkat](./09b-lstm-ve-kodlayici-cozucu#dikkat) düşüncesinden gelişen **öz-dikkat** (*self-attention*) vardır. Büyük metinlerden dil ve dünya bilgisi öğrenmeye **ön eğitim** (*pretraining*) denir (s. 3).
+**Transformer**, büyük dil modellerinin standart mimarisidir. Temelinde, RNN'lerdeki [dikkat](./09b-lstm-ve-kodlayici-cozucu.md#dikkat) düşüncesinden gelişen **öz-dikkat** (*self-attention*) vardır. Büyük metinlerden dil ve dünya bilgisi öğrenmeye **ön eğitim** (*pretraining*) denir (s. 3).
 
 | | LSTM | Transformer |
 | --- | --- | --- |
@@ -17,7 +17,7 @@ Kaynak: s. 4. Transformer blokları $n$ girdi vektörünü aynı uzunlukta $n$ �
 ## Öz-dikkat {#oz-dikkat}
 
 - **Nedensel** (*causal*, geriye bakan): Yalnızca önceki öğeler ve kendisi görülür. Dil modellerinde kullanılır.
-- **Çift yönlü** (*bidirectional*): Sonraki öğeler de görülür. [BERT](./11-cift-yonlu-kodlayicilar-ve-bert) böyledir.
+- **Çift yönlü** (*bidirectional*): Sonraki öğeler de görülür. [BERT](./11-cift-yonlu-kodlayicilar-ve-bert.md) böyledir.
 
 ![Nedensel ve çift yönlü öz-dikkatte üçüncü çıktının gördüğü girdiler](./gorseller/10-01-oz-dikkat-turleri.svg)
 
@@ -205,6 +205,6 @@ Olasılıklar: kedi 0,265; **köpek 0,721**; masa 0,013.
 
 ## İlgili konular
 
-- [LSTM, kodlayıcı-çözücü ve dikkat](./09b-lstm-ve-kodlayici-cozucu)
-- [Büyük dil modelleri](./10b-buyuk-dil-modelleri)
-- [CMP711 ders dizini](./)
+- [LSTM, kodlayıcı-çözücü ve dikkat](./09b-lstm-ve-kodlayici-cozucu.md)
+- [Büyük dil modelleri](./10b-buyuk-dil-modelleri.md)
+- [CMP711 ders dizini](./index.md)

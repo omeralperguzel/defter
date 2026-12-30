@@ -23,7 +23,7 @@ Bu sayfa `lec05-TextClassificationNaiveBayes.pdf` sunumunu aynı sırayla anlat�
 Olasılıksal sınıflandırıcılar sınıfın yanında olasılığını da verir. İki aileye ayrılırlar (s. 6):
 
 - **Üretici** (*generative*): Sınıfın veriyi nasıl ürettiğini modeller. Örnek: Naive Bayes.
-- **Ayırt edici** (*discriminative*): Sınıfları ayırmaya en çok yarayan özellikleri öğrenir. Örnek: [lojistik regresyon](./06-lojistik-regresyon).
+- **Ayırt edici** (*discriminative*): Sınıfları ayırmaya en çok yarayan özellikleri öğrenir. Örnek: [lojistik regresyon](./06-lojistik-regresyon.md).
 
 ## Naive Bayes sınıflandırıcısı {#naive-bayes}
 
@@ -70,7 +70,7 @@ $$
 
 - $N_c$: $c$ sınıfındaki belge sayısı, $N_{doc}$: toplam belge sayısı (s. 17).
 - $P(w_i\mid c)$ için $c$ sınıfındaki bütün belgeler tek metinde birleştirilir ve sayılır (s. 18–19).
-- Sıfır olasılıkları önlemek için **bir ekleme düzleştirmesi** kullanılır (s. 20). [Düzleştirme sayfasındaki](./03b-dil-modellerinde-duzlestirme) yöntemin aynısıdır.
+- Sıfır olasılıkları önlemek için **bir ekleme düzleştirmesi** kullanılır (s. 20). [Düzleştirme sayfasındaki](./03b-dil-modellerinde-duzlestirme.md) yöntemin aynısıdır.
 - $V$, **bütün** sınıflardaki sözcük tiplerinin birleşimidir.
 - **Bilinmeyen sözcükler** test belgesinden silinir. Bazı sistemler `the`, `a` gibi **etkisiz sözcükleri** (*stop words*) de atar (s. 21).
 
@@ -300,6 +300,6 @@ Sunumun metni bölmelerin her seferinde rastgele seçildiğini söyler. Şeklind
 
 ## İlgili konular
 
-- [Lojistik regresyon](./06-lojistik-regresyon)
-- [Dil modellerinde düzleştirme](./03b-dil-modellerinde-duzlestirme)
-- [CMP711 ders dizini](./)
+- [Lojistik regresyon](./06-lojistik-regresyon.md)
+- [Dil modellerinde düzleştirme](./03b-dil-modellerinde-duzlestirme.md)
+- [CMP711 ders dizini](./index.md)

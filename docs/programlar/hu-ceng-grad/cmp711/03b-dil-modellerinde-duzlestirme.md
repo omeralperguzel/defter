@@ -1,6 +1,6 @@
 # Dil modellerinde düzleştirme
 
-Bu sayfa `lec03-LanguageModels.pdf` sunumunun 41–58. sayfalarını anlatır. Önceki bölüm: [N-gram dil modelleri](./03a-n-gram-dil-modelleri).
+Bu sayfa `lec03-LanguageModels.pdf` sunumunun 41–58. sayfalarını anlatır. Önceki bölüm: [N-gram dil modelleri](./03a-n-gram-dil-modelleri.md).
 
 ## Bilinmeyen sözcükler {#bilinmeyen-sozcukler}
 
@@ -177,5 +177,5 @@ Google 1 trilyondan çok sözcükten N-gram sayımları çıkarmıştır. Bu öl
 
 ## İlgili konular
 
-- [N-gram dil modelleri](./03a-n-gram-dil-modelleri)
-- [CMP711 ders dizini](./)
+- [N-gram dil modelleri](./03a-n-gram-dil-modelleri.md)
+- [CMP711 ders dizini](./index.md)

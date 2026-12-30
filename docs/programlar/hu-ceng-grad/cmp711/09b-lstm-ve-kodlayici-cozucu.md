@@ -1,6 +1,6 @@
 # LSTM, kodlayıcı-çözücü ve dikkat
 
-Bu sayfa `lec09-RNNs_LSTMs.pdf` sunumunun 28–55. sayfalarını aynı sırayla anlatır. Öncesi [Tekrarlayan sinir ağları](./09a-tekrarlayan-sinir-aglari) sayfasındadır.
+Bu sayfa `lec09-RNNs_LSTMs.pdf` sunumunun 28–55. sayfalarını aynı sırayla anlatır. Öncesi [Tekrarlayan sinir ağları](./09a-tekrarlayan-sinir-aglari.md) sayfasındadır.
 
 ## RNN'in eksikleri {#rnn-eksikleri}
 
@@ -160,7 +160,7 @@ $h^e_3$ en uzun vektördür ama çözücü durumuna dik olduğu için en az ağ�
 - LSTM ayrı bir bağlam katmanı ve üç kapı kullanır: unut, ekle, çıkış.
 - Kodlayıcı-çözücü, farklı uzunluktaki dizileri eşler.
 - Dikkat, tek vektörlük darboğazı kaldırır: skor → softmax → ağırlıklı ortalama.
-- [Transformer](./10a-transformer-mimarisi) aynı düşünceyi dizinin kendi içine uygular.
+- [Transformer](./10a-transformer-mimarisi.md) aynı düşünceyi dizinin kendi içine uygular.
 
 ## Kaynaklar
 
@@ -169,6 +169,6 @@ $h^e_3$ en uzun vektördür ama çözücü durumuna dik olduğu için en az ağ�
 
 ## İlgili konular
 
-- [Tekrarlayan sinir ağları](./09a-tekrarlayan-sinir-aglari)
-- [Transformer mimarisi](./10a-transformer-mimarisi)
-- [CMP711 ders dizini](./)
+- [Tekrarlayan sinir ağları](./09a-tekrarlayan-sinir-aglari.md)
+- [Transformer mimarisi](./10a-transformer-mimarisi.md)
+- [CMP711 ders dizini](./index.md)

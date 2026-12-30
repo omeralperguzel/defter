@@ -1,6 +1,6 @@
 # N-gram dil modelleri
 
-Bu sayfa `lec03-LanguageModels.pdf` sunumunun 1–40. sayfalarını aynı sırayla anlatır. Kalanı [Dil modellerinde düzleştirme](./03b-dil-modellerinde-duzlestirme) sayfasındadır.
+Bu sayfa `lec03-LanguageModels.pdf` sunumunun 1–40. sayfalarını aynı sırayla anlatır. Kalanı [Dil modellerinde düzleştirme](./03b-dil-modellerinde-duzlestirme.md) sayfasındadır.
 
 ## İstatistiksel dil işleme {#istatistiksel-dil-isleme}
 
@@ -174,7 +174,7 @@ Aynı derlemde (a) $P(\text{I})$ unigram olasılığını `<s>` ve `</s>` hariç
 ::: details Alıştırma 2 — Cevap
 - (a) 8 sözcükbirim var, 3'ü `I`: **3/8**
 - (b) `I am` 2 kez, `I am Sam` 1 kez geçer: **1/2**
-- (c) $P(\text{fly}\mid\text{Sam})=0$ olduğu için tüm çarpım **0**. Tek bir görülmemiş bigram cümleyi olanaksız yapar. Bunu [düzleştirme](./03b-dil-modellerinde-duzlestirme) giderir.
+- (c) $P(\text{fly}\mid\text{Sam})=0$ olduğu için tüm çarpım **0**. Tek bir görülmemiş bigram cümleyi olanaksız yapar. Bunu [düzleştirme](./03b-dil-modellerinde-duzlestirme.md) giderir.
 :::
 
 ### Berkeley Restaurant Project örneği {#berp}
@@ -303,5 +303,5 @@ Değer düşüktür çünkü cümle eğitim kümesindedir. Gerçek değerlendirm
 
 ## İlgili konular
 
-- [Dil modellerinde düzleştirme](./03b-dil-modellerinde-duzlestirme)
-- [CMP711 ders dizini](./)
+- [Dil modellerinde düzleştirme](./03b-dil-modellerinde-duzlestirme.md)
+- [CMP711 ders dizini](./index.md)

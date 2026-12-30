@@ -17,7 +17,7 @@ Bu sayfa `lec04-1-SpellingCorrection.pdf` sunumunu aynı sırayla anlatır.
 
 Kaynak: s. 3.
 
-- **Sözcük olmayan hatalarda** sözlükte bulunmayan her sözcük hatadır. Yazılışı benzeyen gerçek sözcükler aday olur. En kısa ağırlıklı [düzenleme uzaklığı](./02-2-en-kucuk-duzenleme-uzakligi) veya en yüksek gürültülü kanal olasılığı seçilir (s. 4).
+- **Sözcük olmayan hatalarda** sözlükte bulunmayan her sözcük hatadır. Yazılışı benzeyen gerçek sözcükler aday olur. En kısa ağırlıklı [düzenleme uzaklığı](./02-2-en-kucuk-duzenleme-uzakligi.md) veya en yüksek gürültülü kanal olasılığı seçilir (s. 4).
 - **Gerçek sözcük hatalarında** her sözcük şüphelidir. Adaylara benzer okunuşlular, benzer yazılışlılar ve **sözcüğün kendisi** katılır (s. 5).
 
 ::: tip Alıştırma 1 — Soru
@@ -195,6 +195,6 @@ Yazılan sözcük `thew`. $P(\text{thew}\mid\text{thew})=0{,}95$, $P(\text{thew}
 
 ## İlgili konular
 
-- [En küçük düzenleme uzaklığı](./02-2-en-kucuk-duzenleme-uzakligi)
-- [N-gram dil modelleri](./03a-n-gram-dil-modelleri)
-- [CMP711 ders dizini](./)
+- [En küçük düzenleme uzaklığı](./02-2-en-kucuk-duzenleme-uzakligi.md)
+- [N-gram dil modelleri](./03a-n-gram-dil-modelleri.md)
+- [CMP711 ders dizini](./index.md)

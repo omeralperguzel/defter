@@ -7,7 +7,7 @@ Bu sayfa `lec06-LogisticRegression.pdf` sunumunu aynı sırayla anlatır. Logari
 | | Üretici (*generative*) | Ayırt edici (*discriminative*) |
 | --- | --- | --- |
 | Modellediği | $P(d\mid c)P(c)$: sınıf veriyi nasıl üretir? | $P(c\mid d)$ doğrudan |
-| Örnekler | N-gram, [Naive Bayes](./05-metin-siniflandirma-ve-naive-bayes), [HMM](./04-2-sozcuk-turu-etiketleme#hmm), PCFG | Lojistik regresyon, maksimum entropi, CRF, SVM, algılayıcı |
+| Örnekler | N-gram, [Naive Bayes](./05-metin-siniflandirma-ve-naive-bayes.md), [HMM](./04-2-sozcuk-turu-etiketleme.md#hmm), PCFG | Lojistik regresyon, maksimum entropi, CRF, SVM, algılayıcı |
 
 Ayırt edici modeller yüksek doğruluk verir ve çok sayıda dilbilimsel özelliği kolayca katar (s. 2–3).
 
@@ -340,5 +340,5 @@ Kayıp $-\log(1/3)=1{,}099$'dan $-\log(0{,}909)\approx\mathbf{0{,}095}$'e düşt
 
 ## İlgili konular
 
-- [Metin sınıflandırma ve Naive Bayes](./05-metin-siniflandirma-ve-naive-bayes)
-- [CMP711 ders dizini](./)
+- [Metin sınıflandırma ve Naive Bayes](./05-metin-siniflandirma-ve-naive-bayes.md)
+- [CMP711 ders dizini](./index.md)

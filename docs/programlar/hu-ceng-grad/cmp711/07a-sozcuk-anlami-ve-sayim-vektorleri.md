@@ -1,6 +1,6 @@
 # Sözcük anlamı ve sayım vektörleri
 
-Bu sayfa `lec07-VectorSemantics_Word2vec.pdf` sunumunun 1–48. sayfalarını aynı sırayla anlatır. Devamı [Word2vec ve gömmeler](./07b-word2vec-ve-gommeler) sayfasındadır.
+Bu sayfa `lec07-VectorSemantics_Word2vec.pdf` sunumunun 1–48. sayfalarını aynı sırayla anlatır. Devamı [Word2vec ve gömmeler](./07b-word2vec-ve-gommeler.md) sayfasındadır.
 
 ## Sözcük anlambilimi {#sozcuk-anlambilimi}
 
@@ -309,5 +309,5 @@ Nadir sözcüğün olasılığı 3 katına çıkar. PMI'nin paydası büyür, ş
 
 ## İlgili konular
 
-- [Word2vec ve gömmeler](./07b-word2vec-ve-gommeler)
-- [CMP711 ders dizini](./)
+- [Word2vec ve gömmeler](./07b-word2vec-ve-gommeler.md)
+- [CMP711 ders dizini](./index.md)

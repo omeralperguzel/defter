@@ -1,10 +1,10 @@
 # İleri beslemeli sinirsel dil modeli
 
-Bu sayfa `lec08-NN_NeuralLanguageModels.pdf` sunumunun 56–66. sayfalarını aynı sırayla anlatır. Öncesi [Yapay sinir ağları](./08a-yapay-sinir-aglari) sayfasındadır.
+Bu sayfa `lec08-NN_NeuralLanguageModels.pdf` sunumunun 56–66. sayfalarını aynı sırayla anlatır. Öncesi [Yapay sinir ağları](./08a-yapay-sinir-aglari.md) sayfasındadır.
 
 ## Neden sinirsel dil modeli? {#neden}
 
-Dil modelleme, geçmişe bakarak sonraki sözcüğün olasılığını hesaplar. Sinirsel modeller [n-gram modellerinden](./03a-n-gram-dil-modelleri) çok daha başarılıdır. En gelişmişleri [Transformer](./10a-transformer-mimarisi) tabanlıdır (s. 57).
+Dil modelleme, geçmişe bakarak sonraki sözcüğün olasılığını hesaplar. Sinirsel modeller [n-gram modellerinden](./03a-n-gram-dil-modelleri.md) çok daha başarılıdır. En gelişmişleri [Transformer](./10a-transformer-mimarisi.md) tabanlıdır (s. 57).
 
 | | N-gram | Sinirsel |
 | --- | --- | --- |
@@ -102,7 +102,7 @@ $-\ln0{,}02\approx\mathbf{3{,}912}$ ve $-\ln0{,}2\approx1{,}609$. Kayıp $\ln10\
 - Gömmeler sayesinde görülmemiş ama benzer bağlamlara geneller.
 - Akış: one-hot → $E$ → birleştir → $W$ → $U$ → softmax.
 - Eğitim etiketsiz metinle yapılır. Gömmeler dondurulabilir veya modelle birlikte öğrenilir.
-- Sınırlılığı sabit penceredir. [RNN](./09a-tekrarlayan-sinir-aglari) bu sınırı kaldırır.
+- Sınırlılığı sabit penceredir. [RNN](./09a-tekrarlayan-sinir-aglari.md) bu sınırı kaldırır.
 
 ## Kaynaklar
 
@@ -111,7 +111,7 @@ $-\ln0{,}02\approx\mathbf{3{,}912}$ ve $-\ln0{,}2\approx1{,}609$. Kayıp $\ln10\
 
 ## İlgili konular
 
-- [Yapay sinir ağları](./08a-yapay-sinir-aglari)
-- [Word2vec ve gömmeler](./07b-word2vec-ve-gommeler)
-- [Tekrarlayan sinir ağları](./09a-tekrarlayan-sinir-aglari)
-- [CMP711 ders dizini](./)
+- [Yapay sinir ağları](./08a-yapay-sinir-aglari.md)
+- [Word2vec ve gömmeler](./07b-word2vec-ve-gommeler.md)
+- [Tekrarlayan sinir ağları](./09a-tekrarlayan-sinir-aglari.md)
+- [CMP711 ders dizini](./index.md)

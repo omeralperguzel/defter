@@ -1,6 +1,6 @@
 # Word2vec ve gömmeler
 
-Bu sayfa `lec07-VectorSemantics_Word2vec.pdf` sunumunun 49–81. sayfalarını aynı sırayla anlatır. Öncesi [Sözcük anlamı ve sayım vektörleri](./07a-sozcuk-anlami-ve-sayim-vektorleri) sayfasındadır.
+Bu sayfa `lec07-VectorSemantics_Word2vec.pdf` sunumunun 49–81. sayfalarını aynı sırayla anlatır. Öncesi [Sözcük anlamı ve sayım vektörleri](./07a-sozcuk-anlami-ve-sayim-vektorleri.md) sayfasındadır.
 
 ## Seyrek ve yoğun vektörler {#seyrek-ve-yogun}
 
@@ -26,7 +26,7 @@ Metinde yan yana geçen sözcükler doğru cevap sayılır. Elle etiketleme gere
 
 1. Hedef sözcük ile komşu bağlam sözcüğünü **pozitif örnek** say.
 2. Sözlükten rastgele sözcükler çekip **negatif örnek** oluştur.
-3. İki durumu ayıran bir [lojistik regresyon](./06-lojistik-regresyon) eğit.
+3. İki durumu ayıran bir [lojistik regresyon](./06-lojistik-regresyon.md) eğit.
 4. Ağırlıkları gömme olarak kullan.
 
 ### Sınıflandırıcı {#siniflandirici}
@@ -70,7 +70,7 @@ $2\cdot50.000\cdot300=\mathbf{30.000.000}$. Sunumun 66. sayfasındaki $300\cdot 
 4 pozitif çift, her biri için 2 gürültü sözcüğü: 8 negatif çift. Gürültü sözcüğü, hedef dışında rastgele bir sözcüktür. Negatiflerin pozitiflerle bu eşleştirmesi gösterim amaçlıdır.
 :::
 
-Gürültü sözcükleri $P_\alpha(w)=\text{count}(w)^\alpha/\sum\text{count}(w')^\alpha$ dağılımından, $\alpha=0{,}75$ ile çekilir. Bu, nadir sözcüklere biraz daha fazla şans verir: 0,99 ve 0,01 yerine 0,97 ve 0,03 (s. 65). [PPMI'deki](./07a-sozcuk-anlami-ve-sayim-vektorleri#ppmi-alfa) düzeltmenin aynısıdır.
+Gürültü sözcükleri $P_\alpha(w)=\text{count}(w)^\alpha/\sum\text{count}(w')^\alpha$ dağılımından, $\alpha=0{,}75$ ile çekilir. Bu, nadir sözcüklere biraz daha fazla şans verir: 0,99 ve 0,01 yerine 0,97 ve 0,03 (s. 65). [PPMI'deki](./07a-sozcuk-anlami-ve-sayim-vektorleri.md#ppmi-alfa) düzeltmenin aynısıdır.
 
 ::: tip Alıştırma 2 — Soru
 "kedi bahçede sessizce uyudu" cümlesinde ±1 pencereyle, her sözcük sırayla hedef olunca kaç pozitif çift çıkar? $k=5$ ise kaç negatif çift gerekir?
@@ -182,6 +182,6 @@ $\cos(\text{levied},x)$ dört seçenek için hesaplanır, en yüksek olan seçil
 
 ## İlgili konular
 
-- [Sözcük anlamı ve sayım vektörleri](./07a-sozcuk-anlami-ve-sayim-vektorleri)
-- [Lojistik regresyon](./06-lojistik-regresyon)
-- [CMP711 ders dizini](./)
+- [Sözcük anlamı ve sayım vektörleri](./07a-sozcuk-anlami-ve-sayim-vektorleri.md)
+- [Lojistik regresyon](./06-lojistik-regresyon.md)
+- [CMP711 ders dizini](./index.md)

@@ -559,5 +559,5 @@ Adıllar neyi gösterir (s. 34)?
 
 ## İlgili konular
 
-- [CMP711 ders dizini ve sunum sırası](./)
-- [Sözlük: Doğal dil işleme](/sozluk/#dogal-dil-isleme)
+- [CMP711 ders dizini ve sunum sırası](./index.md)
+- [Sözlük: Doğal dil işleme](/sozluk/index.md#dogal-dil-isleme)
