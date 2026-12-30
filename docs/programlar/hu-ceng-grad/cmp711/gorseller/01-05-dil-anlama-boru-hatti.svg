@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 560" width="760" height="560" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>Doğal dil anlama boru hattı</title>
+<defs><marker id="ok" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 10 5 0 10z" fill="#64748b"/></marker></defs>
+<rect x="1" y="1" width="758" height="558" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="570" y="34" font-size="14" font-weight="600" fill="#475569" text-anchor="middle">Aşamada çözülen belirsizlik örneği</text>
+<line x1="180" y1="22" x2="180" y2="68" stroke="#64748b" stroke-width="1.6" marker-end="url(#ok)"/>
+<text x="196" y="49" font-size="14" font-weight="400" fill="#1f2937" text-anchor="start" font-style="italic">Sözcükler</text>
+<line x1="180" y1="138" x2="180" y2="184" stroke="#64748b" stroke-width="1.6" marker-end="url(#ok)"/>
+<text x="196" y="165" font-size="14" font-weight="400" fill="#1f2937" text-anchor="start" font-style="italic">Çözümlenmiş sözcükler (+ POS etiketleri)</text>
+<line x1="180" y1="254" x2="180" y2="300" stroke="#64748b" stroke-width="1.6" marker-end="url(#ok)"/>
+<text x="196" y="281" font-size="14" font-weight="400" fill="#1f2937" text-anchor="start" font-style="italic">Sözdizim yapısı</text>
+<line x1="180" y1="370" x2="180" y2="416" stroke="#64748b" stroke-width="1.6" marker-end="url(#ok)"/>
+<text x="196" y="397" font-size="14" font-weight="400" fill="#1f2937" text-anchor="start" font-style="italic">Bağlamdan bağımsız anlam gösterimi</text>
+<line x1="180" y1="486" x2="180" y2="528" stroke="#64748b" stroke-width="1.6" marker-end="url(#ok)"/>
+<text x="196" y="513" font-size="14" font-weight="400" fill="#1f2937" text-anchor="start" font-style="italic">Nihai anlam gösterimi</text>
+<rect x="40" y="70" width="280" height="60" rx="8" fill="#dbeafe" stroke="#2a5090" stroke-width="1.4"/>
+<text x="180.0" y="95.5" font-size="15" font-weight="600" fill="#2a5090" text-anchor="middle">Biçimbilimsel çözümleme</text>
+<text x="180.0" y="114.5" font-size="13" font-weight="400" fill="#1f2937" text-anchor="middle">morphological analysis</text>
+<line x1="320" y1="100" x2="392" y2="100" stroke="#64748b" stroke-width="1.6"/>
+<rect x="394" y="78" width="346" height="44" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4"/>
+<text x="567.0" y="105.0" font-size="15" font-weight="400" fill="#1f2937" text-anchor="middle">adamı → adam+ACC | ada+P1SG+ACC</text>
+<rect x="40" y="186" width="280" height="60" rx="8" fill="#d5f0e1" stroke="#23634e" stroke-width="1.4"/>
+<text x="180.0" y="211.5" font-size="15" font-weight="600" fill="#23634e" text-anchor="middle">Sözdizimsel çözümleme</text>
+<text x="180.0" y="230.5" font-size="13" font-weight="400" fill="#1f2937" text-anchor="middle">syntactic analysis</text>
+<line x1="320" y1="216" x2="392" y2="216" stroke="#64748b" stroke-width="1.6"/>
+<rect x="394" y="194" width="346" height="44" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4"/>
+<text x="567.0" y="221.0" font-size="15" font-weight="400" fill="#1f2937" text-anchor="middle">her duck → [DET N] | [NP][NP]</text>
+<rect x="40" y="302" width="280" height="60" rx="8" fill="#fdecc8" stroke="#80500c" stroke-width="1.4"/>
+<text x="180.0" y="327.5" font-size="15" font-weight="600" fill="#80500c" text-anchor="middle">Anlamsal çözümleme</text>
+<text x="180.0" y="346.5" font-size="13" font-weight="400" fill="#1f2937" text-anchor="middle">semantic analysis</text>
+<line x1="320" y1="332" x2="392" y2="332" stroke="#64748b" stroke-width="1.6"/>
+<rect x="394" y="310" width="346" height="44" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4"/>
+<text x="567.0" y="337.0" font-size="15" font-weight="400" fill="#1f2937" text-anchor="middle">bank → banka | nehir kıyısı</text>
+<rect x="40" y="418" width="280" height="60" rx="8" fill="#f3dcec" stroke="#76456c" stroke-width="1.4"/>
+<text x="180.0" y="443.5" font-size="15" font-weight="600" fill="#76456c" text-anchor="middle">Söylem işleme</text>
+<text x="180.0" y="462.5" font-size="13" font-weight="400" fill="#1f2937" text-anchor="middle">discourse processing</text>
+<line x1="320" y1="448" x2="392" y2="448" stroke="#64748b" stroke-width="1.6"/>
+<rect x="394" y="426" width="346" height="44" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4"/>
+<text x="567.0" y="453.0" font-size="15" font-weight="400" fill="#1f2937" text-anchor="middle">She → Mary | Kelly</text>
+</svg>

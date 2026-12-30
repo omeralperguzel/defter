@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 320" width="900" height="320" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>Top-k ve top-p örneklemede tutulan sözcükler</title>
+<defs><marker id="ok" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 10 5 0 10z" fill="#64748b"/></marker></defs>
+<rect x="1" y="1" width="898" height="318" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="230" y="32" font-size="16" font-weight="600" fill="#1f2937" text-anchor="middle">Sivri dağılım</text>
+<rect x="40" y="77.0" width="42" height="153.0" rx="4" fill="#fdecc8" stroke="#80500c"/>
+<text x="61" y="69.0" font-size="12" font-weight="600" fill="#1f2937" text-anchor="middle">0,45</text>
+<text x="61" y="250" font-size="13" font-weight="400" fill="#1f2937" text-anchor="middle">w₁</text>
+<rect x="94" y="145.0" width="42" height="85.0" rx="4" fill="#fdecc8" stroke="#80500c"/>
+<text x="115" y="137.0" font-size="12" font-weight="600" fill="#1f2937" text-anchor="middle">0,25</text>
+<text x="115" y="250" font-size="13" font-weight="400" fill="#1f2937" text-anchor="middle">w₂</text>
+<rect x="148" y="189.2" width="42" height="40.8" rx="4" fill="#fdecc8" stroke="#80500c"/>
+<text x="169" y="181.2" font-size="12" font-weight="600" fill="#1f2937" text-anchor="middle">0,12</text>
+<text x="169" y="250" font-size="13" font-weight="400" fill="#1f2937" text-anchor="middle">w₃</text>
+<rect x="202" y="202.8" width="42" height="27.2" rx="4" fill="#f1f5f9" stroke="#64748b"/>
+<text x="223" y="194.8" font-size="12" font-weight="600" fill="#1f2937" text-anchor="middle">0,08</text>
+<text x="223" y="250" font-size="13" font-weight="400" fill="#1f2937" text-anchor="middle">w₄</text>
+<rect x="256" y="213.0" width="42" height="17.0" rx="4" fill="#f1f5f9" stroke="#64748b"/>
+<text x="277" y="205.0" font-size="12" font-weight="600" fill="#1f2937" text-anchor="middle">0,05</text>
+<text x="277" y="250" font-size="13" font-weight="400" fill="#1f2937" text-anchor="middle">w₅</text>
+<rect x="310" y="219.8" width="42" height="10.2" rx="4" fill="#f1f5f9" stroke="#64748b"/>
+<text x="331" y="211.8" font-size="12" font-weight="600" fill="#1f2937" text-anchor="middle">0,03</text>
+<text x="331" y="250" font-size="13" font-weight="400" fill="#1f2937" text-anchor="middle">w₆</text>
+<rect x="364" y="223.2" width="42" height="6.8" rx="4" fill="#f1f5f9" stroke="#64748b"/>
+<text x="385" y="215.2" font-size="12" font-weight="600" fill="#1f2937" text-anchor="middle">0,02</text>
+<text x="385" y="250" font-size="13" font-weight="400" fill="#1f2937" text-anchor="middle">w₇</text>
+<text x="230" y="290" font-size="14" font-weight="400" fill="#1f2937" text-anchor="middle" font-style="italic">p = 0,8 → 3 sözcük (0,82)</text>
+<text x="680" y="32" font-size="16" font-weight="600" fill="#1f2937" text-anchor="middle">Yassı dağılım</text>
+<rect x="490" y="162.0" width="42" height="68.0" rx="4" fill="#fdecc8" stroke="#80500c"/>
+<text x="511" y="154.0" font-size="12" font-weight="600" fill="#1f2937" text-anchor="middle">0,20</text>
+<text x="511" y="250" font-size="13" font-weight="400" fill="#1f2937" text-anchor="middle">w₁</text>
+<rect x="544" y="168.8" width="42" height="61.199999999999996" rx="4" fill="#fdecc8" stroke="#80500c"/>
+<text x="565" y="160.8" font-size="12" font-weight="600" fill="#1f2937" text-anchor="middle">0,18</text>
+<text x="565" y="250" font-size="13" font-weight="400" fill="#1f2937" text-anchor="middle">w₂</text>
+<rect x="598" y="175.6" width="42" height="54.4" rx="4" fill="#fdecc8" stroke="#80500c"/>
+<text x="619" y="167.6" font-size="12" font-weight="600" fill="#1f2937" text-anchor="middle">0,16</text>
+<text x="619" y="250" font-size="13" font-weight="400" fill="#1f2937" text-anchor="middle">w₃</text>
+<rect x="652" y="182.4" width="42" height="47.6" rx="4" fill="#fdecc8" stroke="#80500c"/>
+<text x="673" y="174.4" font-size="12" font-weight="600" fill="#1f2937" text-anchor="middle">0,14</text>
+<text x="673" y="250" font-size="13" font-weight="400" fill="#1f2937" text-anchor="middle">w₄</text>
+<rect x="706" y="189.2" width="42" height="40.8" rx="4" fill="#fdecc8" stroke="#80500c"/>
+<text x="727" y="181.2" font-size="12" font-weight="600" fill="#1f2937" text-anchor="middle">0,12</text>
+<text x="727" y="250" font-size="13" font-weight="400" fill="#1f2937" text-anchor="middle">w₅</text>
+<rect x="760" y="192.6" width="42" height="37.4" rx="4" fill="#f1f5f9" stroke="#64748b"/>
+<text x="781" y="184.6" font-size="12" font-weight="600" fill="#1f2937" text-anchor="middle">0,11</text>
+<text x="781" y="250" font-size="13" font-weight="400" fill="#1f2937" text-anchor="middle">w₆</text>
+<rect x="814" y="199.4" width="42" height="30.599999999999998" rx="4" fill="#f1f5f9" stroke="#64748b"/>
+<text x="835" y="191.4" font-size="12" font-weight="600" fill="#1f2937" text-anchor="middle">0,09</text>
+<text x="835" y="250" font-size="13" font-weight="400" fill="#1f2937" text-anchor="middle">w₇</text>
+<text x="680" y="290" font-size="14" font-weight="400" fill="#1f2937" text-anchor="middle" font-style="italic">p = 0,8 → 5 sözcük (0,80)</text>
+</svg>

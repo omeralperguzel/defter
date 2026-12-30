@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" width="900" height="400" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>LSTM birimi: unut, ekle ve çıkış kapıları</title>
+<defs><marker id="ok" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 10 5 0 10z" fill="#64748b"/></marker></defs>
+<rect x="1" y="1" width="898" height="398" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+<rect x="20" y="60" width="80" height="40" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4"/>
+<text x="60.0" y="85.0" font-size="15" font-weight="600" fill="#64748b" text-anchor="middle">cₜ₋₁</text>
+<rect x="20" y="230" width="80" height="40" rx="8" fill="#dbeafe" stroke="#2a5090" stroke-width="1.4"/>
+<text x="60.0" y="255.0" font-size="15" font-weight="600" fill="#2a5090" text-anchor="middle">hₜ₋₁</text>
+<rect x="20" y="290" width="80" height="40" rx="8" fill="#dbeafe" stroke="#2a5090" stroke-width="1.4"/>
+<text x="60.0" y="315.0" font-size="15" font-weight="600" fill="#2a5090" text-anchor="middle">xₜ</text>
+<line x1="102" y1="80" x2="252" y2="80" stroke="#64748b" stroke-width="1.6" marker-end="url(#ok)"/>
+<circle cx="270" cy="80" r="17" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+<text x="270" y="86" font-size="18" font-weight="600" fill="#64748b" text-anchor="middle">⊙</text>
+<line x1="288" y1="80" x2="462" y2="80" stroke="#64748b" stroke-width="1.6" marker-end="url(#ok)"/>
+<circle cx="480" cy="80" r="17" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+<text x="480" y="86" font-size="18" font-weight="600" fill="#64748b" text-anchor="middle">+</text>
+<line x1="498" y1="80" x2="788" y2="80" stroke="#64748b" stroke-width="1.6" marker-end="url(#ok)"/>
+<rect x="790" y="60" width="80" height="40" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4"/>
+<text x="830.0" y="85.0" font-size="15" font-weight="600" fill="#64748b" text-anchor="middle">cₜ</text>
+<text x="370" y="70" font-size="14" font-weight="600" fill="#1f2937" text-anchor="middle">kₜ</text>
+<text x="495" y="112" font-size="14" font-weight="600" fill="#1f2937" text-anchor="start">jₜ</text>
+<line x1="102" y1="250" x2="150" y2="250" stroke="#64748b" stroke-width="1.6"/>
+<line x1="102" y1="310" x2="150" y2="310" stroke="#64748b" stroke-width="1.6"/>
+<line x1="150" y1="250" x2="150" y2="310" stroke="#64748b" stroke-width="1.6"/>
+<line x1="150" y1="280" x2="700" y2="280" stroke="#64748b" stroke-width="1.6"/>
+<rect x="218" y="196" width="104" height="50" rx="8" fill="#f3dcec" stroke="#76456c" stroke-width="1.4"/>
+<text x="270.0" y="216.5" font-size="15" font-weight="600" fill="#76456c" text-anchor="middle">fₜ</text>
+<text x="270.0" y="235.5" font-size="13" font-weight="400" fill="#1f2937" text-anchor="middle">σ: unut</text>
+<line x1="270" y1="280" x2="270" y2="249" stroke="#64748b" stroke-width="1.6" marker-end="url(#ok)"/>
+<rect x="348" y="196" width="104" height="50" rx="8" fill="#dbeafe" stroke="#2a5090" stroke-width="1.4"/>
+<text x="400.0" y="216.5" font-size="15" font-weight="600" fill="#2a5090" text-anchor="middle">gₜ</text>
+<text x="400.0" y="235.5" font-size="13" font-weight="400" fill="#1f2937" text-anchor="middle">tanh: aday</text>
+<line x1="400" y1="280" x2="400" y2="249" stroke="#64748b" stroke-width="1.6" marker-end="url(#ok)"/>
+<rect x="478" y="196" width="104" height="50" rx="8" fill="#d5f0e1" stroke="#23634e" stroke-width="1.4"/>
+<text x="530.0" y="216.5" font-size="15" font-weight="600" fill="#23634e" text-anchor="middle">iₜ</text>
+<text x="530.0" y="235.5" font-size="13" font-weight="400" fill="#1f2937" text-anchor="middle">σ: ekle</text>
+<line x1="530" y1="280" x2="530" y2="249" stroke="#64748b" stroke-width="1.6" marker-end="url(#ok)"/>
+<rect x="648" y="196" width="104" height="50" rx="8" fill="#fdecc8" stroke="#80500c" stroke-width="1.4"/>
+<text x="700.0" y="216.5" font-size="15" font-weight="600" fill="#80500c" text-anchor="middle">oₜ</text>
+<text x="700.0" y="235.5" font-size="13" font-weight="400" fill="#1f2937" text-anchor="middle">σ: çıkış</text>
+<line x1="700" y1="280" x2="700" y2="249" stroke="#64748b" stroke-width="1.6" marker-end="url(#ok)"/>
+<line x1="270" y1="196" x2="270" y2="99" stroke="#64748b" stroke-width="1.6" marker-end="url(#ok)"/>
+<circle cx="480" cy="146" r="17" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+<text x="480" y="152" font-size="18" font-weight="600" fill="#64748b" text-anchor="middle">⊙</text>
+<line x1="410" y1="196" x2="466" y2="157" stroke="#64748b" stroke-width="1.6" marker-end="url(#ok)"/>
+<line x1="520" y1="196" x2="493" y2="159" stroke="#64748b" stroke-width="1.6" marker-end="url(#ok)"/>
+<line x1="480" y1="128" x2="480" y2="99" stroke="#64748b" stroke-width="1.6" marker-end="url(#ok)"/>
+<rect x="566" y="120" width="70" height="34" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4"/>
+<text x="601.0" y="142.0" font-size="15" font-weight="600" fill="#64748b" text-anchor="middle">tanh</text>
+<line x1="601" y1="80" x2="601" y2="118" stroke="#64748b" stroke-width="1.6" marker-end="url(#ok)"/>
+<circle cx="700" cy="146" r="17" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+<text x="700" y="152" font-size="18" font-weight="600" fill="#64748b" text-anchor="middle">⊙</text>
+<line x1="638" y1="138" x2="681" y2="144" stroke="#64748b" stroke-width="1.6" marker-end="url(#ok)"/>
+<line x1="700" y1="196" x2="700" y2="165" stroke="#64748b" stroke-width="1.6" marker-end="url(#ok)"/>
+<line x1="718" y1="146" x2="788" y2="146" stroke="#64748b" stroke-width="1.6" marker-end="url(#ok)"/>
+<rect x="790" y="126" width="80" height="40" rx="8" fill="#dbeafe" stroke="#2a5090" stroke-width="1.4"/>
+<text x="830.0" y="151.0" font-size="15" font-weight="600" fill="#2a5090" text-anchor="middle">hₜ</text>
+<text x="450" y="330" font-size="14" font-weight="400" fill="#1f2937" text-anchor="middle" font-style="italic">Her kapı hₜ₋₁ ve xₜ değerlerini kendi ağırlıklarıyla görür.</text>
+<text x="450" y="362" font-size="14" font-weight="400" fill="#1f2937" text-anchor="middle" font-style="italic">σ çıktısı 0’a yakınsa bilgi silinir, 1’e yakınsa geçer. ⊙ öğe öğe çarpmadır.</text>
+</svg>

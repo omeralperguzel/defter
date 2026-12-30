@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 330" width="900" height="330" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>Yığılmış ve çift yönlü RNN</title>
+<defs><marker id="ok" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 10 5 0 10z" fill="#64748b"/></marker></defs>
+<rect x="1" y="1" width="898" height="328" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="210" y="34" font-size="16" font-weight="600" fill="#1f2937" text-anchor="middle">Yığılmış (stacked)</text>
+<text x="670" y="34" font-size="16" font-weight="600" fill="#1f2937" text-anchor="middle">Çift yönlü (bidirectional)</text>
+<rect x="40" y="210" width="340" height="38" rx="8" fill="#d5f0e1" stroke="#23634e" stroke-width="1.4"/>
+<text x="210.0" y="234.0" font-size="15" font-weight="600" fill="#23634e" text-anchor="middle">RNN 1</text>
+<rect x="40" y="150" width="340" height="38" rx="8" fill="#dbeafe" stroke="#2a5090" stroke-width="1.4"/>
+<text x="210.0" y="174.0" font-size="15" font-weight="600" fill="#2a5090" text-anchor="middle">RNN 2</text>
+<rect x="40" y="90" width="340" height="38" rx="8" fill="#f3dcec" stroke="#76456c" stroke-width="1.4"/>
+<text x="210.0" y="114.0" font-size="15" font-weight="600" fill="#76456c" text-anchor="middle">RNN 3</text>
+<text x="90" y="302" font-size="15" font-weight="600" fill="#1f2937" text-anchor="middle">x₁</text>
+<line x1="90" y1="284" x2="90" y2="251" stroke="#64748b" stroke-width="1.6" marker-end="url(#ok)"/>
+<line x1="90" y1="210" x2="90" y2="190" stroke="#64748b" stroke-width="1.6" marker-end="url(#ok)"/>
+<line x1="90" y1="150" x2="90" y2="130" stroke="#64748b" stroke-width="1.6" marker-end="url(#ok)"/>
+<line x1="90" y1="90" x2="90" y2="68" stroke="#64748b" stroke-width="1.6" marker-end="url(#ok)"/>
+<text x="90" y="60" font-size="15" font-weight="600" fill="#1f2937" text-anchor="middle">y₁</text>
+<text x="210" y="302" font-size="15" font-weight="600" fill="#1f2937" text-anchor="middle">x₂</text>
+<line x1="210" y1="284" x2="210" y2="251" stroke="#64748b" stroke-width="1.6" marker-end="url(#ok)"/>
+<line x1="210" y1="210" x2="210" y2="190" stroke="#64748b" stroke-width="1.6" marker-end="url(#ok)"/>
+<line x1="210" y1="150" x2="210" y2="130" stroke="#64748b" stroke-width="1.6" marker-end="url(#ok)"/>
+<line x1="210" y1="90" x2="210" y2="68" stroke="#64748b" stroke-width="1.6" marker-end="url(#ok)"/>
+<text x="210" y="60" font-size="15" font-weight="600" fill="#1f2937" text-anchor="middle">y₂</text>
+<text x="330" y="302" font-size="15" font-weight="600" fill="#1f2937" text-anchor="middle">x₃</text>
+<line x1="330" y1="284" x2="330" y2="251" stroke="#64748b" stroke-width="1.6" marker-end="url(#ok)"/>
+<line x1="330" y1="210" x2="330" y2="190" stroke="#64748b" stroke-width="1.6" marker-end="url(#ok)"/>
+<line x1="330" y1="150" x2="330" y2="130" stroke="#64748b" stroke-width="1.6" marker-end="url(#ok)"/>
+<line x1="330" y1="90" x2="330" y2="68" stroke="#64748b" stroke-width="1.6" marker-end="url(#ok)"/>
+<text x="330" y="60" font-size="15" font-weight="600" fill="#1f2937" text-anchor="middle">y₃</text>
+<rect x="520" y="205" width="80" height="40" rx="8" fill="#d5f0e1" stroke="#23634e" stroke-width="1.4"/>
+<text x="560.0" y="230.0" font-size="15" font-weight="600" fill="#23634e" text-anchor="middle">h₁ →</text>
+<rect x="520" y="135" width="80" height="40" rx="8" fill="#f3dcec" stroke="#76456c" stroke-width="1.4"/>
+<text x="560.0" y="160.0" font-size="15" font-weight="600" fill="#76456c" text-anchor="middle">← h₁</text>
+<text x="560" y="302" font-size="15" font-weight="600" fill="#1f2937" text-anchor="middle">x₁</text>
+<line x1="560" y1="286" x2="560" y2="249" stroke="#64748b" stroke-width="1.6" marker-end="url(#ok)"/>
+<line x1="560" y1="205" x2="560" y2="179" stroke="#64748b" stroke-width="1.6"/>
+<line x1="560" y1="135" x2="560" y2="100" stroke="#64748b" stroke-width="1.6" marker-end="url(#ok)"/>
+<rect x="510" y="60" width="100" height="38" rx="8" fill="#fdecc8" stroke="#80500c" stroke-width="1.4"/>
+<text x="560.0" y="84.0" font-size="15" font-weight="600" fill="#80500c" text-anchor="middle">birleştir</text>
+<line x1="601" y1="225" x2="638" y2="225" stroke="#64748b" stroke-width="1.6" marker-end="url(#ok)"/>
+<line x1="640" y1="155" x2="603" y2="155" stroke="#64748b" stroke-width="1.6" marker-end="url(#ok)"/>
+<rect x="640" y="205" width="80" height="40" rx="8" fill="#d5f0e1" stroke="#23634e" stroke-width="1.4"/>
+<text x="680.0" y="230.0" font-size="15" font-weight="600" fill="#23634e" text-anchor="middle">h₂ →</text>
+<rect x="640" y="135" width="80" height="40" rx="8" fill="#f3dcec" stroke="#76456c" stroke-width="1.4"/>
+<text x="680.0" y="160.0" font-size="15" font-weight="600" fill="#76456c" text-anchor="middle">← h₂</text>
+<text x="680" y="302" font-size="15" font-weight="600" fill="#1f2937" text-anchor="middle">x₂</text>
+<line x1="680" y1="286" x2="680" y2="249" stroke="#64748b" stroke-width="1.6" marker-end="url(#ok)"/>
+<line x1="680" y1="205" x2="680" y2="179" stroke="#64748b" stroke-width="1.6"/>
+<line x1="680" y1="135" x2="680" y2="100" stroke="#64748b" stroke-width="1.6" marker-end="url(#ok)"/>
+<rect x="630" y="60" width="100" height="38" rx="8" fill="#fdecc8" stroke="#80500c" stroke-width="1.4"/>
+<text x="680.0" y="84.0" font-size="15" font-weight="600" fill="#80500c" text-anchor="middle">birleştir</text>
+<line x1="721" y1="225" x2="758" y2="225" stroke="#64748b" stroke-width="1.6" marker-end="url(#ok)"/>
+<line x1="760" y1="155" x2="723" y2="155" stroke="#64748b" stroke-width="1.6" marker-end="url(#ok)"/>
+<rect x="760" y="205" width="80" height="40" rx="8" fill="#d5f0e1" stroke="#23634e" stroke-width="1.4"/>
+<text x="800.0" y="230.0" font-size="15" font-weight="600" fill="#23634e" text-anchor="middle">h₃ →</text>
+<rect x="760" y="135" width="80" height="40" rx="8" fill="#f3dcec" stroke="#76456c" stroke-width="1.4"/>
+<text x="800.0" y="160.0" font-size="15" font-weight="600" fill="#76456c" text-anchor="middle">← h₃</text>
+<text x="800" y="302" font-size="15" font-weight="600" fill="#1f2937" text-anchor="middle">x₃</text>
+<line x1="800" y1="286" x2="800" y2="249" stroke="#64748b" stroke-width="1.6" marker-end="url(#ok)"/>
+<line x1="800" y1="205" x2="800" y2="179" stroke="#64748b" stroke-width="1.6"/>
+<line x1="800" y1="135" x2="800" y2="100" stroke="#64748b" stroke-width="1.6" marker-end="url(#ok)"/>
+<rect x="750" y="60" width="100" height="38" rx="8" fill="#fdecc8" stroke="#80500c" stroke-width="1.4"/>
+<text x="800.0" y="84.0" font-size="15" font-weight="600" fill="#80500c" text-anchor="middle">birleştir</text>
+<text x="680" y="322" font-size="13" font-weight="400" fill="#1f2937" text-anchor="middle" font-style="italic">İki yön de aynı x girdilerini görür</text>
+</svg>

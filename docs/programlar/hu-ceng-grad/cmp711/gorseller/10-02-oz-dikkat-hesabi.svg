@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 430" width="920" height="430" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>Nedensel öz-dikkatte a₃ değerinin hesaplanması</title>
+<defs><marker id="ok" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 10 5 0 10z" fill="#64748b"/></marker></defs>
+<rect x="1" y="1" width="918" height="428" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+<rect x="90" y="360" width="90" height="40" rx="8" fill="#dbeafe" stroke="#2a5090" stroke-width="1.4"/>
+<text x="135.0" y="385.0" font-size="15" font-weight="600" fill="#2a5090" text-anchor="middle">x₁</text>
+<rect x="60" y="295" width="46" height="34" rx="8" fill="#d5f0e1" stroke="#23634e" stroke-width="1.4"/>
+<text x="83.0" y="317.0" font-size="15" font-weight="600" fill="#23634e" text-anchor="middle">k₁</text>
+<line x1="135" y1="360" x2="83" y2="331" stroke="#64748b" stroke-width="1.6" marker-end="url(#ok)"/>
+<rect x="112" y="295" width="46" height="34" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4"/>
+<text x="135.0" y="317.0" font-size="15" font-weight="600" fill="#64748b" text-anchor="middle">q₁</text>
+<line x1="135" y1="360" x2="135" y2="331" stroke="#64748b" stroke-width="1.6" marker-end="url(#ok)"/>
+<rect x="164" y="295" width="46" height="34" rx="8" fill="#f3dcec" stroke="#76456c" stroke-width="1.4"/>
+<text x="187.0" y="317.0" font-size="15" font-weight="600" fill="#76456c" text-anchor="middle">v₁</text>
+<line x1="135" y1="360" x2="187" y2="331" stroke="#64748b" stroke-width="1.6" marker-end="url(#ok)"/>
+<rect x="55" y="220" width="56" height="36" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4"/>
+<text x="83.0" y="243.0" font-size="15" font-weight="600" fill="#64748b" text-anchor="middle">skor</text>
+<line x1="83" y1="295" x2="83" y2="258" stroke="#64748b" stroke-width="1.6" marker-end="url(#ok)"/>
+<rect x="55" y="150" width="56" height="36" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4"/>
+<text x="83.0" y="173.0" font-size="15" font-weight="600" fill="#64748b" text-anchor="middle">÷√dₖ</text>
+<line x1="83" y1="220" x2="83" y2="188" stroke="#64748b" stroke-width="1.6" marker-end="url(#ok)"/>
+<line x1="83" y1="150" x2="83" y2="122" stroke="#64748b" stroke-width="1.6" marker-end="url(#ok)"/>
+<circle cx="187" cy="96" r="16" fill="#f3dcec" stroke="#76456c" stroke-width="1.5"/>
+<text x="187" y="102" font-size="17" font-weight="600" fill="#76456c" text-anchor="middle">×</text>
+<line x1="187" y1="295" x2="187" y2="114" stroke="#64748b" stroke-width="1.6" marker-end="url(#ok)"/>
+<line x1="112" y1="100" x2="169" y2="97" stroke="#64748b" stroke-width="1.6" marker-end="url(#ok)"/>
+<line x1="203" y1="90" x2="650" y2="54" stroke="#64748b" stroke-width="1.6" marker-end="url(#ok)"/>
+<rect x="50" y="84" width="62" height="36" rx="8" fill="#d5f0e1" stroke="#23634e" stroke-width="1.4"/>
+<text x="81.0" y="107.0" font-size="15" font-weight="600" fill="#23634e" text-anchor="middle">α₃₁</text>
+<rect x="290" y="360" width="90" height="40" rx="8" fill="#dbeafe" stroke="#2a5090" stroke-width="1.4"/>
+<text x="335.0" y="385.0" font-size="15" font-weight="600" fill="#2a5090" text-anchor="middle">x₂</text>
+<rect x="260" y="295" width="46" height="34" rx="8" fill="#d5f0e1" stroke="#23634e" stroke-width="1.4"/>
+<text x="283.0" y="317.0" font-size="15" font-weight="600" fill="#23634e" text-anchor="middle">k₂</text>
+<line x1="335" y1="360" x2="283" y2="331" stroke="#64748b" stroke-width="1.6" marker-end="url(#ok)"/>
+<rect x="312" y="295" width="46" height="34" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4"/>
+<text x="335.0" y="317.0" font-size="15" font-weight="600" fill="#64748b" text-anchor="middle">q₂</text>
+<line x1="335" y1="360" x2="335" y2="331" stroke="#64748b" stroke-width="1.6" marker-end="url(#ok)"/>
+<rect x="364" y="295" width="46" height="34" rx="8" fill="#f3dcec" stroke="#76456c" stroke-width="1.4"/>
+<text x="387.0" y="317.0" font-size="15" font-weight="600" fill="#76456c" text-anchor="middle">v₂</text>
+<line x1="335" y1="360" x2="387" y2="331" stroke="#64748b" stroke-width="1.6" marker-end="url(#ok)"/>
+<rect x="255" y="220" width="56" height="36" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4"/>
+<text x="283.0" y="243.0" font-size="15" font-weight="600" fill="#64748b" text-anchor="middle">skor</text>
+<line x1="283" y1="295" x2="283" y2="258" stroke="#64748b" stroke-width="1.6" marker-end="url(#ok)"/>
+<rect x="255" y="150" width="56" height="36" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4"/>
+<text x="283.0" y="173.0" font-size="15" font-weight="600" fill="#64748b" text-anchor="middle">÷√dₖ</text>
+<line x1="283" y1="220" x2="283" y2="188" stroke="#64748b" stroke-width="1.6" marker-end="url(#ok)"/>
+<line x1="283" y1="150" x2="283" y2="122" stroke="#64748b" stroke-width="1.6" marker-end="url(#ok)"/>
+<circle cx="387" cy="96" r="16" fill="#f3dcec" stroke="#76456c" stroke-width="1.5"/>
+<text x="387" y="102" font-size="17" font-weight="600" fill="#76456c" text-anchor="middle">×</text>
+<line x1="387" y1="295" x2="387" y2="114" stroke="#64748b" stroke-width="1.6" marker-end="url(#ok)"/>
+<line x1="312" y1="100" x2="369" y2="97" stroke="#64748b" stroke-width="1.6" marker-end="url(#ok)"/>
+<line x1="403" y1="90" x2="650" y2="54" stroke="#64748b" stroke-width="1.6" marker-end="url(#ok)"/>
+<rect x="250" y="84" width="62" height="36" rx="8" fill="#d5f0e1" stroke="#23634e" stroke-width="1.4"/>
+<text x="281.0" y="107.0" font-size="15" font-weight="600" fill="#23634e" text-anchor="middle">α₃₂</text>
+<rect x="490" y="360" width="90" height="40" rx="8" fill="#dbeafe" stroke="#2a5090" stroke-width="1.4"/>
+<text x="535.0" y="385.0" font-size="15" font-weight="600" fill="#2a5090" text-anchor="middle">x₃</text>
+<rect x="460" y="295" width="46" height="34" rx="8" fill="#d5f0e1" stroke="#23634e" stroke-width="1.4"/>
+<text x="483.0" y="317.0" font-size="15" font-weight="600" fill="#23634e" text-anchor="middle">k₃</text>
+<line x1="535" y1="360" x2="483" y2="331" stroke="#64748b" stroke-width="1.6" marker-end="url(#ok)"/>
+<rect x="512" y="295" width="46" height="34" rx="8" fill="#fdecc8" stroke="#80500c" stroke-width="1.4"/>
+<text x="535.0" y="317.0" font-size="15" font-weight="600" fill="#80500c" text-anchor="middle">q₃</text>
+<line x1="535" y1="360" x2="535" y2="331" stroke="#64748b" stroke-width="1.6" marker-end="url(#ok)"/>
+<rect x="564" y="295" width="46" height="34" rx="8" fill="#f3dcec" stroke="#76456c" stroke-width="1.4"/>
+<text x="587.0" y="317.0" font-size="15" font-weight="600" fill="#76456c" text-anchor="middle">v₃</text>
+<line x1="535" y1="360" x2="587" y2="331" stroke="#64748b" stroke-width="1.6" marker-end="url(#ok)"/>
+<rect x="455" y="220" width="56" height="36" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4"/>
+<text x="483.0" y="243.0" font-size="15" font-weight="600" fill="#64748b" text-anchor="middle">skor</text>
+<line x1="483" y1="295" x2="483" y2="258" stroke="#64748b" stroke-width="1.6" marker-end="url(#ok)"/>
+<rect x="455" y="150" width="56" height="36" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4"/>
+<text x="483.0" y="173.0" font-size="15" font-weight="600" fill="#64748b" text-anchor="middle">÷√dₖ</text>
+<line x1="483" y1="220" x2="483" y2="188" stroke="#64748b" stroke-width="1.6" marker-end="url(#ok)"/>
+<line x1="483" y1="150" x2="483" y2="122" stroke="#64748b" stroke-width="1.6" marker-end="url(#ok)"/>
+<circle cx="587" cy="96" r="16" fill="#f3dcec" stroke="#76456c" stroke-width="1.5"/>
+<text x="587" y="102" font-size="17" font-weight="600" fill="#76456c" text-anchor="middle">×</text>
+<line x1="587" y1="295" x2="587" y2="114" stroke="#64748b" stroke-width="1.6" marker-end="url(#ok)"/>
+<line x1="512" y1="100" x2="569" y2="97" stroke="#64748b" stroke-width="1.6" marker-end="url(#ok)"/>
+<line x1="603" y1="90" x2="650" y2="54" stroke="#64748b" stroke-width="1.6" marker-end="url(#ok)"/>
+<rect x="450" y="84" width="62" height="36" rx="8" fill="#d5f0e1" stroke="#23634e" stroke-width="1.4"/>
+<text x="481.0" y="107.0" font-size="15" font-weight="600" fill="#23634e" text-anchor="middle">α₃₃</text>
+<rect x="652" y="30" width="110" height="44" rx="8" fill="#fdecc8" stroke="#80500c" stroke-width="1.4"/>
+<text x="707.0" y="57.0" font-size="15" font-weight="600" fill="#80500c" text-anchor="middle">a₃ = Σ</text>
+<path d="M535 295 L535 275 L60 275" fill="none" stroke="#80500c" stroke-width="1.8" stroke-dasharray="6 4"/>
+<line x1="70" y1="275" x2="70" y2="259" stroke="#80500c" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#ok)"/>
+<line x1="270" y1="275" x2="270" y2="259" stroke="#80500c" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#ok)"/>
+<line x1="470" y1="275" x2="470" y2="259" stroke="#80500c" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#ok)"/>
+<text x="690" y="380" font-size="14" font-weight="600" fill="#1f2937" text-anchor="start">1. x → k, q, v</text>
+<text x="690" y="275" font-size="14" font-weight="600" fill="#1f2937" text-anchor="start">2. q₃ ile her anahtarın çarpımı</text>
+<text x="690" y="172" font-size="14" font-weight="600" fill="#1f2937" text-anchor="start">3. √dₖ ile bölme</text>
+<text x="690" y="104" font-size="14" font-weight="600" fill="#1f2937" text-anchor="start">4. softmax → ağırlıklar</text>
+<text x="690" y="60" font-size="14" font-weight="600" fill="#1f2937" text-anchor="start"></text>
+<text x="775" y="48" font-size="14" font-weight="600" fill="#1f2937" text-anchor="start">5. değerlerin</text>
+<text x="775" y="66" font-size="14" font-weight="600" fill="#1f2937" text-anchor="start">ağırlıklı toplamı</text>
+</svg>

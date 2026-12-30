@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" width="760" height="340" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>Turing testinin düzeni</title>
+<defs><marker id="ok" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 10 5 0 10z" fill="#64748b"/></marker></defs>
+<rect x="1" y="1" width="758" height="338" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+<rect x="60" y="40" width="220" height="64" rx="8" fill="#dbeafe" stroke="#2a5090" stroke-width="1.4"/>
+<text x="170.0" y="67.5" font-size="15" font-weight="600" fill="#2a5090" text-anchor="middle">Bilgisayar</text>
+<text x="170.0" y="86.5" font-size="13" font-weight="400" fill="#1f2937" text-anchor="middle">İnsan gibi davranır</text>
+<rect x="480" y="40" width="220" height="64" rx="8" fill="#d5f0e1" stroke="#23634e" stroke-width="1.4"/>
+<text x="590.0" y="67.5" font-size="15" font-weight="600" fill="#23634e" text-anchor="middle">İnsan</text>
+<text x="590.0" y="86.5" font-size="13" font-weight="400" fill="#1f2937" text-anchor="middle">Makine olmadığını gösterir</text>
+<rect x="260" y="230" width="240" height="64" rx="8" fill="#fdecc8" stroke="#80500c" stroke-width="1.4"/>
+<text x="380.0" y="257.5" font-size="15" font-weight="600" fill="#80500c" text-anchor="middle">İnsan hakem</text>
+<text x="380.0" y="276.5" font-size="13" font-weight="400" fill="#1f2937" text-anchor="middle">Hangisi insan?</text>
+<line x1="170" y1="106" x2="320" y2="228" stroke="#64748b" stroke-width="1.6" marker-end="url(#ok)"/>
+<line x1="320" y1="228" x2="170" y2="106" stroke="#64748b" stroke-width="1.6" marker-end="url(#ok)"/>
+<line x1="590" y1="106" x2="440" y2="228" stroke="#64748b" stroke-width="1.6" marker-end="url(#ok)"/>
+<line x1="440" y1="228" x2="590" y2="106" stroke="#64748b" stroke-width="1.6" marker-end="url(#ok)"/>
+<text x="222" y="184" font-size="13" font-weight="400" fill="#1f2937" text-anchor="end" font-style="italic">yazılı soru ve yanıt</text>
+<text x="538" y="184" font-size="13" font-weight="400" fill="#1f2937" text-anchor="start" font-style="italic">yazılı soru ve yanıt</text>
+<text x="380" y="322" font-size="14" font-weight="400" fill="#1f2937" text-anchor="middle" font-style="italic">Hakem ikisini ayırt edemezse bilgisayar testi geçer.</text>
+</svg>

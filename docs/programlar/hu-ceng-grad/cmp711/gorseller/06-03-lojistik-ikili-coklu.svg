@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 360" width="860" height="360" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>İkili ve çok sınıflı lojistik regresyon</title>
+<defs><marker id="ok" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 10 5 0 10z" fill="#64748b"/></marker></defs>
+<rect x="1" y="1" width="858" height="358" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="220" y="34" font-size="17" font-weight="600" fill="#1f2937" text-anchor="middle">İkili</text>
+<line x1="80" y1="248" x2="220.0" y2="114" stroke="#64748b" stroke-width="1.6"/>
+<line x1="175" y1="248" x2="220.0" y2="114" stroke="#64748b" stroke-width="1.6"/>
+<line x1="270" y1="248" x2="220.0" y2="114" stroke="#64748b" stroke-width="1.6"/>
+<line x1="365" y1="248" x2="220.0" y2="114" stroke="#64748b" stroke-width="1.6"/>
+<rect x="174.0" y="72" width="92" height="42" rx="8" fill="#d5f0e1" stroke="#23634e" stroke-width="1.4"/>
+<text x="220.0" y="98.0" font-size="15" font-weight="600" fill="#23634e" text-anchor="middle">ŷ = σ(z)</text>
+<rect x="52" y="248" width="56" height="40" rx="8" fill="#dbeafe" stroke="#2a5090" stroke-width="1.4"/>
+<text x="80.0" y="273.0" font-size="15" font-weight="600" fill="#2a5090" text-anchor="middle">x₁</text>
+<rect x="147" y="248" width="56" height="40" rx="8" fill="#dbeafe" stroke="#2a5090" stroke-width="1.4"/>
+<text x="175.0" y="273.0" font-size="15" font-weight="600" fill="#2a5090" text-anchor="middle">x₂</text>
+<rect x="242" y="248" width="56" height="40" rx="8" fill="#dbeafe" stroke="#2a5090" stroke-width="1.4"/>
+<text x="270.0" y="273.0" font-size="15" font-weight="600" fill="#2a5090" text-anchor="middle">x₃</text>
+<rect x="337" y="248" width="56" height="40" rx="8" fill="#dbeafe" stroke="#2a5090" stroke-width="1.4"/>
+<text x="365.0" y="273.0" font-size="15" font-weight="600" fill="#2a5090" text-anchor="middle">1</text>
+<rect x="150" y="166" width="140" height="30" rx="8" fill="#fdecc8" stroke="#80500c" stroke-width="1.4"/>
+<text x="220.0" y="186.0" font-size="15" font-weight="600" fill="#80500c" text-anchor="middle">w: 1×f vektör</text>
+<text x="220" y="316" font-size="13" font-weight="400" fill="#1f2937" text-anchor="middle">f özellik (sonuncusu yanlılık için 1)</text>
+<text x="640" y="34" font-size="17" font-weight="600" fill="#1f2937" text-anchor="middle">Çok sınıflı</text>
+<line x1="500" y1="248" x2="530.0" y2="114" stroke="#64748b" stroke-width="1.6"/>
+<line x1="500" y1="248" x2="640.0" y2="114" stroke="#64748b" stroke-width="1.6"/>
+<line x1="500" y1="248" x2="750.0" y2="114" stroke="#64748b" stroke-width="1.6"/>
+<line x1="595" y1="248" x2="530.0" y2="114" stroke="#64748b" stroke-width="1.6"/>
+<line x1="595" y1="248" x2="640.0" y2="114" stroke="#64748b" stroke-width="1.6"/>
+<line x1="595" y1="248" x2="750.0" y2="114" stroke="#64748b" stroke-width="1.6"/>
+<line x1="690" y1="248" x2="530.0" y2="114" stroke="#64748b" stroke-width="1.6"/>
+<line x1="690" y1="248" x2="640.0" y2="114" stroke="#64748b" stroke-width="1.6"/>
+<line x1="690" y1="248" x2="750.0" y2="114" stroke="#64748b" stroke-width="1.6"/>
+<line x1="785" y1="248" x2="530.0" y2="114" stroke="#64748b" stroke-width="1.6"/>
+<line x1="785" y1="248" x2="640.0" y2="114" stroke="#64748b" stroke-width="1.6"/>
+<line x1="785" y1="248" x2="750.0" y2="114" stroke="#64748b" stroke-width="1.6"/>
+<rect x="484.0" y="72" width="92" height="42" rx="8" fill="#d5f0e1" stroke="#23634e" stroke-width="1.4"/>
+<text x="530.0" y="98.0" font-size="15" font-weight="600" fill="#23634e" text-anchor="middle">ŷ₊</text>
+<rect x="594.0" y="72" width="92" height="42" rx="8" fill="#d5f0e1" stroke="#23634e" stroke-width="1.4"/>
+<text x="640.0" y="98.0" font-size="15" font-weight="600" fill="#23634e" text-anchor="middle">ŷ₋</text>
+<rect x="704.0" y="72" width="92" height="42" rx="8" fill="#d5f0e1" stroke="#23634e" stroke-width="1.4"/>
+<text x="750.0" y="98.0" font-size="15" font-weight="600" fill="#23634e" text-anchor="middle">ŷ₀</text>
+<rect x="472" y="248" width="56" height="40" rx="8" fill="#dbeafe" stroke="#2a5090" stroke-width="1.4"/>
+<text x="500.0" y="273.0" font-size="15" font-weight="600" fill="#2a5090" text-anchor="middle">x₁</text>
+<rect x="567" y="248" width="56" height="40" rx="8" fill="#dbeafe" stroke="#2a5090" stroke-width="1.4"/>
+<text x="595.0" y="273.0" font-size="15" font-weight="600" fill="#2a5090" text-anchor="middle">x₂</text>
+<rect x="662" y="248" width="56" height="40" rx="8" fill="#dbeafe" stroke="#2a5090" stroke-width="1.4"/>
+<text x="690.0" y="273.0" font-size="15" font-weight="600" fill="#2a5090" text-anchor="middle">x₃</text>
+<rect x="757" y="248" width="56" height="40" rx="8" fill="#dbeafe" stroke="#2a5090" stroke-width="1.4"/>
+<text x="785.0" y="273.0" font-size="15" font-weight="600" fill="#2a5090" text-anchor="middle">1</text>
+<rect x="570" y="166" width="140" height="30" rx="8" fill="#fdecc8" stroke="#80500c" stroke-width="1.4"/>
+<text x="640.0" y="186.0" font-size="15" font-weight="600" fill="#80500c" text-anchor="middle">W: k×f matris</text>
+<text x="640" y="316" font-size="13" font-weight="400" fill="#1f2937" text-anchor="middle">f özellik (sonuncusu yanlılık için 1)</text>
+<text x="230" y="338" font-size="13" font-weight="400" fill="#1f2937" text-anchor="middle" font-style="italic">Bir çıktı, bir ağırlık kümesi</text>
+<text x="640" y="338" font-size="13" font-weight="400" fill="#1f2937" text-anchor="middle" font-style="italic">Her sınıf için ayrı satır, çıktılar softmax ile 1’e toplanır</text>
+</svg>

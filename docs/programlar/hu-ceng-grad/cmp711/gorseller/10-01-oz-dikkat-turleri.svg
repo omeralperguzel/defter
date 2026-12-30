@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" width="900" height="300" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>Nedensel ve çift yönlü öz-dikkat</title>
+<defs><marker id="ok" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 10 5 0 10z" fill="#64748b"/></marker></defs>
+<rect x="1" y="1" width="898" height="298" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="225" y="34" font-size="17" font-weight="600" fill="#1f2937" text-anchor="middle">Nedensel (geriye bakan)</text>
+<line x1="65" y1="200" x2="65" y2="104" stroke="#cbd5e1" stroke-width="1.2"/>
+<line x1="65" y1="200" x2="145" y2="104" stroke="#cbd5e1" stroke-width="1.2"/>
+<line x1="145" y1="200" x2="145" y2="104" stroke="#cbd5e1" stroke-width="1.2"/>
+<line x1="65" y1="200" x2="225" y2="104" stroke="#80500c" stroke-width="2.4"/>
+<line x1="145" y1="200" x2="225" y2="104" stroke="#80500c" stroke-width="2.4"/>
+<line x1="225" y1="200" x2="225" y2="104" stroke="#80500c" stroke-width="2.4"/>
+<line x1="65" y1="200" x2="305" y2="104" stroke="#cbd5e1" stroke-width="1.2"/>
+<line x1="145" y1="200" x2="305" y2="104" stroke="#cbd5e1" stroke-width="1.2"/>
+<line x1="225" y1="200" x2="305" y2="104" stroke="#cbd5e1" stroke-width="1.2"/>
+<line x1="305" y1="200" x2="305" y2="104" stroke="#cbd5e1" stroke-width="1.2"/>
+<line x1="65" y1="200" x2="385" y2="104" stroke="#cbd5e1" stroke-width="1.2"/>
+<line x1="145" y1="200" x2="385" y2="104" stroke="#cbd5e1" stroke-width="1.2"/>
+<line x1="225" y1="200" x2="385" y2="104" stroke="#cbd5e1" stroke-width="1.2"/>
+<line x1="305" y1="200" x2="385" y2="104" stroke="#cbd5e1" stroke-width="1.2"/>
+<line x1="385" y1="200" x2="385" y2="104" stroke="#cbd5e1" stroke-width="1.2"/>
+<rect x="37" y="62" width="56" height="40" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4"/>
+<text x="65.0" y="87.0" font-size="15" font-weight="600" fill="#64748b" text-anchor="middle">a₁</text>
+<rect x="37" y="200" width="56" height="40" rx="8" fill="#dbeafe" stroke="#2a5090" stroke-width="1.4"/>
+<text x="65.0" y="225.0" font-size="15" font-weight="600" fill="#2a5090" text-anchor="middle">x₁</text>
+<rect x="117" y="62" width="56" height="40" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4"/>
+<text x="145.0" y="87.0" font-size="15" font-weight="600" fill="#64748b" text-anchor="middle">a₂</text>
+<rect x="117" y="200" width="56" height="40" rx="8" fill="#dbeafe" stroke="#2a5090" stroke-width="1.4"/>
+<text x="145.0" y="225.0" font-size="15" font-weight="600" fill="#2a5090" text-anchor="middle">x₂</text>
+<rect x="197" y="62" width="56" height="40" rx="8" fill="#fdecc8" stroke="#80500c" stroke-width="1.4"/>
+<text x="225.0" y="87.0" font-size="15" font-weight="600" fill="#80500c" text-anchor="middle">a₃</text>
+<rect x="197" y="200" width="56" height="40" rx="8" fill="#dbeafe" stroke="#2a5090" stroke-width="1.4"/>
+<text x="225.0" y="225.0" font-size="15" font-weight="600" fill="#2a5090" text-anchor="middle">x₃</text>
+<rect x="277" y="62" width="56" height="40" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4"/>
+<text x="305.0" y="87.0" font-size="15" font-weight="600" fill="#64748b" text-anchor="middle">a₄</text>
+<rect x="277" y="200" width="56" height="40" rx="8" fill="#dbeafe" stroke="#2a5090" stroke-width="1.4"/>
+<text x="305.0" y="225.0" font-size="15" font-weight="600" fill="#2a5090" text-anchor="middle">x₄</text>
+<rect x="357" y="62" width="56" height="40" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4"/>
+<text x="385.0" y="87.0" font-size="15" font-weight="600" fill="#64748b" text-anchor="middle">a₅</text>
+<rect x="357" y="200" width="56" height="40" rx="8" fill="#dbeafe" stroke="#2a5090" stroke-width="1.4"/>
+<text x="385.0" y="225.0" font-size="15" font-weight="600" fill="#2a5090" text-anchor="middle">x₅</text>
+<text x="225" y="274" font-size="14" font-weight="400" fill="#1f2937" text-anchor="middle" font-style="italic">a₃ yalnızca x₁, x₂, x₃ görür</text>
+<text x="675" y="34" font-size="17" font-weight="600" fill="#1f2937" text-anchor="middle">Çift yönlü</text>
+<line x1="515" y1="200" x2="515" y2="104" stroke="#cbd5e1" stroke-width="1.2"/>
+<line x1="595" y1="200" x2="515" y2="104" stroke="#cbd5e1" stroke-width="1.2"/>
+<line x1="675" y1="200" x2="515" y2="104" stroke="#cbd5e1" stroke-width="1.2"/>
+<line x1="755" y1="200" x2="515" y2="104" stroke="#cbd5e1" stroke-width="1.2"/>
+<line x1="835" y1="200" x2="515" y2="104" stroke="#cbd5e1" stroke-width="1.2"/>
+<line x1="515" y1="200" x2="595" y2="104" stroke="#cbd5e1" stroke-width="1.2"/>
+<line x1="595" y1="200" x2="595" y2="104" stroke="#cbd5e1" stroke-width="1.2"/>
+<line x1="675" y1="200" x2="595" y2="104" stroke="#cbd5e1" stroke-width="1.2"/>
+<line x1="755" y1="200" x2="595" y2="104" stroke="#cbd5e1" stroke-width="1.2"/>
+<line x1="835" y1="200" x2="595" y2="104" stroke="#cbd5e1" stroke-width="1.2"/>
+<line x1="515" y1="200" x2="675" y2="104" stroke="#80500c" stroke-width="2.4"/>
+<line x1="595" y1="200" x2="675" y2="104" stroke="#80500c" stroke-width="2.4"/>
+<line x1="675" y1="200" x2="675" y2="104" stroke="#80500c" stroke-width="2.4"/>
+<line x1="755" y1="200" x2="675" y2="104" stroke="#80500c" stroke-width="2.4"/>
+<line x1="835" y1="200" x2="675" y2="104" stroke="#80500c" stroke-width="2.4"/>
+<line x1="515" y1="200" x2="755" y2="104" stroke="#cbd5e1" stroke-width="1.2"/>
+<line x1="595" y1="200" x2="755" y2="104" stroke="#cbd5e1" stroke-width="1.2"/>
+<line x1="675" y1="200" x2="755" y2="104" stroke="#cbd5e1" stroke-width="1.2"/>
+<line x1="755" y1="200" x2="755" y2="104" stroke="#cbd5e1" stroke-width="1.2"/>
+<line x1="835" y1="200" x2="755" y2="104" stroke="#cbd5e1" stroke-width="1.2"/>
+<line x1="515" y1="200" x2="835" y2="104" stroke="#cbd5e1" stroke-width="1.2"/>
+<line x1="595" y1="200" x2="835" y2="104" stroke="#cbd5e1" stroke-width="1.2"/>
+<line x1="675" y1="200" x2="835" y2="104" stroke="#cbd5e1" stroke-width="1.2"/>
+<line x1="755" y1="200" x2="835" y2="104" stroke="#cbd5e1" stroke-width="1.2"/>
+<line x1="835" y1="200" x2="835" y2="104" stroke="#cbd5e1" stroke-width="1.2"/>
+<rect x="487" y="62" width="56" height="40" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4"/>
+<text x="515.0" y="87.0" font-size="15" font-weight="600" fill="#64748b" text-anchor="middle">a₁</text>
+<rect x="487" y="200" width="56" height="40" rx="8" fill="#dbeafe" stroke="#2a5090" stroke-width="1.4"/>
+<text x="515.0" y="225.0" font-size="15" font-weight="600" fill="#2a5090" text-anchor="middle">x₁</text>
+<rect x="567" y="62" width="56" height="40" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4"/>
+<text x="595.0" y="87.0" font-size="15" font-weight="600" fill="#64748b" text-anchor="middle">a₂</text>
+<rect x="567" y="200" width="56" height="40" rx="8" fill="#dbeafe" stroke="#2a5090" stroke-width="1.4"/>
+<text x="595.0" y="225.0" font-size="15" font-weight="600" fill="#2a5090" text-anchor="middle">x₂</text>
+<rect x="647" y="62" width="56" height="40" rx="8" fill="#fdecc8" stroke="#80500c" stroke-width="1.4"/>
+<text x="675.0" y="87.0" font-size="15" font-weight="600" fill="#80500c" text-anchor="middle">a₃</text>
+<rect x="647" y="200" width="56" height="40" rx="8" fill="#dbeafe" stroke="#2a5090" stroke-width="1.4"/>
+<text x="675.0" y="225.0" font-size="15" font-weight="600" fill="#2a5090" text-anchor="middle">x₃</text>
+<rect x="727" y="62" width="56" height="40" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4"/>
+<text x="755.0" y="87.0" font-size="15" font-weight="600" fill="#64748b" text-anchor="middle">a₄</text>
+<rect x="727" y="200" width="56" height="40" rx="8" fill="#dbeafe" stroke="#2a5090" stroke-width="1.4"/>
+<text x="755.0" y="225.0" font-size="15" font-weight="600" fill="#2a5090" text-anchor="middle">x₄</text>
+<rect x="807" y="62" width="56" height="40" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4"/>
+<text x="835.0" y="87.0" font-size="15" font-weight="600" fill="#64748b" text-anchor="middle">a₅</text>
+<rect x="807" y="200" width="56" height="40" rx="8" fill="#dbeafe" stroke="#2a5090" stroke-width="1.4"/>
+<text x="835.0" y="225.0" font-size="15" font-weight="600" fill="#2a5090" text-anchor="middle">x₅</text>
+<text x="675" y="274" font-size="14" font-weight="400" fill="#1f2937" text-anchor="middle" font-style="italic">a₃ bütün girdileri görür</text>
+</svg>

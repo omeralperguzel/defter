@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" width="640" height="320" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>cherry, digital ve information vektörleri arasındaki açılar</title>
+<defs><marker id="ok" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 10 5 0 10z" fill="#64748b"/></marker></defs>
+<rect x="1" y="1" width="638" height="318" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+<line x1="70" y1="270" x2="610" y2="270" stroke="#64748b" stroke-width="1.6" marker-end="url(#ok)"/>
+<line x1="70" y1="270" x2="70" y2="28" stroke="#64748b" stroke-width="1.6" marker-end="url(#ok)"/>
+<line x1="70.0" y1="270.0" x2="70.3" y2="93.4" stroke="#b42318" stroke-width="2" /><polygon points="70.3,84.4 75.3,95.4 65.3,95.4" fill="#b42318"/>
+<line x1="70.0" y1="270.0" x2="311.5" y2="268.0" stroke="#80500c" stroke-width="3" /><polygon points="320.5,267.9 309.5,273.0 309.5,263.0" fill="#80500c"/>
+<line x1="70.0" y1="270.0" x2="559.8" y2="267.9" stroke="#2a5090" stroke-width="2" /><polygon points="568.8,267.9 557.8,272.9 557.7,262.9" fill="#2a5090"/>
+<text x="82.3" y="90.36000000000001" font-size="15" font-weight="600" fill="#b42318" text-anchor="start">cherry</text>
+<text x="310.5" y="255.89999999999998" font-size="15" font-weight="600" fill="#80500c" text-anchor="middle">digital</text>
+<text x="548.75" y="255.89999999999998" font-size="15" font-weight="600" fill="#2a5090" text-anchor="middle">information</text>
+<path d="M70 200 A70 70 0 0 1 140 269" fill="none" stroke="#64748b" stroke-width="1.4"/>
+<text x="150" y="215" font-size="14" font-weight="400" fill="#1f2937" text-anchor="start">büyük açı → kosinüs ≈ 0</text>
+<text x="300" y="300" font-size="14" font-weight="400" fill="#1f2937" text-anchor="middle">küçük açı → kosinüs ≈ 1</text>
+<text x="585" y="295" font-size="13" font-weight="400" fill="#1f2937" text-anchor="middle">computer</text>
+<text x="100" y="38" font-size="13" font-weight="400" fill="#1f2937" text-anchor="middle">pie</text>
+<text x="420" y="60" font-size="13" font-weight="400" fill="#1f2937" text-anchor="middle" font-style="italic">Eksenlerin ölçekleri farklıdır.</text>
+</svg>

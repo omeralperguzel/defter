@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 350" width="820" height="350" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>Ebeveyn işaretlemesi</title>
+<defs><marker id="ok" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 10 5 0 10z" fill="#64748b"/></marker></defs>
+<rect x="1" y="1" width="818" height="348" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="200" y="30" font-size="15" font-weight="600" fill="#1f2937" text-anchor="middle">Yalın PCFG ağacı</text>
+<text x="610" y="30" font-size="15" font-weight="600" fill="#1f2937" text-anchor="middle">Ebeveyn işaretli ağaç</text>
+<text x="65.0" y="307" font-size="15" font-weight="400" fill="#1f2937" text-anchor="middle" font-style="italic">I</text>
+<line x1="65.0" y1="195.0" x2="65.0" y2="291.0" stroke="#64748b" stroke-width="1.3"/>
+<text x="65.0" y="191" font-size="15" font-weight="600" fill="#2a5090" text-anchor="middle">PRP</text>
+<line x1="65.0" y1="137.0" x2="65.0" y2="175.0" stroke="#64748b" stroke-width="1.3"/>
+<text x="65.0" y="133" font-size="15" font-weight="600" fill="#2a5090" text-anchor="middle">NP</text>
+<text x="155.0" y="307" font-size="15" font-weight="400" fill="#1f2937" text-anchor="middle" font-style="italic">need</text>
+<line x1="155.0" y1="195.0" x2="155.0" y2="291.0" stroke="#64748b" stroke-width="1.3"/>
+<text x="155.0" y="191" font-size="15" font-weight="600" fill="#2a5090" text-anchor="middle">VBD</text>
+<text x="245.0" y="307" font-size="15" font-weight="400" fill="#1f2937" text-anchor="middle" font-style="italic">a</text>
+<line x1="245.0" y1="253.0" x2="245.0" y2="291.0" stroke="#64748b" stroke-width="1.3"/>
+<text x="245.0" y="249" font-size="15" font-weight="600" fill="#2a5090" text-anchor="middle">DT</text>
+<text x="335.0" y="307" font-size="15" font-weight="400" fill="#1f2937" text-anchor="middle" font-style="italic">flight</text>
+<line x1="335.0" y1="253.0" x2="335.0" y2="291.0" stroke="#64748b" stroke-width="1.3"/>
+<text x="335.0" y="249" font-size="15" font-weight="600" fill="#2a5090" text-anchor="middle">NN</text>
+<line x1="290.0" y1="195.0" x2="245.0" y2="233.0" stroke="#64748b" stroke-width="1.3"/>
+<line x1="290.0" y1="195.0" x2="335.0" y2="233.0" stroke="#64748b" stroke-width="1.3"/>
+<text x="290.0" y="191" font-size="15" font-weight="600" fill="#2a5090" text-anchor="middle">NP</text>
+<line x1="222.5" y1="137.0" x2="155.0" y2="175.0" stroke="#64748b" stroke-width="1.3"/>
+<line x1="222.5" y1="137.0" x2="290.0" y2="175.0" stroke="#64748b" stroke-width="1.3"/>
+<text x="222.5" y="133" font-size="15" font-weight="600" fill="#2a5090" text-anchor="middle">VP</text>
+<line x1="143.8" y1="79.0" x2="65.0" y2="117.0" stroke="#64748b" stroke-width="1.3"/>
+<line x1="143.8" y1="79.0" x2="222.5" y2="117.0" stroke="#64748b" stroke-width="1.3"/>
+<text x="143.75" y="75" font-size="15" font-weight="600" fill="#2a5090" text-anchor="middle">S</text>
+<text x="476.25" y="307" font-size="15" font-weight="400" fill="#1f2937" text-anchor="middle" font-style="italic">I</text>
+<line x1="476.2" y1="195.0" x2="476.2" y2="291.0" stroke="#64748b" stroke-width="1.3"/>
+<text x="476.25" y="191" font-size="15" font-weight="600" fill="#2a5090" text-anchor="middle">PRP</text>
+<line x1="476.2" y1="137.0" x2="476.2" y2="175.0" stroke="#64748b" stroke-width="1.3"/>
+<text x="476.25" y="133" font-size="15" font-weight="600" fill="#80500c" text-anchor="middle">NP^S</text>
+<text x="568.75" y="307" font-size="15" font-weight="400" fill="#1f2937" text-anchor="middle" font-style="italic">need</text>
+<line x1="568.8" y1="195.0" x2="568.8" y2="291.0" stroke="#64748b" stroke-width="1.3"/>
+<text x="568.75" y="191" font-size="15" font-weight="600" fill="#2a5090" text-anchor="middle">VBD</text>
+<text x="661.25" y="307" font-size="15" font-weight="400" fill="#1f2937" text-anchor="middle" font-style="italic">a</text>
+<line x1="661.2" y1="253.0" x2="661.2" y2="291.0" stroke="#64748b" stroke-width="1.3"/>
+<text x="661.25" y="249" font-size="15" font-weight="600" fill="#2a5090" text-anchor="middle">DT</text>
+<text x="753.75" y="307" font-size="15" font-weight="400" fill="#1f2937" text-anchor="middle" font-style="italic">flight</text>
+<line x1="753.8" y1="253.0" x2="753.8" y2="291.0" stroke="#64748b" stroke-width="1.3"/>
+<text x="753.75" y="249" font-size="15" font-weight="600" fill="#2a5090" text-anchor="middle">NN</text>
+<line x1="707.5" y1="195.0" x2="661.2" y2="233.0" stroke="#64748b" stroke-width="1.3"/>
+<line x1="707.5" y1="195.0" x2="753.8" y2="233.0" stroke="#64748b" stroke-width="1.3"/>
+<text x="707.5" y="191" font-size="15" font-weight="600" fill="#80500c" text-anchor="middle">NP^VP</text>
+<line x1="638.1" y1="137.0" x2="568.8" y2="175.0" stroke="#64748b" stroke-width="1.3"/>
+<line x1="638.1" y1="137.0" x2="707.5" y2="175.0" stroke="#64748b" stroke-width="1.3"/>
+<text x="638.125" y="133" font-size="15" font-weight="600" fill="#80500c" text-anchor="middle">VP^S</text>
+<line x1="557.2" y1="79.0" x2="476.2" y2="117.0" stroke="#64748b" stroke-width="1.3"/>
+<line x1="557.2" y1="79.0" x2="638.1" y2="117.0" stroke="#64748b" stroke-width="1.3"/>
+<text x="557.1875" y="75" font-size="15" font-weight="600" fill="#2a5090" text-anchor="middle">S</text>
+</svg>

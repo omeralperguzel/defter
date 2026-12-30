@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 400" width="700" height="400" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>Gerçek sözcük hatalarında aday kafesi</title>
+<defs><marker id="ok" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 10 5 0 10z" fill="#64748b"/></marker></defs>
+<rect x="1" y="1" width="698" height="398" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+<line x1="137.61902986730001" y1="109.60317164455" x2="320.4081822850357" y2="140.06803038083928" stroke="#cbd5e1" stroke-width="1" marker-end="url(#ok)"/>
+<line x1="135.12715829980536" y1="117.35418616407097" x2="323.07804467878" y2="209.76337196706683" stroke="#cbd5e1" stroke-width="1" marker-end="url(#ok)"/>
+<line x1="131.68689957242594" y1="122.71096798414787" x2="326.7640361724008" y2="282.0239628741273" stroke="#cbd5e1" stroke-width="1" marker-end="url(#ok)"/>
+<line x1="137.65549188289992" y1="178.62121378520752" x2="320.36911583975007" y2="149.69155665870625" stroke="#cbd5e1" stroke-width="1" marker-end="url(#ok)"/>
+<line x1="137.61902986730001" y1="187.60317164455" x2="320.4081822850357" y2="218.06803038083928" stroke="#cbd5e1" stroke-width="1" marker-end="url(#ok)"/>
+<line x1="135.12715829980536" y1="195.35418616407097" x2="323.07804467878" y2="287.7633719670668" stroke="#cbd5e1" stroke-width="1" marker-end="url(#ok)"/>
+<line x1="135.20977067957443" y1="248.81527750487237" x2="322.9895314147417" y2="158.05505981620817" stroke="#cbd5e1" stroke-width="1" marker-end="url(#ok)"/>
+<line x1="137.65549188289992" y1="256.6212137852075" x2="320.36911583975007" y2="227.69155665870625" stroke="#cbd5e1" stroke-width="1" marker-end="url(#ok)"/>
+<line x1="137.61902986730001" y1="265.60317164455" x2="320.4081822850357" y2="296.0680303808393" stroke="#cbd5e1" stroke-width="1" marker-end="url(#ok)"/>
+<line x1="131.77552827877892" y1="321.3981146413204" x2="326.66907684416543" y2="163.8591628842996" stroke="#cbd5e1" stroke-width="1" marker-end="url(#ok)"/>
+<line x1="135.20977067957443" y1="326.81527750487237" x2="322.9895314147417" y2="236.05505981620817" stroke="#cbd5e1" stroke-width="1" marker-end="url(#ok)"/>
+<line x1="137.65549188289992" y1="334.6212137852075" x2="320.36911583975007" y2="305.69155665870625" stroke="#80500c" stroke-width="3" marker-end="url(#ok)"/>
+<line x1="377.6190298673" y1="140.39682835545" x2="560.4081822850357" y2="109.93196961916072" stroke="#cbd5e1" stroke-width="1" marker-end="url(#ok)"/>
+<line x1="377.6554918828999" y1="149.37878621479248" x2="560.3691158397501" y2="178.30844334129375" stroke="#cbd5e1" stroke-width="1" marker-end="url(#ok)"/>
+<line x1="375.20977067957443" y1="157.18472249512763" x2="562.9895314147417" y2="247.94494018379183" stroke="#cbd5e1" stroke-width="1" marker-end="url(#ok)"/>
+<line x1="371.7755282787789" y1="162.60188535867962" x2="566.6690768441655" y2="320.1408371157004" stroke="#cbd5e1" stroke-width="1" marker-end="url(#ok)"/>
+<line x1="375.1271582998054" y1="210.64581383592903" x2="563.07804467878" y2="118.23662803293318" stroke="#cbd5e1" stroke-width="1" marker-end="url(#ok)"/>
+<line x1="377.6190298673" y1="218.39682835545" x2="560.4081822850357" y2="187.93196961916072" stroke="#cbd5e1" stroke-width="1" marker-end="url(#ok)"/>
+<line x1="377.6554918828999" y1="227.37878621479248" x2="560.3691158397501" y2="256.30844334129375" stroke="#cbd5e1" stroke-width="1" marker-end="url(#ok)"/>
+<line x1="375.20977067957443" y1="235.18472249512763" x2="562.9895314147417" y2="325.9449401837918" stroke="#cbd5e1" stroke-width="1" marker-end="url(#ok)"/>
+<line x1="371.68689957242594" y1="283.2890320158521" x2="566.7640361724008" y2="123.97603712587272" stroke="#cbd5e1" stroke-width="1" marker-end="url(#ok)"/>
+<line x1="375.1271582998054" y1="288.645813835929" x2="563.07804467878" y2="196.23662803293317" stroke="#cbd5e1" stroke-width="1" marker-end="url(#ok)"/>
+<line x1="377.6190298673" y1="296.39682835545" x2="560.4081822850357" y2="265.9319696191607" stroke="#80500c" stroke-width="3" marker-end="url(#ok)"/>
+<line x1="377.6554918828999" y1="305.3787862147925" x2="560.3691158397501" y2="334.30844334129375" stroke="#cbd5e1" stroke-width="1" marker-end="url(#ok)"/>
+<text x="110" y="44" font-size="18" font-weight="600" fill="#1f2937" text-anchor="middle">two</text>
+<text x="110" y="62" font-size="12" font-weight="400" fill="#1f2937" text-anchor="middle" font-style="italic">yazılan</text>
+<circle cx="110" cy="105" r="28" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6"/>
+<text x="110" y="110" font-size="15" font-weight="600" fill="#64748b" text-anchor="middle">to</text>
+<circle cx="110" cy="183" r="28" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6"/>
+<text x="110" y="188" font-size="15" font-weight="600" fill="#64748b" text-anchor="middle">tao</text>
+<circle cx="110" cy="261" r="28" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6"/>
+<text x="110" y="266" font-size="15" font-weight="600" fill="#64748b" text-anchor="middle">too</text>
+<circle cx="110" cy="339" r="28" fill="#fdecc8" stroke="#80500c" stroke-width="1.6"/>
+<text x="110" y="344" font-size="15" font-weight="600" fill="#80500c" text-anchor="middle">two</text>
+<text x="350" y="44" font-size="18" font-weight="600" fill="#1f2937" text-anchor="middle">of</text>
+<text x="350" y="62" font-size="12" font-weight="400" fill="#1f2937" text-anchor="middle" font-style="italic">yazılan</text>
+<circle cx="350" cy="145" r="28" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6"/>
+<text x="350" y="150" font-size="15" font-weight="600" fill="#64748b" text-anchor="middle">off</text>
+<circle cx="350" cy="223" r="28" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6"/>
+<text x="350" y="228" font-size="15" font-weight="600" fill="#64748b" text-anchor="middle">on</text>
+<circle cx="350" cy="301" r="28" fill="#fdecc8" stroke="#80500c" stroke-width="1.6"/>
+<text x="350" y="306" font-size="15" font-weight="600" fill="#80500c" text-anchor="middle">of</text>
+<text x="590" y="44" font-size="18" font-weight="600" fill="#1f2937" text-anchor="middle">thew</text>
+<text x="590" y="62" font-size="12" font-weight="400" fill="#1f2937" text-anchor="middle" font-style="italic">yazılan</text>
+<circle cx="590" cy="105" r="28" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6"/>
+<text x="590" y="110" font-size="15" font-weight="600" fill="#64748b" text-anchor="middle">threw</text>
+<circle cx="590" cy="183" r="28" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6"/>
+<text x="590" y="188" font-size="15" font-weight="600" fill="#64748b" text-anchor="middle">thaw</text>
+<circle cx="590" cy="261" r="28" fill="#fdecc8" stroke="#80500c" stroke-width="1.6"/>
+<text x="590" y="266" font-size="15" font-weight="600" fill="#80500c" text-anchor="middle">the</text>
+<circle cx="590" cy="339" r="28" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6"/>
+<text x="590" y="344" font-size="15" font-weight="600" fill="#64748b" text-anchor="middle">thew</text>
+</svg>

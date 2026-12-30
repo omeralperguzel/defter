@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 360" width="940" height="360" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>Pencere boyu 3 olan ileri beslemeli sinirsel dil modeli</title>
+<defs><marker id="ok" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 10 5 0 10z" fill="#64748b"/></marker></defs>
+<rect x="1" y="1" width="938" height="358" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+<rect x="20" y="60" width="70" height="44" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4"/>
+<text x="55.0" y="87.0" font-size="15" font-weight="600" fill="#64748b" text-anchor="middle">for</text>
+<line x1="92" y1="82" x2="128" y2="82" stroke="#64748b" stroke-width="1.6" marker-end="url(#ok)"/>
+<rect x="130" y="60" width="110" height="44" rx="8" fill="#dbeafe" stroke="#2a5090" stroke-width="1.4"/>
+<text x="185.0" y="77.5" font-size="15" font-weight="600" fill="#2a5090" text-anchor="middle">one-hot</text>
+<text x="185.0" y="96.5" font-size="13" font-weight="400" fill="#1f2937" text-anchor="middle">|V|×1</text>
+<line x1="242" y1="82" x2="298" y2="82" stroke="#64748b" stroke-width="1.6" marker-end="url(#ok)"/>
+<text x="270" y="74" font-size="15" font-weight="600" fill="#80500c" text-anchor="middle">E</text>
+<rect x="300" y="60" width="110" height="44" rx="8" fill="#d5f0e1" stroke="#23634e" stroke-width="1.4"/>
+<text x="355.0" y="77.5" font-size="15" font-weight="600" fill="#23634e" text-anchor="middle">gömme</text>
+<text x="355.0" y="96.5" font-size="13" font-weight="400" fill="#1f2937" text-anchor="middle">d×1</text>
+<line x1="412" y1="82" x2="448" y2="172" stroke="#64748b" stroke-width="1.6" marker-end="url(#ok)"/>
+<rect x="20" y="150" width="70" height="44" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4"/>
+<text x="55.0" y="177.0" font-size="15" font-weight="600" fill="#64748b" text-anchor="middle">all</text>
+<line x1="92" y1="172" x2="128" y2="172" stroke="#64748b" stroke-width="1.6" marker-end="url(#ok)"/>
+<rect x="130" y="150" width="110" height="44" rx="8" fill="#dbeafe" stroke="#2a5090" stroke-width="1.4"/>
+<text x="185.0" y="167.5" font-size="15" font-weight="600" fill="#2a5090" text-anchor="middle">one-hot</text>
+<text x="185.0" y="186.5" font-size="13" font-weight="400" fill="#1f2937" text-anchor="middle">|V|×1</text>
+<line x1="242" y1="172" x2="298" y2="172" stroke="#64748b" stroke-width="1.6" marker-end="url(#ok)"/>
+<text x="270" y="164" font-size="15" font-weight="600" fill="#80500c" text-anchor="middle">E</text>
+<rect x="300" y="150" width="110" height="44" rx="8" fill="#d5f0e1" stroke="#23634e" stroke-width="1.4"/>
+<text x="355.0" y="167.5" font-size="15" font-weight="600" fill="#23634e" text-anchor="middle">gömme</text>
+<text x="355.0" y="186.5" font-size="13" font-weight="400" fill="#1f2937" text-anchor="middle">d×1</text>
+<line x1="412" y1="172" x2="448" y2="172" stroke="#64748b" stroke-width="1.6" marker-end="url(#ok)"/>
+<rect x="20" y="240" width="70" height="44" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4"/>
+<text x="55.0" y="267.0" font-size="15" font-weight="600" fill="#64748b" text-anchor="middle">the</text>
+<line x1="92" y1="262" x2="128" y2="262" stroke="#64748b" stroke-width="1.6" marker-end="url(#ok)"/>
+<rect x="130" y="240" width="110" height="44" rx="8" fill="#dbeafe" stroke="#2a5090" stroke-width="1.4"/>
+<text x="185.0" y="257.5" font-size="15" font-weight="600" fill="#2a5090" text-anchor="middle">one-hot</text>
+<text x="185.0" y="276.5" font-size="13" font-weight="400" fill="#1f2937" text-anchor="middle">|V|×1</text>
+<line x1="242" y1="262" x2="298" y2="262" stroke="#64748b" stroke-width="1.6" marker-end="url(#ok)"/>
+<text x="270" y="254" font-size="15" font-weight="600" fill="#80500c" text-anchor="middle">E</text>
+<rect x="300" y="240" width="110" height="44" rx="8" fill="#d5f0e1" stroke="#23634e" stroke-width="1.4"/>
+<text x="355.0" y="257.5" font-size="15" font-weight="600" fill="#23634e" text-anchor="middle">gömme</text>
+<text x="355.0" y="276.5" font-size="13" font-weight="400" fill="#1f2937" text-anchor="middle">d×1</text>
+<line x1="412" y1="262" x2="448" y2="172" stroke="#64748b" stroke-width="1.6" marker-end="url(#ok)"/>
+<rect x="450" y="60" width="90" height="224" rx="8" fill="#d5f0e1" stroke="#23634e" stroke-width="1.4"/>
+<text x="495.0" y="158.0" font-size="15" font-weight="600" fill="#23634e" text-anchor="middle">e</text>
+<text x="495.0" y="177.0" font-size="13" font-weight="400" fill="#1f2937" text-anchor="middle">birleşik</text>
+<text x="495.0" y="196.0" font-size="13" font-weight="400" fill="#1f2937" text-anchor="middle">3d×1</text>
+<line x1="542" y1="172" x2="608" y2="172" stroke="#64748b" stroke-width="1.6" marker-end="url(#ok)"/>
+<text x="575" y="162" font-size="14" font-weight="600" fill="#80500c" text-anchor="middle">W, b</text>
+<rect x="610" y="90" width="90" height="164" rx="8" fill="#f3dcec" stroke="#76456c" stroke-width="1.4"/>
+<text x="655.0" y="158.0" font-size="15" font-weight="600" fill="#76456c" text-anchor="middle">h</text>
+<text x="655.0" y="177.0" font-size="13" font-weight="400" fill="#1f2937" text-anchor="middle">gizli</text>
+<text x="655.0" y="196.0" font-size="13" font-weight="400" fill="#1f2937" text-anchor="middle">dₕ×1</text>
+<line x1="702" y1="172" x2="768" y2="172" stroke="#64748b" stroke-width="1.6" marker-end="url(#ok)"/>
+<text x="735" y="162" font-size="14" font-weight="600" fill="#80500c" text-anchor="middle">U</text>
+<rect x="770" y="60" width="150" height="224" rx="8" fill="#fdecc8" stroke="#80500c" stroke-width="1.4"/>
+<text x="845.0" y="148.5" font-size="15" font-weight="600" fill="#80500c" text-anchor="middle">softmax</text>
+<text x="845.0" y="167.5" font-size="13" font-weight="400" fill="#1f2937" text-anchor="middle">P(fish | …)</text>
+<text x="845.0" y="186.5" font-size="13" font-weight="400" fill="#1f2937" text-anchor="middle">P(do | …)</text>
+<text x="845.0" y="205.5" font-size="13" font-weight="400" fill="#1f2937" text-anchor="middle">|V|×1</text>
+<text x="470" y="335" font-size="14" font-weight="400" fill="#1f2937" text-anchor="middle" font-style="italic">E üç konumda da aynıdır. Boyutlar: E d×|V|, W dₕ×3d, U |V|×dₕ</text>
+</svg>

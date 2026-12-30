@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 300" width="940" height="300" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>Türkçe adın çekim eki sırası</title>
+<defs><marker id="ok" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 10 5 0 10z" fill="#64748b"/></marker></defs>
+<rect x="1" y="1" width="938" height="298" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+<rect x="20" y="40" width="196" height="120" rx="8" fill="#dbeafe" stroke="#2a5090" stroke-width="1.4"/>
+<text x="118.0" y="95.5" font-size="15" font-weight="600" fill="#2a5090" text-anchor="middle">Kök</text>
+<text x="118.0" y="114.5" font-size="13" font-weight="400" fill="#1f2937" text-anchor="middle">ad</text>
+<line x1="217" y1="100" x2="250" y2="100" stroke="#64748b" stroke-width="1.6" marker-end="url(#ok)"/>
+<rect x="252" y="40" width="196" height="120" rx="8" fill="#d5f0e1" stroke="#23634e" stroke-width="1.4"/>
+<text x="350.0" y="86.0" font-size="15" font-weight="600" fill="#23634e" text-anchor="middle">Sayı</text>
+<text x="350.0" y="105.0" font-size="13" font-weight="400" fill="#1f2937" text-anchor="middle">+A3sg: 0</text>
+<text x="350.0" y="124.0" font-size="13" font-weight="400" fill="#1f2937" text-anchor="middle">+A3pl: +lAr</text>
+<line x1="449" y1="100" x2="482" y2="100" stroke="#64748b" stroke-width="1.6" marker-end="url(#ok)"/>
+<rect x="484" y="40" width="196" height="120" rx="8" fill="#fdecc8" stroke="#80500c" stroke-width="1.4"/>
+<text x="582.0" y="76.5" font-size="15" font-weight="600" fill="#80500c" text-anchor="middle">İyelik</text>
+<text x="582.0" y="95.5" font-size="13" font-weight="400" fill="#1f2937" text-anchor="middle">+Pnon: 0</text>
+<text x="582.0" y="114.5" font-size="13" font-weight="400" fill="#1f2937" text-anchor="middle">+P1sg: +Hm</text>
+<text x="582.0" y="133.5" font-size="13" font-weight="400" fill="#1f2937" text-anchor="middle">+P3sg: +sH</text>
+<line x1="681" y1="100" x2="714" y2="100" stroke="#64748b" stroke-width="1.6" marker-end="url(#ok)"/>
+<rect x="716" y="40" width="196" height="120" rx="8" fill="#f3dcec" stroke="#76456c" stroke-width="1.4"/>
+<text x="814.0" y="67.0" font-size="15" font-weight="600" fill="#76456c" text-anchor="middle">Durum</text>
+<text x="814.0" y="86.0" font-size="13" font-weight="400" fill="#1f2937" text-anchor="middle">+Nom: 0</text>
+<text x="814.0" y="105.0" font-size="13" font-weight="400" fill="#1f2937" text-anchor="middle">+Dat: +yA</text>
+<text x="814.0" y="124.0" font-size="13" font-weight="400" fill="#1f2937" text-anchor="middle">+Loc: +DA</text>
+<text x="814.0" y="143.0" font-size="13" font-weight="400" fill="#1f2937" text-anchor="middle">+Abl: +DAn</text>
+<text x="118" y="205" font-size="15" font-weight="600" fill="#1f2937" text-anchor="middle">masa</text>
+<text x="118" y="235" font-size="19" font-weight="600" fill="#80500c" text-anchor="middle">masa</text>
+<text x="350" y="205" font-size="15" font-weight="600" fill="#1f2937" text-anchor="middle">+A3pl</text>
+<text x="350" y="235" font-size="19" font-weight="600" fill="#80500c" text-anchor="middle">lar</text>
+<text x="582" y="205" font-size="15" font-weight="600" fill="#1f2937" text-anchor="middle">+P1sg</text>
+<text x="582" y="235" font-size="19" font-weight="600" fill="#80500c" text-anchor="middle">ım</text>
+<text x="814" y="205" font-size="15" font-weight="600" fill="#1f2937" text-anchor="middle">+Abl</text>
+<text x="814" y="235" font-size="19" font-weight="600" fill="#80500c" text-anchor="middle">dan</text>
+<text x="470" y="275" font-size="15" font-weight="400" fill="#1f2937" text-anchor="middle" font-style="italic">masalarımdan = masa+Noun+A3pl+P1sg+Abl</text>
+</svg>

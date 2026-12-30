@@ -5,6 +5,7 @@ const programs = '/programlar/'
 const tedu = { text: 'TEDÜ Bilgisayar Mühendisliği', link: programs + 'tedu-cmpe-ug/' }
 const hacettepe = { text: 'Hacettepe Bilgisayar Mühendisliği', link: programs + 'hu-ceng-grad/' }
 const cmp634 = hacettepe.link + 'cmp634/'
+const cmp711 = hacettepe.link + 'cmp711/'
 const cmp716 = hacettepe.link + 'cmp716/'
 const trainings = '/egitimler/'
 const chip = trainings + 'cip-tasarimi/'
@@ -79,7 +80,37 @@ export default defineConfig({
                 { text: 'Komut Boru Hattı ve Tehlikeler', link: cmp634 + 'komut-boru-hatti-ve-tehlikeler' },
               ],
             },
-            ...courseLinks(hacettepe.link, ['CMP642', 'CMP674', 'CMP712']),
+            ...courseLinks(hacettepe.link, ['CMP642', 'CMP674']),
+            {
+              text: 'CMP711',
+              link: cmp711,
+              collapsed: false,
+              items: [
+                { text: 'Doğal dil işlemeye giriş', link: cmp711 + '01-dogal-dil-islemeye-giris' },
+                { text: 'Düzenli ifadeler ve metin normalleştirme', link: cmp711 + '02-1a-duzenli-ifadeler-ve-metin-normallestirme' },
+                { text: 'Alt sözcük sözcükleme ve BPE', link: cmp711 + '02-1b-alt-sozcuk-sozcukleme-ve-bpe' },
+                { text: 'En küçük düzenleme uzaklığı', link: cmp711 + '02-2-en-kucuk-duzenleme-uzakligi' },
+                { text: 'N-gram dil modelleri', link: cmp711 + '03a-n-gram-dil-modelleri' },
+                { text: 'Dil modellerinde düzleştirme', link: cmp711 + '03b-dil-modellerinde-duzlestirme' },
+                { text: 'Yazım düzeltme ve gürültülü kanal', link: cmp711 + '04-1-yazim-duzeltme-ve-gurultulu-kanal' },
+                { text: 'Sözcük türü etiketleme', link: cmp711 + '04-2-sozcuk-turu-etiketleme' },
+                { text: 'Metin sınıflandırma ve Naive Bayes', link: cmp711 + '05-metin-siniflandirma-ve-naive-bayes' },
+                { text: 'Lojistik regresyon', link: cmp711 + '06-lojistik-regresyon' },
+                { text: 'Sözcük anlamı ve sayım vektörleri', link: cmp711 + '07a-sozcuk-anlami-ve-sayim-vektorleri' },
+                { text: 'Word2vec ve gömmeler', link: cmp711 + '07b-word2vec-ve-gommeler' },
+                { text: 'Yapay sinir ağları', link: cmp711 + '08a-yapay-sinir-aglari' },
+                { text: 'İleri beslemeli sinirsel dil modeli', link: cmp711 + '08b-ileri-beslemeli-sinirsel-dil-modeli' },
+                { text: 'Tekrarlayan sinir ağları', link: cmp711 + '09a-tekrarlayan-sinir-aglari' },
+                { text: 'LSTM, kodlayıcı-çözücü ve dikkat', link: cmp711 + '09b-lstm-ve-kodlayici-cozucu' },
+                { text: 'Transformer mimarisi', link: cmp711 + '10a-transformer-mimarisi' },
+                { text: 'Büyük dil modelleri', link: cmp711 + '10b-buyuk-dil-modelleri' },
+                { text: 'Çift yönlü kodlayıcılar ve BERT', link: cmp711 + '11-cift-yonlu-kodlayicilar-ve-bert' },
+                { text: 'Biçimbilimsel işleme', link: cmp711 + '12-bicimbilimsel-isleme' },
+                { text: 'Sözdizimsel ayrıştırma', link: cmp711 + '13-1-sozdizimsel-ayristirma' },
+                { text: 'İstatistiksel ayrıştırma', link: cmp711 + '13-2-istatistiksel-ayristirma' },
+              ],
+            },
+            ...courseLinks(hacettepe.link, ['CMP712']),
             {
               text: 'CMP716',
               link: cmp716,
@@ -130,6 +161,7 @@ export default defineConfig({
             { text: 'Sayısal tasarım', link: glossary + '#sayisal-tasarim' },
             { text: 'Transkriptomik', link: glossary + '#transkriptomik' },
             { text: 'Evrimsel hesaplama', link: glossary + '#evrimsel-hesaplama' },
+            { text: 'Doğal dil işleme', link: glossary + '#dogal-dil-isleme' },
           ],
         },
       ],

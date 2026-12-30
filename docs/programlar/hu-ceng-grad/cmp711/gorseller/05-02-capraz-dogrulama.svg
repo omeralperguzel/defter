@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" width="760" height="300" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>5 katlı çapraz doğrulama</title>
+<defs><marker id="ok" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 10 5 0 10z" fill="#64748b"/></marker></defs>
+<rect x="1" y="1" width="758" height="298" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="70" y="54" font-size="15" font-weight="400" fill="#1f2937" text-anchor="middle">1. tur</text>
+<rect x="130" y="32" width="110" height="34" rx="8" fill="#fdecc8" stroke="#80500c" stroke-width="1.4"/>
+<text x="185.0" y="54.0" font-size="15" font-weight="600" fill="#80500c" text-anchor="middle">Doğrulama</text>
+<rect x="246" y="32" width="110" height="34" rx="8" fill="#dbeafe" stroke="#2a5090" stroke-width="1.4"/>
+<text x="301.0" y="54.0" font-size="15" font-weight="400" fill="#1f2937" text-anchor="middle">Eğitim</text>
+<rect x="362" y="32" width="110" height="34" rx="8" fill="#dbeafe" stroke="#2a5090" stroke-width="1.4"/>
+<text x="417.0" y="54.0" font-size="15" font-weight="400" fill="#1f2937" text-anchor="middle">Eğitim</text>
+<rect x="478" y="32" width="110" height="34" rx="8" fill="#dbeafe" stroke="#2a5090" stroke-width="1.4"/>
+<text x="533.0" y="54.0" font-size="15" font-weight="400" fill="#1f2937" text-anchor="middle">Eğitim</text>
+<rect x="594" y="32" width="110" height="34" rx="8" fill="#dbeafe" stroke="#2a5090" stroke-width="1.4"/>
+<text x="649.0" y="54.0" font-size="15" font-weight="400" fill="#1f2937" text-anchor="middle">Eğitim</text>
+<text x="70" y="96" font-size="15" font-weight="400" fill="#1f2937" text-anchor="middle">2. tur</text>
+<rect x="130" y="74" width="110" height="34" rx="8" fill="#dbeafe" stroke="#2a5090" stroke-width="1.4"/>
+<text x="185.0" y="96.0" font-size="15" font-weight="400" fill="#1f2937" text-anchor="middle">Eğitim</text>
+<rect x="246" y="74" width="110" height="34" rx="8" fill="#fdecc8" stroke="#80500c" stroke-width="1.4"/>
+<text x="301.0" y="96.0" font-size="15" font-weight="600" fill="#80500c" text-anchor="middle">Doğrulama</text>
+<rect x="362" y="74" width="110" height="34" rx="8" fill="#dbeafe" stroke="#2a5090" stroke-width="1.4"/>
+<text x="417.0" y="96.0" font-size="15" font-weight="400" fill="#1f2937" text-anchor="middle">Eğitim</text>
+<rect x="478" y="74" width="110" height="34" rx="8" fill="#dbeafe" stroke="#2a5090" stroke-width="1.4"/>
+<text x="533.0" y="96.0" font-size="15" font-weight="400" fill="#1f2937" text-anchor="middle">Eğitim</text>
+<rect x="594" y="74" width="110" height="34" rx="8" fill="#dbeafe" stroke="#2a5090" stroke-width="1.4"/>
+<text x="649.0" y="96.0" font-size="15" font-weight="400" fill="#1f2937" text-anchor="middle">Eğitim</text>
+<text x="70" y="138" font-size="15" font-weight="400" fill="#1f2937" text-anchor="middle">3. tur</text>
+<rect x="130" y="116" width="110" height="34" rx="8" fill="#dbeafe" stroke="#2a5090" stroke-width="1.4"/>
+<text x="185.0" y="138.0" font-size="15" font-weight="400" fill="#1f2937" text-anchor="middle">Eğitim</text>
+<rect x="246" y="116" width="110" height="34" rx="8" fill="#dbeafe" stroke="#2a5090" stroke-width="1.4"/>
+<text x="301.0" y="138.0" font-size="15" font-weight="400" fill="#1f2937" text-anchor="middle">Eğitim</text>
+<rect x="362" y="116" width="110" height="34" rx="8" fill="#fdecc8" stroke="#80500c" stroke-width="1.4"/>
+<text x="417.0" y="138.0" font-size="15" font-weight="600" fill="#80500c" text-anchor="middle">Doğrulama</text>
+<rect x="478" y="116" width="110" height="34" rx="8" fill="#dbeafe" stroke="#2a5090" stroke-width="1.4"/>
+<text x="533.0" y="138.0" font-size="15" font-weight="400" fill="#1f2937" text-anchor="middle">Eğitim</text>
+<rect x="594" y="116" width="110" height="34" rx="8" fill="#dbeafe" stroke="#2a5090" stroke-width="1.4"/>
+<text x="649.0" y="138.0" font-size="15" font-weight="400" fill="#1f2937" text-anchor="middle">Eğitim</text>
+<text x="70" y="180" font-size="15" font-weight="400" fill="#1f2937" text-anchor="middle">4. tur</text>
+<rect x="130" y="158" width="110" height="34" rx="8" fill="#dbeafe" stroke="#2a5090" stroke-width="1.4"/>
+<text x="185.0" y="180.0" font-size="15" font-weight="400" fill="#1f2937" text-anchor="middle">Eğitim</text>
+<rect x="246" y="158" width="110" height="34" rx="8" fill="#dbeafe" stroke="#2a5090" stroke-width="1.4"/>
+<text x="301.0" y="180.0" font-size="15" font-weight="400" fill="#1f2937" text-anchor="middle">Eğitim</text>
+<rect x="362" y="158" width="110" height="34" rx="8" fill="#dbeafe" stroke="#2a5090" stroke-width="1.4"/>
+<text x="417.0" y="180.0" font-size="15" font-weight="400" fill="#1f2937" text-anchor="middle">Eğitim</text>
+<rect x="478" y="158" width="110" height="34" rx="8" fill="#fdecc8" stroke="#80500c" stroke-width="1.4"/>
+<text x="533.0" y="180.0" font-size="15" font-weight="600" fill="#80500c" text-anchor="middle">Doğrulama</text>
+<rect x="594" y="158" width="110" height="34" rx="8" fill="#dbeafe" stroke="#2a5090" stroke-width="1.4"/>
+<text x="649.0" y="180.0" font-size="15" font-weight="400" fill="#1f2937" text-anchor="middle">Eğitim</text>
+<text x="70" y="222" font-size="15" font-weight="400" fill="#1f2937" text-anchor="middle">5. tur</text>
+<rect x="130" y="200" width="110" height="34" rx="8" fill="#dbeafe" stroke="#2a5090" stroke-width="1.4"/>
+<text x="185.0" y="222.0" font-size="15" font-weight="400" fill="#1f2937" text-anchor="middle">Eğitim</text>
+<rect x="246" y="200" width="110" height="34" rx="8" fill="#dbeafe" stroke="#2a5090" stroke-width="1.4"/>
+<text x="301.0" y="222.0" font-size="15" font-weight="400" fill="#1f2937" text-anchor="middle">Eğitim</text>
+<rect x="362" y="200" width="110" height="34" rx="8" fill="#dbeafe" stroke="#2a5090" stroke-width="1.4"/>
+<text x="417.0" y="222.0" font-size="15" font-weight="400" fill="#1f2937" text-anchor="middle">Eğitim</text>
+<rect x="478" y="200" width="110" height="34" rx="8" fill="#dbeafe" stroke="#2a5090" stroke-width="1.4"/>
+<text x="533.0" y="222.0" font-size="15" font-weight="400" fill="#1f2937" text-anchor="middle">Eğitim</text>
+<rect x="594" y="200" width="110" height="34" rx="8" fill="#fdecc8" stroke="#80500c" stroke-width="1.4"/>
+<text x="649.0" y="222.0" font-size="15" font-weight="600" fill="#80500c" text-anchor="middle">Doğrulama</text>
+<text x="420" y="270" font-size="14" font-weight="400" fill="#1f2937" text-anchor="middle" font-style="italic">Her parça bir kez doğrulama kümesi olur. Hataların ortalaması alınır.</text>
+</svg>

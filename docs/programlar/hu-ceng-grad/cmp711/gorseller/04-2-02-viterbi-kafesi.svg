@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 520" width="980" height="520" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>Janet will back the bill için Viterbi kafesi</title>
+<defs><marker id="ok" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 10 5 0 10z" fill="#64748b"/></marker></defs>
+<rect x="1" y="1" width="978" height="518" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+<line x1="351" y1="168" x2="432" y2="106" stroke="#dbe2ea" stroke-width="1"/>
+<line x1="351" y1="168" x2="432" y2="168" stroke="#dbe2ea" stroke-width="1"/>
+<line x1="351" y1="168" x2="432" y2="230" stroke="#dbe2ea" stroke-width="1"/>
+<line x1="351" y1="168" x2="432" y2="292" stroke="#dbe2ea" stroke-width="1"/>
+<line x1="351" y1="292" x2="432" y2="106" stroke="#dbe2ea" stroke-width="1"/>
+<line x1="351" y1="292" x2="432" y2="168" stroke="#dbe2ea" stroke-width="1"/>
+<line x1="351" y1="292" x2="432" y2="230" stroke="#dbe2ea" stroke-width="1"/>
+<line x1="351" y1="292" x2="432" y2="292" stroke="#dbe2ea" stroke-width="1"/>
+<line x1="546" y1="106" x2="627" y2="44" stroke="#dbe2ea" stroke-width="1"/>
+<line x1="546" y1="106" x2="627" y2="416" stroke="#dbe2ea" stroke-width="1"/>
+<line x1="546" y1="168" x2="627" y2="44" stroke="#dbe2ea" stroke-width="1"/>
+<line x1="546" y1="168" x2="627" y2="416" stroke="#dbe2ea" stroke-width="1"/>
+<line x1="546" y1="230" x2="627" y2="44" stroke="#dbe2ea" stroke-width="1"/>
+<line x1="546" y1="230" x2="627" y2="416" stroke="#dbe2ea" stroke-width="1"/>
+<line x1="741" y1="416" x2="822" y2="168" stroke="#dbe2ea" stroke-width="1"/>
+<line x1="741" y1="416" x2="822" y2="292" stroke="#dbe2ea" stroke-width="1"/>
+<line x1="156" y1="416" x2="237" y2="168" stroke="#64748b" stroke-width="1.4"/>
+<line x1="156" y1="416" x2="237" y2="292" stroke="#64748b" stroke-width="1.4"/>
+<line x1="351" y1="354" x2="432" y2="106" stroke="#64748b" stroke-width="1.4"/>
+<line x1="351" y1="354" x2="432" y2="168" stroke="#64748b" stroke-width="1.4"/>
+<line x1="351" y1="354" x2="432" y2="230" stroke="#64748b" stroke-width="1.4"/>
+<line x1="546" y1="292" x2="627" y2="416" stroke="#64748b" stroke-width="1.4"/>
+<line x1="741" y1="44" x2="822" y2="292" stroke="#64748b" stroke-width="1.4"/>
+<line x1="156" y1="416" x2="237" y2="354" stroke="#80500c" stroke-width="3"/>
+<line x1="351" y1="354" x2="432" y2="292" stroke="#80500c" stroke-width="3"/>
+<line x1="546" y1="292" x2="627" y2="44" stroke="#80500c" stroke-width="3"/>
+<line x1="741" y1="44" x2="822" y2="168" stroke="#80500c" stroke-width="3"/>
+<rect x="44" y="31.0" width="112" height="26" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4"/>
+<text x="100" y="49" font-size="14" font-weight="600" fill="#64748b" text-anchor="middle">DT</text>
+<rect x="44" y="93.0" width="112" height="26" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4"/>
+<text x="100" y="111" font-size="14" font-weight="600" fill="#64748b" text-anchor="middle">RB</text>
+<rect x="44" y="155.0" width="112" height="26" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4"/>
+<text x="100" y="173" font-size="14" font-weight="600" fill="#64748b" text-anchor="middle">NN</text>
+<rect x="44" y="217.0" width="112" height="26" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4"/>
+<text x="100" y="235" font-size="14" font-weight="600" fill="#64748b" text-anchor="middle">JJ</text>
+<rect x="44" y="279.0" width="112" height="26" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4"/>
+<text x="100" y="297" font-size="14" font-weight="600" fill="#64748b" text-anchor="middle">VB</text>
+<rect x="44" y="341.0" width="112" height="26" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4"/>
+<text x="100" y="359" font-size="14" font-weight="600" fill="#64748b" text-anchor="middle">MD</text>
+<rect x="44" y="394.0" width="112" height="44" rx="8" fill="#fdecc8" stroke="#80500c" stroke-width="1.4"/>
+<text x="100" y="413" font-size="14" font-weight="600" fill="#80500c" text-anchor="middle">NNP</text>
+<text x="100" y="431" font-size="13" fill="#1f2937" text-anchor="middle">8,854·10<tspan dy="-4" font-size="10">−6</tspan></text>
+<text x="100" y="468" font-size="17" font-weight="600" fill="#1f2937" text-anchor="middle">Janet</text>
+<rect x="239" y="31.0" width="112" height="26" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4"/>
+<text x="295" y="49" font-size="14" font-weight="600" fill="#64748b" text-anchor="middle">DT</text>
+<rect x="239" y="93.0" width="112" height="26" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4"/>
+<text x="295" y="111" font-size="14" font-weight="600" fill="#64748b" text-anchor="middle">RB</text>
+<rect x="239" y="146.0" width="112" height="44" rx="8" fill="#dbeafe" stroke="#2a5090" stroke-width="1.4"/>
+<text x="295" y="165" font-size="14" font-weight="600" fill="#2a5090" text-anchor="middle">NN</text>
+<text x="295" y="183" font-size="13" fill="#1f2937" text-anchor="middle">1,034·10<tspan dy="-4" font-size="10">−10</tspan></text>
+<rect x="239" y="217.0" width="112" height="26" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4"/>
+<text x="295" y="235" font-size="14" font-weight="600" fill="#64748b" text-anchor="middle">JJ</text>
+<rect x="239" y="270.0" width="112" height="44" rx="8" fill="#dbeafe" stroke="#2a5090" stroke-width="1.4"/>
+<text x="295" y="289" font-size="14" font-weight="600" fill="#2a5090" text-anchor="middle">VB</text>
+<text x="295" y="307" font-size="13" fill="#1f2937" text-anchor="middle">2,231·10<tspan dy="-4" font-size="10">−13</tspan></text>
+<rect x="239" y="332.0" width="112" height="44" rx="8" fill="#fdecc8" stroke="#80500c" stroke-width="1.4"/>
+<text x="295" y="351" font-size="14" font-weight="600" fill="#80500c" text-anchor="middle">MD</text>
+<text x="295" y="369" font-size="13" fill="#1f2937" text-anchor="middle">3,004·10<tspan dy="-4" font-size="10">−8</tspan></text>
+<rect x="239" y="403.0" width="112" height="26" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4"/>
+<text x="295" y="421" font-size="14" font-weight="600" fill="#64748b" text-anchor="middle">NNP</text>
+<text x="295" y="468" font-size="17" font-weight="600" fill="#1f2937" text-anchor="middle">will</text>
+<rect x="434" y="31.0" width="112" height="26" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4"/>
+<text x="490" y="49" font-size="14" font-weight="600" fill="#64748b" text-anchor="middle">DT</text>
+<rect x="434" y="84.0" width="112" height="44" rx="8" fill="#dbeafe" stroke="#2a5090" stroke-width="1.4"/>
+<text x="490" y="103" font-size="14" font-weight="600" fill="#2a5090" text-anchor="middle">RB</text>
+<text x="490" y="121" font-size="13" fill="#1f2937" text-anchor="middle">5,328·10<tspan dy="-4" font-size="10">−11</tspan></text>
+<rect x="434" y="146.0" width="112" height="44" rx="8" fill="#dbeafe" stroke="#2a5090" stroke-width="1.4"/>
+<text x="490" y="165" font-size="14" font-weight="600" fill="#2a5090" text-anchor="middle">NN</text>
+<text x="490" y="183" font-size="13" fill="#1f2937" text-anchor="middle">5,359·10<tspan dy="-4" font-size="10">−15</tspan></text>
+<rect x="434" y="208.0" width="112" height="44" rx="8" fill="#dbeafe" stroke="#2a5090" stroke-width="1.4"/>
+<text x="490" y="227" font-size="14" font-weight="600" fill="#2a5090" text-anchor="middle">JJ</text>
+<text x="490" y="245" font-size="13" fill="#1f2937" text-anchor="middle">5,107·10<tspan dy="-4" font-size="10">−15</tspan></text>
+<rect x="434" y="270.0" width="112" height="44" rx="8" fill="#fdecc8" stroke="#80500c" stroke-width="1.4"/>
+<text x="490" y="289" font-size="14" font-weight="600" fill="#80500c" text-anchor="middle">VB</text>
+<text x="490" y="307" font-size="13" fill="#1f2937" text-anchor="middle">1,609·10<tspan dy="-4" font-size="10">−11</tspan></text>
+<rect x="434" y="341.0" width="112" height="26" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4"/>
+<text x="490" y="359" font-size="14" font-weight="600" fill="#64748b" text-anchor="middle">MD</text>
+<rect x="434" y="403.0" width="112" height="26" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4"/>
+<text x="490" y="421" font-size="14" font-weight="600" fill="#64748b" text-anchor="middle">NNP</text>
+<text x="490" y="468" font-size="17" font-weight="600" fill="#1f2937" text-anchor="middle">back</text>
+<rect x="629" y="22.0" width="112" height="44" rx="8" fill="#fdecc8" stroke="#80500c" stroke-width="1.4"/>
+<text x="685" y="41" font-size="14" font-weight="600" fill="#80500c" text-anchor="middle">DT</text>
+<text x="685" y="59" font-size="13" fill="#1f2937" text-anchor="middle">1,816·10<tspan dy="-4" font-size="10">−12</tspan></text>
+<rect x="629" y="93.0" width="112" height="26" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4"/>
+<text x="685" y="111" font-size="14" font-weight="600" fill="#64748b" text-anchor="middle">RB</text>
+<rect x="629" y="155.0" width="112" height="26" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4"/>
+<text x="685" y="173" font-size="14" font-weight="600" fill="#64748b" text-anchor="middle">NN</text>
+<rect x="629" y="217.0" width="112" height="26" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4"/>
+<text x="685" y="235" font-size="14" font-weight="600" fill="#64748b" text-anchor="middle">JJ</text>
+<rect x="629" y="279.0" width="112" height="26" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4"/>
+<text x="685" y="297" font-size="14" font-weight="600" fill="#64748b" text-anchor="middle">VB</text>
+<rect x="629" y="341.0" width="112" height="26" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4"/>
+<text x="685" y="359" font-size="14" font-weight="600" fill="#64748b" text-anchor="middle">MD</text>
+<rect x="629" y="394.0" width="112" height="44" rx="8" fill="#dbeafe" stroke="#2a5090" stroke-width="1.4"/>
+<text x="685" y="413" font-size="14" font-weight="600" fill="#2a5090" text-anchor="middle">NNP</text>
+<text x="685" y="431" font-size="13" fill="#1f2937" text-anchor="middle">2,486·10<tspan dy="-4" font-size="10">−17</tspan></text>
+<text x="685" y="468" font-size="17" font-weight="600" fill="#1f2937" text-anchor="middle">the</text>
+<rect x="824" y="31.0" width="112" height="26" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4"/>
+<text x="880" y="49" font-size="14" font-weight="600" fill="#64748b" text-anchor="middle">DT</text>
+<rect x="824" y="93.0" width="112" height="26" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4"/>
+<text x="880" y="111" font-size="14" font-weight="600" fill="#64748b" text-anchor="middle">RB</text>
+<rect x="824" y="146.0" width="112" height="44" rx="8" fill="#fdecc8" stroke="#80500c" stroke-width="1.4"/>
+<text x="880" y="165" font-size="14" font-weight="600" fill="#80500c" text-anchor="middle">NN</text>
+<text x="880" y="183" font-size="13" fill="#1f2937" text-anchor="middle">2,014·10<tspan dy="-4" font-size="10">−15</tspan></text>
+<rect x="824" y="217.0" width="112" height="26" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4"/>
+<text x="880" y="235" font-size="14" font-weight="600" fill="#64748b" text-anchor="middle">JJ</text>
+<rect x="824" y="270.0" width="112" height="44" rx="8" fill="#dbeafe" stroke="#2a5090" stroke-width="1.4"/>
+<text x="880" y="289" font-size="14" font-weight="600" fill="#2a5090" text-anchor="middle">VB</text>
+<text x="880" y="307" font-size="13" fill="#1f2937" text-anchor="middle">1,017·10<tspan dy="-4" font-size="10">−20</tspan></text>
+<rect x="824" y="341.0" width="112" height="26" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4"/>
+<text x="880" y="359" font-size="14" font-weight="600" fill="#64748b" text-anchor="middle">MD</text>
+<rect x="824" y="403.0" width="112" height="26" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4"/>
+<text x="880" y="421" font-size="14" font-weight="600" fill="#64748b" text-anchor="middle">NNP</text>
+<text x="880" y="468" font-size="17" font-weight="600" fill="#1f2937" text-anchor="middle">bill</text>
+<text x="490" y="500" font-size="13" font-weight="400" fill="#1f2937" text-anchor="middle" font-style="italic">Turuncu: en iyi yol · Koyu gri çizgi: saklanan geri işaretçi · Açık gri çizgi: elenen geçiş</text>
+</svg>

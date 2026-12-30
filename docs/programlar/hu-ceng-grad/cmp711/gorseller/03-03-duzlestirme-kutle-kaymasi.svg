@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 320" width="900" height="320" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>Düzleştirmenin olasılık kütlesini görülmemiş olaylara kaydırması</title>
+<defs><marker id="ok" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 10 5 0 10z" fill="#64748b"/></marker></defs>
+<rect x="1" y="1" width="898" height="318" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="225" y="34" font-size="16" font-weight="600" fill="#1f2937" text-anchor="middle">Düzleştirmeden önce</text>
+<text x="675" y="34" font-size="16" font-weight="600" fill="#1f2937" text-anchor="middle">Bir ekleme sonrası</text>
+<line x1="450" y1="20" x2="450" y2="270" stroke="#64748b" stroke-width="1.6"/>
+<text x="110" y="82" font-size="15" font-weight="400" fill="#1f2937" text-anchor="end">to</text>
+<rect x="120" y="64" width="216.4401294498382" height="28" fill="#dbeafe" stroke="#2a5090"/>
+<text x="344.4401294498382" y="84" font-size="14" font-weight="400" fill="#1f2937" text-anchor="start">0,66</text>
+<text x="560" y="82" font-size="15" font-weight="400" fill="#1f2937" text-anchor="end">to</text>
+<rect x="570" y="64" width="84.69026548672566" height="28" fill="#d5f0e1" stroke="#23634e"/>
+<text x="662.6902654867257" y="84" font-size="14" font-weight="400" fill="#1f2937" text-anchor="start">0,26</text>
+<text x="110" y="132" font-size="15" font-weight="400" fill="#1f2937" text-anchor="end">eat</text>
+<rect x="120" y="114" width="1.5" height="28" fill="#dbeafe" stroke="#2a5090"/>
+<text x="129.5" y="134" font-size="14" font-weight="400" fill="#1f2937" text-anchor="start">0,00108</text>
+<text x="560" y="132" font-size="15" font-weight="400" fill="#1f2937" text-anchor="end">eat</text>
+<rect x="570" y="114" width="1.5" height="28" fill="#d5f0e1" stroke="#23634e"/>
+<text x="579.5" y="134" font-size="14" font-weight="400" fill="#1f2937" text-anchor="start">0,00084</text>
+<text x="110" y="182" font-size="15" font-weight="400" fill="#1f2937" text-anchor="end">chinese</text>
+<rect x="120" y="164" width="2.1359223300970873" height="28" fill="#dbeafe" stroke="#2a5090"/>
+<text x="130.1359223300971" y="184" font-size="14" font-weight="400" fill="#1f2937" text-anchor="start">0,00647</text>
+<text x="560" y="182" font-size="15" font-weight="400" fill="#1f2937" text-anchor="end">chinese</text>
+<rect x="570" y="164" width="1.5" height="28" fill="#d5f0e1" stroke="#23634e"/>
+<text x="579.5" y="184" font-size="14" font-weight="400" fill="#1f2937" text-anchor="start">0,00295</text>
+<text x="110" y="232" font-size="15" font-weight="400" fill="#1f2937" text-anchor="end">want</text>
+<rect x="120" y="214" width="0" height="28" fill="#dbeafe" stroke="#2a5090"/>
+<text x="128" y="234" font-size="14" font-weight="600" fill="#80500c" text-anchor="start">0</text>
+<text x="560" y="232" font-size="15" font-weight="400" fill="#1f2937" text-anchor="end">want</text>
+<rect x="570" y="214" width="1.5" height="28" fill="#d5f0e1" stroke="#23634e"/>
+<text x="579.5" y="234" font-size="14" font-weight="600" fill="#80500c" text-anchor="start">0,00042</text>
+<text x="450" y="300" font-size="14" font-weight="400" fill="#1f2937" text-anchor="middle" font-style="italic">P(· | want): sık bigramdan alınan kütle, hiç görülmemiş “want want” dâhil 1446 seçeneğe yayılır.</text>
+</svg>

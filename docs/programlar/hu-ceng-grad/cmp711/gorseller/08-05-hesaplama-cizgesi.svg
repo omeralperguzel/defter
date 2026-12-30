@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 370" width="900" height="370" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>L = c(a + 2b) için ileri ve geri geçiş</title>
+<defs><marker id="ok" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 10 5 0 10z" fill="#64748b"/></marker></defs>
+<rect x="1" y="1" width="898" height="368" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+<line x1="113.9" y1="76.9" x2="474.2" y2="106.3" stroke="#64748b" stroke-width="1.4" marker-end="url(#ok)"/>
+<text x="305.0" y="84.5" font-size="12" font-weight="400" fill="#64748b" text-anchor="middle">yerel türev: 1</text>
+<line x1="114.0" y1="185.0" x2="264.0" y2="185.0" stroke="#64748b" stroke-width="1.4" marker-end="url(#ok)"/>
+<text x="200.0" y="176.0" font-size="12" font-weight="400" fill="#64748b" text-anchor="middle">yerel türev: 2</text>
+<line x1="351.4" y1="170.2" x2="476.7" y2="125.5" stroke="#64748b" stroke-width="1.4" marker-end="url(#ok)"/>
+<text x="407.0" y="137.5" font-size="12" font-weight="400" fill="#64748b" text-anchor="middle">1</text>
+<line x1="561.2" y1="125.4" x2="716.9" y2="183.8" stroke="#64748b" stroke-width="1.4" marker-end="url(#ok)"/>
+<text x="650.0" y="145.0" font-size="12" font-weight="400" fill="#64748b" text-anchor="middle">c = −2</text>
+<line x1="113.7" y1="296.5" x2="714.5" y2="206.8" stroke="#64748b" stroke-width="1.4" marker-end="url(#ok)"/>
+<text x="445.0" y="276.0" font-size="12" font-weight="400" fill="#64748b" text-anchor="middle">e = 5</text>
+<circle cx="90.0" cy="75.0" r="24" fill="#dbeafe" stroke="#2a5090" stroke-width="1.5"/>
+<text x="90" y="80" font-size="15" font-weight="600" fill="#2a5090" text-anchor="middle">a</text>
+<circle cx="90.0" cy="185.0" r="24" fill="#dbeafe" stroke="#2a5090" stroke-width="1.5"/>
+<text x="90" y="190" font-size="15" font-weight="600" fill="#2a5090" text-anchor="middle">b</text>
+<circle cx="90.0" cy="300.0" r="24" fill="#dbeafe" stroke="#2a5090" stroke-width="1.5"/>
+<text x="90" y="305" font-size="15" font-weight="600" fill="#2a5090" text-anchor="middle">c</text>
+<circle cx="310.0" cy="185.0" r="44" fill="#d5f0e1" stroke="#23634e" stroke-width="1.5"/>
+<text x="310" y="190" font-size="14" font-weight="600" fill="#23634e" text-anchor="middle">d = 2b</text>
+<circle cx="520.0" cy="110.0" r="44" fill="#d5f0e1" stroke="#23634e" stroke-width="1.5"/>
+<text x="520" y="115" font-size="14" font-weight="600" fill="#23634e" text-anchor="middle">e = a+d</text>
+<circle cx="760.0" cy="200.0" r="44" fill="#d5f0e1" stroke="#23634e" stroke-width="1.5"/>
+<text x="760" y="205" font-size="14" font-weight="600" fill="#23634e" text-anchor="middle">L = c·e</text>
+<text x="90" y="43" font-size="16" font-weight="600" fill="#23634e" text-anchor="middle">3</text>
+<text x="90" y="117" font-size="13" font-weight="600" fill="#b42318" text-anchor="middle">∂L/∂a = −2</text>
+<text x="90" y="153" font-size="16" font-weight="600" fill="#23634e" text-anchor="middle">1</text>
+<text x="90" y="227" font-size="13" font-weight="600" fill="#b42318" text-anchor="middle">∂L/∂b = −4</text>
+<text x="90" y="268" font-size="16" font-weight="600" fill="#23634e" text-anchor="middle">−2</text>
+<text x="90" y="342" font-size="13" font-weight="600" fill="#b42318" text-anchor="middle">∂L/∂c = 5</text>
+<text x="310" y="133" font-size="16" font-weight="600" fill="#23634e" text-anchor="middle">2</text>
+<text x="310" y="247" font-size="13" font-weight="600" fill="#b42318" text-anchor="middle">∂L/∂d = −2</text>
+<text x="520" y="58" font-size="16" font-weight="600" fill="#23634e" text-anchor="middle">5</text>
+<text x="520" y="172" font-size="13" font-weight="600" fill="#b42318" text-anchor="middle">∂L/∂e = −2</text>
+<text x="760" y="148" font-size="16" font-weight="600" fill="#23634e" text-anchor="middle">−10</text>
+<text x="760" y="262" font-size="13" font-weight="600" fill="#b42318" text-anchor="middle">∂L/∂L = 1</text>
+<text x="600" y="345" font-size="13" font-weight="400" fill="#1f2937" text-anchor="middle" font-style="italic">Yeşil: ileri geçişin değerleri · Kırmızı: geri geçişin türevleri</text>
+</svg>

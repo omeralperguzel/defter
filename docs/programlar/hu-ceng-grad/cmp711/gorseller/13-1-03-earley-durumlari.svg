@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 330" width="800" height="330" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>Earley durumlarının girdi üzerindeki konumu</title>
+<defs><marker id="ok" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 10 5 0 10z" fill="#64748b"/></marker></defs>
+<rect x="1" y="1" width="798" height="328" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+<circle cx="80" cy="230" r="6" fill="#1f2937"/>
+<text x="80" y="262" font-size="17" font-weight="600" fill="#1f2937" text-anchor="middle">0</text>
+<circle cx="300" cy="230" r="6" fill="#1f2937"/>
+<text x="300" y="262" font-size="17" font-weight="600" fill="#1f2937" text-anchor="middle">1</text>
+<circle cx="520" cy="230" r="6" fill="#1f2937"/>
+<text x="520" y="262" font-size="17" font-weight="600" fill="#1f2937" text-anchor="middle">2</text>
+<circle cx="740" cy="230" r="6" fill="#1f2937"/>
+<text x="740" y="262" font-size="17" font-weight="600" fill="#1f2937" text-anchor="middle">3</text>
+<text x="190" y="236" font-size="17" font-weight="400" fill="#1f2937" text-anchor="middle" font-style="italic">Book</text>
+<text x="410" y="236" font-size="17" font-weight="400" fill="#1f2937" text-anchor="middle" font-style="italic">that</text>
+<text x="630" y="236" font-size="17" font-weight="400" fill="#1f2937" text-anchor="middle" font-style="italic">flight</text>
+<path d="M80 222 C60 160 100 160 84 220" fill="none" stroke="#2a5090" stroke-width="1.6" marker-end="url(#ok)"/>
+<text x="20" y="146" font-size="14" font-weight="600" fill="#2a5090" text-anchor="start">S → • VP [0,0]</text>
+<path d="M300 222 C340 150 480 150 516 222" fill="none" stroke="#80500c" stroke-width="1.6" marker-end="url(#ok)"/>
+<text x="410" y="150" font-size="14" font-weight="600" fill="#80500c" text-anchor="middle">NP → Det • NOM [1,2]</text>
+<path d="M84 222 C200 20 620 20 736 220" fill="none" stroke="#23634e" stroke-width="1.6" marker-end="url(#ok)"/>
+<text x="410" y="56" font-size="14" font-weight="600" fill="#23634e" text-anchor="middle">VP → Verb NP • [0,3]</text>
+<text x="410" y="305" font-size="13" font-weight="400" fill="#1f2937" text-anchor="middle" font-style="italic">Mavi: tahmin · Turuncu: sürüyor · Yeşil: tamamlandı</text>
+</svg>

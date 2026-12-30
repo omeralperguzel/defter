@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 330" width="860" height="330" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>Skip-gram modelinde bir gradyan adımı</title>
+<defs><marker id="ok" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 10 5 0 10z" fill="#64748b"/></marker></defs>
+<rect x="1" y="1" width="858" height="328" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="160" y="36" font-size="15" font-weight="600" fill="#1f2937" text-anchor="middle">W: hedef gömmeleri</text>
+<text x="520" y="36" font-size="15" font-weight="600" fill="#1f2937" text-anchor="middle">C: bağlam gömmeleri</text>
+<rect x="70" y="140" width="180" height="50" rx="8" fill="#fdecc8" stroke="#80500c" stroke-width="1.4"/>
+<text x="160.0" y="170.0" font-size="15" font-weight="600" fill="#80500c" text-anchor="middle">apricot (w)</text>
+<rect x="430" y="60" width="180" height="50" rx="8" fill="#d5f0e1" stroke="#23634e" stroke-width="1.4"/>
+<text x="520.0" y="90.0" font-size="15" font-weight="600" fill="#23634e" text-anchor="middle">jam (c pos)</text>
+<line x1="254.0" y1="165.0" x2="417.8" y2="88.8" stroke="#23634e" stroke-width="2.2" /><polygon points="426.0,85.0 418.1,94.2 413.9,85.1" fill="#23634e"/>
+<text x="628" y="90" font-size="14" font-weight="600" fill="#23634e" text-anchor="start">yaklaştır: c·w artsın</text>
+<rect x="430" y="145" width="180" height="50" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4"/>
+<text x="520.0" y="175.0" font-size="15" font-weight="600" fill="#64748b" text-anchor="middle">matrix (c neg1)</text>
+<line x1="254.0" y1="165.0" x2="417.0" y2="169.7" stroke="#b42318" stroke-width="2.2" stroke-dasharray="6 4"/><polygon points="426.0,170.0 414.9,174.7 415.1,164.7" fill="#b42318"/>
+<text x="628" y="175" font-size="14" font-weight="600" fill="#b42318" text-anchor="start">uzaklaştır: c·w azalsın</text>
+<rect x="430" y="230" width="180" height="50" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4"/>
+<text x="520.0" y="260.0" font-size="15" font-weight="600" fill="#64748b" text-anchor="middle">Tolstoy (c neg2)</text>
+<line x1="254.0" y1="165.0" x2="418.0" y2="250.8" stroke="#b42318" stroke-width="2.2" stroke-dasharray="6 4"/><polygon points="426.0,255.0 413.9,254.3 418.6,245.5" fill="#b42318"/>
+<text x="628" y="260" font-size="14" font-weight="600" fill="#b42318" text-anchor="start">uzaklaştır: c·w azalsın</text>
+<text x="430" y="310" font-size="13" font-weight="400" fill="#1f2937" text-anchor="middle" font-style="italic">Pozitif örnek: (apricot, jam). k = 2 gürültü sözcüğü: matrix, Tolstoy</text>
+</svg>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 330" width="900" height="330" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>N-gram modellerinin geçmişten kullandığı pencere</title>
+<defs><marker id="ok" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 10 5 0 10z" fill="#64748b"/></marker></defs>
+<rect x="1" y="1" width="898" height="328" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="20" y="58" font-size="16" font-weight="600" fill="#1f2937" text-anchor="start">Unigram</text>
+<rect x="210" y="30" width="120" height="44" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4"/>
+<text x="270.0" y="57.0" font-size="15" font-weight="400" fill="#1f2937" text-anchor="middle">the</text>
+<rect x="345" y="30" width="120" height="44" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4"/>
+<text x="405.0" y="57.0" font-size="15" font-weight="400" fill="#1f2937" text-anchor="middle">man</text>
+<rect x="480" y="30" width="120" height="44" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4"/>
+<text x="540.0" y="57.0" font-size="15" font-weight="400" fill="#1f2937" text-anchor="middle">from</text>
+<rect x="615" y="30" width="120" height="44" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4"/>
+<text x="675.0" y="57.0" font-size="15" font-weight="400" fill="#1f2937" text-anchor="middle">jupiter</text>
+<rect x="750" y="30" width="120" height="44" rx="8" fill="#fdecc8" stroke="#80500c" stroke-width="1.4"/>
+<text x="810.0" y="57.0" font-size="15" font-weight="600" fill="#80500c" text-anchor="middle">came</text>
+<text x="20" y="122" font-size="16" font-weight="600" fill="#1f2937" text-anchor="start">Bigram</text>
+<rect x="210" y="94" width="120" height="44" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4"/>
+<text x="270.0" y="121.0" font-size="15" font-weight="400" fill="#1f2937" text-anchor="middle">the</text>
+<rect x="345" y="94" width="120" height="44" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4"/>
+<text x="405.0" y="121.0" font-size="15" font-weight="400" fill="#1f2937" text-anchor="middle">man</text>
+<rect x="480" y="94" width="120" height="44" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4"/>
+<text x="540.0" y="121.0" font-size="15" font-weight="400" fill="#1f2937" text-anchor="middle">from</text>
+<rect x="615" y="94" width="120" height="44" rx="8" fill="#d5f0e1" stroke="#23634e" stroke-width="1.4"/>
+<text x="675.0" y="121.0" font-size="15" font-weight="600" fill="#23634e" text-anchor="middle">jupiter</text>
+<rect x="750" y="94" width="120" height="44" rx="8" fill="#fdecc8" stroke="#80500c" stroke-width="1.4"/>
+<text x="810.0" y="121.0" font-size="15" font-weight="600" fill="#80500c" text-anchor="middle">came</text>
+<text x="20" y="186" font-size="16" font-weight="600" fill="#1f2937" text-anchor="start">Trigram</text>
+<rect x="210" y="158" width="120" height="44" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4"/>
+<text x="270.0" y="185.0" font-size="15" font-weight="400" fill="#1f2937" text-anchor="middle">the</text>
+<rect x="345" y="158" width="120" height="44" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4"/>
+<text x="405.0" y="185.0" font-size="15" font-weight="400" fill="#1f2937" text-anchor="middle">man</text>
+<rect x="480" y="158" width="120" height="44" rx="8" fill="#d5f0e1" stroke="#23634e" stroke-width="1.4"/>
+<text x="540.0" y="185.0" font-size="15" font-weight="600" fill="#23634e" text-anchor="middle">from</text>
+<rect x="615" y="158" width="120" height="44" rx="8" fill="#d5f0e1" stroke="#23634e" stroke-width="1.4"/>
+<text x="675.0" y="185.0" font-size="15" font-weight="600" fill="#23634e" text-anchor="middle">jupiter</text>
+<rect x="750" y="158" width="120" height="44" rx="8" fill="#fdecc8" stroke="#80500c" stroke-width="1.4"/>
+<text x="810.0" y="185.0" font-size="15" font-weight="600" fill="#80500c" text-anchor="middle">came</text>
+<text x="20" y="250" font-size="16" font-weight="600" fill="#1f2937" text-anchor="start">Tam geçmiş</text>
+<rect x="210" y="222" width="120" height="44" rx="8" fill="#d5f0e1" stroke="#23634e" stroke-width="1.4"/>
+<text x="270.0" y="249.0" font-size="15" font-weight="600" fill="#23634e" text-anchor="middle">the</text>
+<rect x="345" y="222" width="120" height="44" rx="8" fill="#d5f0e1" stroke="#23634e" stroke-width="1.4"/>
+<text x="405.0" y="249.0" font-size="15" font-weight="600" fill="#23634e" text-anchor="middle">man</text>
+<rect x="480" y="222" width="120" height="44" rx="8" fill="#d5f0e1" stroke="#23634e" stroke-width="1.4"/>
+<text x="540.0" y="249.0" font-size="15" font-weight="600" fill="#23634e" text-anchor="middle">from</text>
+<rect x="615" y="222" width="120" height="44" rx="8" fill="#d5f0e1" stroke="#23634e" stroke-width="1.4"/>
+<text x="675.0" y="249.0" font-size="15" font-weight="600" fill="#23634e" text-anchor="middle">jupiter</text>
+<rect x="750" y="222" width="120" height="44" rx="8" fill="#fdecc8" stroke="#80500c" stroke-width="1.4"/>
+<text x="810.0" y="249.0" font-size="15" font-weight="600" fill="#80500c" text-anchor="middle">came</text>
+<text x="450" y="306" font-size="14" font-weight="400" fill="#1f2937" text-anchor="middle" font-style="italic">Turuncu: tahmin edilen sözcük · Yeşil: koşula giren geçmiş · Gri: yok sayılan geçmiş</text>
+</svg>

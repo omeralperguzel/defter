@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" width="960" height="300" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>E-postadan olay kaydına bilgi çıkarımı</title>
+<defs><marker id="ok" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 10 5 0 10z" fill="#64748b"/></marker></defs>
+<rect x="1" y="1" width="958" height="298" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+<rect x="20" y="20" width="430" height="260" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4"/>
+<text x="235.0" y="155.0" font-size="15" font-weight="600" fill="#64748b" text-anchor="middle"></text>
+<rect x="610" y="20" width="330" height="260" rx="8" fill="#d5f0e1" stroke="#23634e" stroke-width="1.4"/>
+<text x="775.0" y="155.0" font-size="15" font-weight="600" fill="#23634e" text-anchor="middle"></text>
+<text x="40" y="52" font-size="16" font-weight="600" fill="#475569" text-anchor="start">E-posta</text>
+<text x="630" y="52" font-size="16" font-weight="600" fill="#23634e" text-anchor="start">Olay kaydı</text>
+<text x="40" y="88" font-size="14" font-weight="600" fill="#64748b" text-anchor="start">Konu:</text>
+<text x="95" y="88" font-size="15" font-weight="400" fill="#1f2937" text-anchor="start">müfredat toplantısı</text>
+<text x="40" y="116" font-size="14" font-weight="600" fill="#64748b" text-anchor="start">Tarih:</text>
+<text x="95" y="116" font-size="15" font-weight="400" fill="#1f2937" text-anchor="start">15 Ocak 2012</text>
+<line x1="40" y1="136" x2="430" y2="136" stroke="#64748b" stroke-width="1.6"/>
+<text x="40" y="170" font-size="15" font-weight="400" fill="#1f2937" text-anchor="start">Toplantı yarın 10.00–11.30 arasında</text>
+<text x="40" y="196" font-size="15" font-weight="400" fill="#1f2937" text-anchor="start">Gates 159’da yapılacak.</text>
+<text x="40" y="250" font-size="14" font-weight="600" fill="#80500c" text-anchor="start">yarın = gönderim tarihi + 1 gün</text>
+<line x1="452" y1="150" x2="606" y2="150" stroke="#64748b" stroke-width="1.6" marker-end="url(#ok)"/>
+<text x="529" y="138" font-size="14" font-weight="400" fill="#1f2937" text-anchor="middle" font-style="italic">bilgi çıkarımı</text>
+<text x="630" y="94" font-size="14" font-weight="600" fill="#475569" text-anchor="start">Olay</text>
+<text x="730" y="94" font-size="15" font-weight="400" fill="#1f2937" text-anchor="start">Müfredat toplantısı</text>
+<text x="630" y="132" font-size="14" font-weight="600" fill="#475569" text-anchor="start">Tarih</text>
+<text x="730" y="132" font-size="15" font-weight="600" fill="#80500c" text-anchor="start">16 Ocak 2012</text>
+<text x="630" y="170" font-size="14" font-weight="600" fill="#475569" text-anchor="start">Başlangıç</text>
+<text x="730" y="170" font-size="15" font-weight="400" fill="#1f2937" text-anchor="start">10.00</text>
+<text x="630" y="208" font-size="14" font-weight="600" fill="#475569" text-anchor="start">Bitiş</text>
+<text x="730" y="208" font-size="15" font-weight="400" fill="#1f2937" text-anchor="start">11.30</text>
+<text x="630" y="246" font-size="14" font-weight="600" fill="#475569" text-anchor="start">Yer</text>
+<text x="730" y="246" font-size="15" font-weight="400" fill="#1f2937" text-anchor="start">Gates 159</text>
+</svg>

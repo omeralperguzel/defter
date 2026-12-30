@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 580" width="960" height="580" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>Dil teknolojileri zorluk gruplarına göre</title>
+<defs><marker id="ok" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 10 5 0 10z" fill="#64748b"/></marker></defs>
+<rect x="1" y="1" width="958" height="578" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+<rect x="15" y="18" width="304" height="44" rx="8" fill="#d5f0e1" stroke="#23634e" stroke-width="1.4"/>
+<text x="167.0" y="45.0" font-size="15" font-weight="600" fill="#23634e" text-anchor="middle">Büyük ölçüde çözüldü</text>
+<rect x="15" y="76" width="304" height="70" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4"/>
+<text x="167.0" y="116.0" font-size="15" font-weight="600" fill="#64748b" text-anchor="middle"></text>
+<text x="167" y="104" font-size="15" font-weight="600" fill="#23634e" text-anchor="middle">İstenmeyen ileti saptama</text>
+<text x="167" y="128" font-size="13" font-weight="400" fill="#1f2937" text-anchor="middle">“Bedava ödül, hemen tıkla!” → istenmeyen</text>
+<rect x="15" y="158" width="304" height="70" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4"/>
+<text x="167.0" y="198.0" font-size="15" font-weight="600" fill="#64748b" text-anchor="middle"></text>
+<text x="167" y="186" font-size="15" font-weight="600" fill="#23634e" text-anchor="middle">Sözcük türü etiketleme</text>
+<text x="167" y="210" font-size="13" font-weight="400" fill="#1f2937" text-anchor="middle">Küçük/ADJ kedi/NOUN uyudu/VERB</text>
+<rect x="15" y="240" width="304" height="70" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4"/>
+<text x="167.0" y="280.0" font-size="15" font-weight="600" fill="#64748b" text-anchor="middle"></text>
+<text x="167" y="268" font-size="15" font-weight="600" fill="#23634e" text-anchor="middle">Adlandırılmış varlık tanıma</text>
+<text x="167" y="292" font-size="13" font-weight="400" fill="#1f2937" text-anchor="middle">Ayşe/PERSON Ankara’ya/LOC gitti</text>
+<rect x="328" y="18" width="304" height="44" rx="8" fill="#fdecc8" stroke="#80500c" stroke-width="1.4"/>
+<text x="480.0" y="45.0" font-size="15" font-weight="600" fill="#80500c" text-anchor="middle">İyi ilerliyor</text>
+<rect x="328" y="76" width="304" height="70" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4"/>
+<text x="480.0" y="116.0" font-size="15" font-weight="600" fill="#64748b" text-anchor="middle"></text>
+<text x="480" y="104" font-size="15" font-weight="600" fill="#80500c" text-anchor="middle">Duygu çözümlemesi</text>
+<text x="480" y="128" font-size="13" font-weight="400" fill="#1f2937" text-anchor="middle">“Yemek harikaydı.” → olumlu</text>
+<rect x="328" y="158" width="304" height="70" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4"/>
+<text x="480.0" y="198.0" font-size="15" font-weight="600" fill="#64748b" text-anchor="middle"></text>
+<text x="480" y="186" font-size="15" font-weight="600" fill="#80500c" text-anchor="middle">Eşgönderim çözümleme</text>
+<text x="480" y="210" font-size="13" font-weight="400" fill="#1f2937" text-anchor="middle">Ali geldi. O yorgundu. → O = Ali</text>
+<rect x="328" y="240" width="304" height="70" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4"/>
+<text x="480.0" y="280.0" font-size="15" font-weight="600" fill="#64748b" text-anchor="middle"></text>
+<text x="480" y="268" font-size="15" font-weight="600" fill="#80500c" text-anchor="middle">Sözcük anlamı belirginleştirme</text>
+<text x="480" y="292" font-size="13" font-weight="400" fill="#1f2937" text-anchor="middle">“Faremin pili bitti.” → aygıt</text>
+<rect x="328" y="322" width="304" height="70" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4"/>
+<text x="480.0" y="362.0" font-size="15" font-weight="600" fill="#64748b" text-anchor="middle"></text>
+<text x="480" y="350" font-size="15" font-weight="600" fill="#80500c" text-anchor="middle">Ayrıştırma</text>
+<text x="480" y="374" font-size="13" font-weight="400" fill="#1f2937" text-anchor="middle">[eski kitap] kapağı | eski [kitap kapağı]</text>
+<rect x="328" y="404" width="304" height="70" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4"/>
+<text x="480.0" y="444.0" font-size="15" font-weight="600" fill="#64748b" text-anchor="middle"></text>
+<text x="480" y="432" font-size="15" font-weight="600" fill="#80500c" text-anchor="middle">Makine çevirisi</text>
+<text x="480" y="456" font-size="13" font-weight="400" fill="#1f2937" text-anchor="middle">“Good morning” → “Günaydın”</text>
+<rect x="328" y="486" width="304" height="70" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4"/>
+<text x="480.0" y="526.0" font-size="15" font-weight="600" fill="#64748b" text-anchor="middle"></text>
+<text x="480" y="514" font-size="15" font-weight="600" fill="#80500c" text-anchor="middle">Bilgi çıkarımı</text>
+<text x="480" y="538" font-size="13" font-weight="400" fill="#1f2937" text-anchor="middle">“Yemek cuma 20.30’da” → cuma, 20.30</text>
+<rect x="641" y="18" width="304" height="44" rx="8" fill="#f3dcec" stroke="#76456c" stroke-width="1.4"/>
+<text x="793.0" y="45.0" font-size="15" font-weight="600" fill="#76456c" text-anchor="middle">Hâlâ çok zor</text>
+<rect x="641" y="76" width="304" height="70" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4"/>
+<text x="793.0" y="116.0" font-size="15" font-weight="600" fill="#64748b" text-anchor="middle"></text>
+<text x="793" y="104" font-size="15" font-weight="600" fill="#76456c" text-anchor="middle">Soru yanıtlama</text>
+<text x="793" y="128" font-size="13" font-weight="400" fill="#1f2937" text-anchor="middle">“Bu ilaç ateşi ne kadar düşürür?”</text>
+<rect x="641" y="158" width="304" height="70" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4"/>
+<text x="793.0" y="198.0" font-size="15" font-weight="600" fill="#64748b" text-anchor="middle"></text>
+<text x="793" y="186" font-size="15" font-weight="600" fill="#76456c" text-anchor="middle">Başka sözcüklerle anlatım</text>
+<text x="793" y="210" font-size="13" font-weight="400" fill="#1f2937" text-anchor="middle">“A, B’yi aldı” = “B, A’ya satıldı”</text>
+<rect x="641" y="240" width="304" height="70" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4"/>
+<text x="793.0" y="280.0" font-size="15" font-weight="600" fill="#64748b" text-anchor="middle"></text>
+<text x="793" y="268" font-size="15" font-weight="600" fill="#76456c" text-anchor="middle">Özetleme</text>
+<text x="793" y="292" font-size="13" font-weight="400" fill="#1f2937" text-anchor="middle">Borsa ve konut arttı → ekonomi iyi</text>
+<rect x="641" y="322" width="304" height="70" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4"/>
+<text x="793.0" y="362.0" font-size="15" font-weight="600" fill="#64748b" text-anchor="middle"></text>
+<text x="793" y="350" font-size="15" font-weight="600" fill="#76456c" text-anchor="middle">Diyalog</text>
+<text x="793" y="374" font-size="13" font-weight="400" fill="#1f2937" text-anchor="middle">“Film kaçta?” → “19.30. Bilet ister misin?”</text>
+</svg>

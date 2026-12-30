@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" width="900" height="300" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>Bir bigram modelinden cümle örnekleme</title>
+<defs><marker id="ok" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 10 5 0 10z" fill="#64748b"/></marker></defs>
+<rect x="1" y="1" width="898" height="298" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+<rect x="20" y="40" width="86" height="46" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4"/>
+<text x="63.0" y="68.0" font-size="15" font-weight="600" fill="#64748b" text-anchor="middle">&lt;s&gt;</text>
+<line x1="106" y1="63" x2="128" y2="63" stroke="#64748b" stroke-width="1.6" marker-end="url(#ok)"/>
+<rect x="130" y="40" width="86" height="46" rx="8" fill="#dbeafe" stroke="#2a5090" stroke-width="1.4"/>
+<text x="173.0" y="68.0" font-size="15" font-weight="600" fill="#2a5090" text-anchor="middle">I</text>
+<line x1="216" y1="63" x2="238" y2="63" stroke="#64748b" stroke-width="1.6" marker-end="url(#ok)"/>
+<rect x="240" y="40" width="86" height="46" rx="8" fill="#dbeafe" stroke="#2a5090" stroke-width="1.4"/>
+<text x="283.0" y="68.0" font-size="15" font-weight="600" fill="#2a5090" text-anchor="middle">want</text>
+<line x1="326" y1="63" x2="348" y2="63" stroke="#64748b" stroke-width="1.6" marker-end="url(#ok)"/>
+<rect x="350" y="40" width="86" height="46" rx="8" fill="#dbeafe" stroke="#2a5090" stroke-width="1.4"/>
+<text x="393.0" y="68.0" font-size="15" font-weight="600" fill="#2a5090" text-anchor="middle">to</text>
+<line x1="436" y1="63" x2="458" y2="63" stroke="#64748b" stroke-width="1.6" marker-end="url(#ok)"/>
+<rect x="460" y="40" width="86" height="46" rx="8" fill="#dbeafe" stroke="#2a5090" stroke-width="1.4"/>
+<text x="503.0" y="68.0" font-size="15" font-weight="600" fill="#2a5090" text-anchor="middle">eat</text>
+<line x1="546" y1="63" x2="568" y2="63" stroke="#64748b" stroke-width="1.6" marker-end="url(#ok)"/>
+<rect x="570" y="40" width="86" height="46" rx="8" fill="#dbeafe" stroke="#2a5090" stroke-width="1.4"/>
+<text x="613.0" y="68.0" font-size="15" font-weight="600" fill="#2a5090" text-anchor="middle">Chinese</text>
+<line x1="656" y1="63" x2="678" y2="63" stroke="#64748b" stroke-width="1.6" marker-end="url(#ok)"/>
+<rect x="680" y="40" width="86" height="46" rx="8" fill="#dbeafe" stroke="#2a5090" stroke-width="1.4"/>
+<text x="723.0" y="68.0" font-size="15" font-weight="600" fill="#2a5090" text-anchor="middle">food</text>
+<line x1="766" y1="63" x2="788" y2="63" stroke="#64748b" stroke-width="1.6" marker-end="url(#ok)"/>
+<rect x="790" y="40" width="86" height="46" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4"/>
+<text x="833.0" y="68.0" font-size="15" font-weight="600" fill="#64748b" text-anchor="middle">&lt;/s&gt;</text>
+<text x="450" y="125" font-size="15" font-weight="400" fill="#1f2937" text-anchor="middle" font-style="italic">Her adımda sonraki sözcük, yalnızca son sözcüğün dağılımından çekilir.</text>
+<text x="330" y="168" font-size="14" font-weight="400" fill="#1f2937" text-anchor="end">P(to | want)</text>
+<rect x="345" y="154" width="396.0" height="20" fill="#d5f0e1" stroke="#23634e"/>
+<text x="751.0" y="169" font-size="14" font-weight="400" fill="#1f2937" text-anchor="start">0,66</text>
+<text x="330" y="200" font-size="14" font-weight="400" fill="#1f2937" text-anchor="end">P(chinese | want)</text>
+<rect x="345" y="186" width="3.9" height="20" fill="#d5f0e1" stroke="#23634e"/>
+<text x="358.9" y="201" font-size="14" font-weight="400" fill="#1f2937" text-anchor="start">0,0065</text>
+<text x="330" y="232" font-size="14" font-weight="400" fill="#1f2937" text-anchor="end">P(food | want)</text>
+<rect x="345" y="218" width="3.9" height="20" fill="#d5f0e1" stroke="#23634e"/>
+<text x="358.9" y="233" font-size="14" font-weight="400" fill="#1f2937" text-anchor="start">0,0065</text>
+<text x="330" y="264" font-size="14" font-weight="400" fill="#1f2937" text-anchor="end">P(i | want)</text>
+<rect x="345" y="250" width="2" height="20" fill="#d5f0e1" stroke="#23634e"/>
+<text x="357" y="265" font-size="14" font-weight="400" fill="#1f2937" text-anchor="start">0,0022</text>
+</svg>
