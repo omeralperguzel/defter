@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 300" width="620" height="300" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>İki boyutlu uzayda eğri biçiminde manifold</title>
+<defs><marker id="ok" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#64748b"/></marker><marker id="okB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2a5090"/></marker><marker id="okO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#80500c"/></marker><marker id="okG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#23634e"/></marker><marker id="okP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#76456c"/></marker></defs>
+<rect x="1" y="1" width="618" height="298" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+<polyline points="428.0,77.0 422.2,73.2 416.0,69.7 409.6,66.2 402.9,63.0 396.0,60.0 388.9,57.2 381.6,54.7 374.0,52.3 366.3,50.2 358.5,48.3 350.5,46.7 342.4,45.3 334.2,44.1 325.9,43.2 317.6,42.6 309.2,42.2 300.8,42.0 292.4,42.1 284.1,42.5 275.7,43.1 267.4,43.9 259.2,45.0 251.1,46.4 243.1,48.0 235.2,49.8 227.5,51.9 219.9,54.2 212.6,56.7 205.4,59.5 198.4,62.4 191.7,65.6 185.2,69.0 179.0,72.5 173.1,76.3 167.5,80.2 162.1,84.2 157.1,88.5 152.4,92.9 148.1,97.4 144.1,102.0 140.5,106.8 137.2,111.6 134.3,116.6 131.8,121.6 129.7,126.8 127.9,131.9 126.6,137.1 125.7,142.4 125.1,147.6 125.0,152.9 125.3,158.2 126.0,163.5 127.0,168.7 128.5,173.9 130.4,179.0 132.6,184.1 135.3,189.1 138.3,194.1 141.7,198.9 145.5,203.6 149.6,208.2 154.0,212.7 158.8,217.0 164.0,221.2 169.4,225.2 175.1,229.1 181.2,232.8 187.5,236.2 194.0,239.5 200.8,242.6 207.9,245.5 215.1,248.2 222.6,250.6 230.2,252.9 238.0,254.9 245.9,256.6 253.9,258.1 262.1,259.4 270.3,260.4 278.6,261.2 287.0,261.7 295.4,262.0 303.8,262.0 312.2,261.7 320.5,261.2 328.8,260.5 337.1,259.5 345.3,258.3 353.3,256.8 361.3,255.0 369.1,253.1 376.7,250.9 384.1,248.4 391.4,245.8 398.5,242.9 405.3,239.9 411.9,236.6 418.2,233.1 424.3,229.5 430.0,225.6" fill="none" stroke="#80500c" stroke-width="2.6"/>
+<circle cx="241.0" cy="46.3" r="3.6" fill="#2a5090"/>
+<circle cx="146.0" cy="204.1" r="3.6" fill="#2a5090"/>
+<circle cx="421.9" cy="68.8" r="3.6" fill="#2a5090"/>
+<circle cx="252.1" cy="46.9" r="3.6" fill="#2a5090"/>
+<circle cx="303.6" cy="262.9" r="3.6" fill="#2a5090"/>
+<circle cx="311.8" cy="35.0" r="3.6" fill="#2a5090"/>
+<circle cx="125.9" cy="157.7" r="3.6" fill="#2a5090"/>
+<circle cx="386.2" cy="49.5" r="3.6" fill="#2a5090"/>
+<circle cx="205.4" cy="64.8" r="3.6" fill="#2a5090"/>
+<circle cx="124.7" cy="128.5" r="3.6" fill="#2a5090"/>
+<circle cx="214.4" cy="244.3" r="3.6" fill="#2a5090"/>
+<circle cx="270.6" cy="265.2" r="3.6" fill="#2a5090"/>
+<circle cx="346.1" cy="260.0" r="3.6" fill="#2a5090"/>
+<circle cx="265.9" cy="43.5" r="3.6" fill="#2a5090"/>
+<circle cx="155.7" cy="221.2" r="3.6" fill="#2a5090"/>
+<circle cx="146.7" cy="100.8" r="3.6" fill="#2a5090"/>
+<circle cx="144.7" cy="191.8" r="3.6" fill="#2a5090"/>
+<circle cx="391.0" cy="236.7" r="3.6" fill="#2a5090"/>
+<circle cx="186.1" cy="241.7" r="3.6" fill="#2a5090"/>
+<circle cx="412.7" cy="234.7" r="3.6" fill="#2a5090"/>
+<circle cx="212.4" cy="255.7" r="3.6" fill="#2a5090"/>
+<circle cx="136.0" cy="192.7" r="3.6" fill="#2a5090"/>
+<circle cx="325.5" cy="260.8" r="3.6" fill="#2a5090"/>
+<circle cx="277.2" cy="262.7" r="3.6" fill="#2a5090"/>
+<circle cx="203.6" cy="50.5" r="3.6" fill="#2a5090"/>
+<circle cx="399.2" cy="60.8" r="3.6" fill="#2a5090"/>
+<circle cx="210.0" cy="256.8" r="3.6" fill="#2a5090"/>
+<circle cx="404.2" cy="232.3" r="3.6" fill="#2a5090"/>
+<circle cx="196.7" cy="68.6" r="3.6" fill="#2a5090"/>
+<circle cx="410.0" cy="70.6" r="3.6" fill="#2a5090"/>
+<circle cx="150.4" cy="209.7" r="3.6" fill="#2a5090"/>
+<circle cx="331.3" cy="271.4" r="3.6" fill="#2a5090"/>
+<circle cx="355.4" cy="259.5" r="3.6" fill="#2a5090"/>
+<circle cx="122.6" cy="158.2" r="3.6" fill="#2a5090"/>
+<circle cx="125.5" cy="175.6" r="3.6" fill="#2a5090"/>
+<circle cx="119.4" cy="160.0" r="3.6" fill="#2a5090"/>
+<circle cx="241.5" cy="60.7" r="3.6" fill="#2a5090"/>
+<circle cx="125.5" cy="163.8" r="3.6" fill="#2a5090"/>
+<circle cx="138.0" cy="108.8" r="3.6" fill="#2a5090"/>
+<circle cx="151.2" cy="209.5" r="3.6" fill="#2a5090"/>
+<circle cx="151.6" cy="217.5" r="3.6" fill="#2a5090"/>
+<circle cx="164.3" cy="73.3" r="3.6" fill="#2a5090"/>
+<circle cx="420.2" cy="71.7" r="3.6" fill="#2a5090"/>
+<circle cx="407.5" cy="244.3" r="3.6" fill="#2a5090"/>
+<circle cx="141.0" cy="204.5" r="3.6" fill="#2a5090"/>
+<circle cx="186.3" cy="71.4" r="3.6" fill="#2a5090"/>
+<circle cx="193.2" cy="68.5" r="3.6" fill="#2a5090"/>
+<circle cx="405.7" cy="63.8" r="3.6" fill="#2a5090"/>
+<circle cx="192.9" cy="74.5" r="3.6" fill="#2a5090"/>
+<circle cx="245.8" cy="52.7" r="3.6" fill="#2a5090"/>
+<circle cx="202.3" cy="244.7" r="3.6" fill="#2a5090"/>
+<circle cx="178.9" cy="69.2" r="3.6" fill="#2a5090"/>
+<circle cx="326.9" cy="264.8" r="3.6" fill="#2a5090"/>
+<circle cx="172.8" cy="221.7" r="3.6" fill="#2a5090"/>
+<circle cx="258.7" cy="49.9" r="3.6" fill="#2a5090"/>
+<circle cx="286.1" cy="33.6" r="3.6" fill="#2a5090"/>
+<circle cx="288.1" cy="51.1" r="3.6" fill="#2a5090"/>
+<circle cx="166.3" cy="217.7" r="3.6" fill="#2a5090"/>
+<circle cx="332.6" cy="52.7" r="3.6" fill="#2a5090"/>
+<circle cx="216.7" cy="58.7" r="3.6" fill="#2a5090"/>
+<line x1="416.0" y1="69.7" x2="418.2" y2="233.1" stroke="#64748b" stroke-width="1.5" stroke-dasharray="5 4"/>
+<circle cx="416.0" cy="69.7" r="7" fill="#23634e"/>
+<circle cx="418.2" cy="233.1" r="7" fill="#23634e"/>
+<text x="20" y="26" font-size="13" font-weight="600" fill="#80500c" text-anchor="start">manifold boyunca: gerçekçi geçiş</text>
+<text x="440" y="156" font-size="13" font-weight="400" fill="#1f2937" text-anchor="start">düz çizgi: boşluk</text>
+</svg>

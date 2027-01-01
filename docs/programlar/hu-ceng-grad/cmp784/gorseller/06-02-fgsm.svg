@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 230" width="760" height="230" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>FGSM</title>
+<defs><marker id="ok" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#64748b"/></marker><marker id="okB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2a5090"/></marker><marker id="okO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#80500c"/></marker><marker id="okG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#23634e"/></marker><marker id="okP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#76456c"/></marker></defs>
+<rect x="1" y="1" width="758" height="228" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+<rect x="40" y="50" width="130" height="110" rx="8" fill="#dbeafe" stroke="#2a5090" stroke-width="1.5"/>
+<text x="105" y="112" font-size="20" font-weight="600" fill="#2a5090" text-anchor="middle">x</text>
+<text x="105" y="185" font-size="14" font-weight="600" fill="#1f2937" text-anchor="middle">“panda”</text>
+<text x="105" y="206" font-size="13" font-weight="400" fill="#1f2937" text-anchor="middle">%57,7</text>
+<text x="215" y="112" font-size="17" font-weight="600" fill="#1f2937" text-anchor="middle">+ 0,007 ×</text>
+<rect x="265" y="50" width="14" height="14" fill="#76456c" opacity="0.45"/>
+<rect x="279" y="50" width="14" height="14" fill="#76456c" opacity="0.45"/>
+<rect x="293" y="50" width="14" height="14" fill="#23634e" opacity="0.45"/>
+<rect x="307" y="50" width="14" height="14" fill="#2a5090" opacity="0.45"/>
+<rect x="321" y="50" width="14" height="14" fill="#80500c" opacity="0.45"/>
+<rect x="335" y="50" width="14" height="14" fill="#80500c" opacity="0.45"/>
+<rect x="349" y="50" width="14" height="14" fill="#2a5090" opacity="0.45"/>
+<rect x="363" y="50" width="14" height="14" fill="#23634e" opacity="0.45"/>
+<rect x="377" y="50" width="14" height="14" fill="#76456c" opacity="0.45"/>
+<rect x="265" y="64" width="14" height="14" fill="#76456c" opacity="0.45"/>
+<rect x="279" y="64" width="14" height="14" fill="#2a5090" opacity="0.45"/>
+<rect x="293" y="64" width="14" height="14" fill="#2a5090" opacity="0.45"/>
+<rect x="307" y="64" width="14" height="14" fill="#2a5090" opacity="0.45"/>
+<rect x="321" y="64" width="14" height="14" fill="#76456c" opacity="0.45"/>
+<rect x="335" y="64" width="14" height="14" fill="#76456c" opacity="0.45"/>
+<rect x="349" y="64" width="14" height="14" fill="#76456c" opacity="0.45"/>
+<rect x="363" y="64" width="14" height="14" fill="#2a5090" opacity="0.45"/>
+<rect x="377" y="64" width="14" height="14" fill="#80500c" opacity="0.45"/>
+<rect x="265" y="78" width="14" height="14" fill="#80500c" opacity="0.45"/>
+<rect x="279" y="78" width="14" height="14" fill="#76456c" opacity="0.45"/>
+<rect x="293" y="78" width="14" height="14" fill="#80500c" opacity="0.45"/>
+<rect x="307" y="78" width="14" height="14" fill="#23634e" opacity="0.45"/>
+<rect x="321" y="78" width="14" height="14" fill="#80500c" opacity="0.45"/>
+<rect x="335" y="78" width="14" height="14" fill="#23634e" opacity="0.45"/>
+<rect x="349" y="78" width="14" height="14" fill="#2a5090" opacity="0.45"/>
+<rect x="363" y="78" width="14" height="14" fill="#2a5090" opacity="0.45"/>
+<rect x="377" y="78" width="14" height="14" fill="#2a5090" opacity="0.45"/>
+<rect x="265" y="92" width="14" height="14" fill="#2a5090" opacity="0.45"/>
+<rect x="279" y="92" width="14" height="14" fill="#2a5090" opacity="0.45"/>
+<rect x="293" y="92" width="14" height="14" fill="#76456c" opacity="0.45"/>
+<rect x="307" y="92" width="14" height="14" fill="#23634e" opacity="0.45"/>
+<rect x="321" y="92" width="14" height="14" fill="#80500c" opacity="0.45"/>
+<rect x="335" y="92" width="14" height="14" fill="#80500c" opacity="0.45"/>
+<rect x="349" y="92" width="14" height="14" fill="#76456c" opacity="0.45"/>
+<rect x="363" y="92" width="14" height="14" fill="#2a5090" opacity="0.45"/>
+<rect x="377" y="92" width="14" height="14" fill="#76456c" opacity="0.45"/>
+<rect x="265" y="106" width="14" height="14" fill="#23634e" opacity="0.45"/>
+<rect x="279" y="106" width="14" height="14" fill="#2a5090" opacity="0.45"/>
+<rect x="293" y="106" width="14" height="14" fill="#23634e" opacity="0.45"/>
+<rect x="307" y="106" width="14" height="14" fill="#2a5090" opacity="0.45"/>
+<rect x="321" y="106" width="14" height="14" fill="#2a5090" opacity="0.45"/>
+<rect x="335" y="106" width="14" height="14" fill="#23634e" opacity="0.45"/>
+<rect x="349" y="106" width="14" height="14" fill="#2a5090" opacity="0.45"/>
+<rect x="363" y="106" width="14" height="14" fill="#76456c" opacity="0.45"/>
+<rect x="377" y="106" width="14" height="14" fill="#23634e" opacity="0.45"/>
+<rect x="265" y="120" width="14" height="14" fill="#80500c" opacity="0.45"/>
+<rect x="279" y="120" width="14" height="14" fill="#23634e" opacity="0.45"/>
+<rect x="293" y="120" width="14" height="14" fill="#76456c" opacity="0.45"/>
+<rect x="307" y="120" width="14" height="14" fill="#23634e" opacity="0.45"/>
+<rect x="321" y="120" width="14" height="14" fill="#80500c" opacity="0.45"/>
+<rect x="335" y="120" width="14" height="14" fill="#76456c" opacity="0.45"/>
+<rect x="349" y="120" width="14" height="14" fill="#23634e" opacity="0.45"/>
+<rect x="363" y="120" width="14" height="14" fill="#23634e" opacity="0.45"/>
+<rect x="377" y="120" width="14" height="14" fill="#80500c" opacity="0.45"/>
+<rect x="265" y="134" width="14" height="14" fill="#80500c" opacity="0.45"/>
+<rect x="279" y="134" width="14" height="14" fill="#2a5090" opacity="0.45"/>
+<rect x="293" y="134" width="14" height="14" fill="#2a5090" opacity="0.45"/>
+<rect x="307" y="134" width="14" height="14" fill="#80500c" opacity="0.45"/>
+<rect x="321" y="134" width="14" height="14" fill="#23634e" opacity="0.45"/>
+<rect x="335" y="134" width="14" height="14" fill="#80500c" opacity="0.45"/>
+<rect x="349" y="134" width="14" height="14" fill="#2a5090" opacity="0.45"/>
+<rect x="363" y="134" width="14" height="14" fill="#76456c" opacity="0.45"/>
+<rect x="377" y="134" width="14" height="14" fill="#80500c" opacity="0.45"/>
+<rect x="265" y="148" width="14" height="14" fill="#23634e" opacity="0.45"/>
+<rect x="279" y="148" width="14" height="14" fill="#2a5090" opacity="0.45"/>
+<rect x="293" y="148" width="14" height="14" fill="#2a5090" opacity="0.45"/>
+<rect x="307" y="148" width="14" height="14" fill="#80500c" opacity="0.45"/>
+<rect x="321" y="148" width="14" height="14" fill="#80500c" opacity="0.45"/>
+<rect x="335" y="148" width="14" height="14" fill="#80500c" opacity="0.45"/>
+<rect x="349" y="148" width="14" height="14" fill="#2a5090" opacity="0.45"/>
+<rect x="363" y="148" width="14" height="14" fill="#23634e" opacity="0.45"/>
+<rect x="377" y="148" width="14" height="14" fill="#23634e" opacity="0.45"/>
+<text x="328" y="185" font-size="14" font-weight="600" fill="#1f2937" text-anchor="middle">sign(∇ₓJ)</text>
+<text x="328" y="206" font-size="13" font-weight="400" fill="#1f2937" text-anchor="middle">gürültü gibi görünür</text>
+<text x="425" y="112" font-size="24" font-weight="600" fill="#1f2937" text-anchor="middle">=</text>
+<rect x="470" y="50" width="130" height="110" rx="8" fill="#fdecc8" stroke="#80500c" stroke-width="1.5"/>
+<text x="535" y="109.55" font-size="13" font-weight="600" fill="#80500c" text-anchor="middle">x + ε sign(∇ₓJ)</text>
+<text x="535" y="185" font-size="14" font-weight="600" fill="#80500c" text-anchor="middle">“gibon”</text>
+<text x="535" y="206" font-size="13" font-weight="400" fill="#1f2937" text-anchor="middle">%99,3</text>
+<text x="680" y="100" font-size="13" font-weight="400" fill="#1f2937" text-anchor="middle">insana göre</text>
+<text x="680" y="120" font-size="14" font-weight="600" fill="#1f2937" text-anchor="middle">hâlâ panda</text>
+</svg>

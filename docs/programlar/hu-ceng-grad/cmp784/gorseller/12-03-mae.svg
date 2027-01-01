@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 280" width="800" height="280" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>MAE</title>
+<defs><marker id="ok" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#64748b"/></marker><marker id="okB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2a5090"/></marker><marker id="okO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#80500c"/></marker><marker id="okG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#23634e"/></marker><marker id="okP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#76456c"/></marker></defs>
+<rect x="1" y="1" width="798" height="278" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+<rect x="25" y="60" width="30" height="30" rx="2" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+<rect x="57" y="60" width="30" height="30" rx="2" fill="#dbeafe" stroke="#2a5090" stroke-width="1.5"/>
+<rect x="89" y="60" width="30" height="30" rx="2" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+<rect x="121" y="60" width="30" height="30" rx="2" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+<rect x="25" y="92" width="30" height="30" rx="2" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+<rect x="57" y="92" width="30" height="30" rx="2" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+<rect x="89" y="92" width="30" height="30" rx="2" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+<rect x="121" y="92" width="30" height="30" rx="2" fill="#dbeafe" stroke="#2a5090" stroke-width="1.5"/>
+<rect x="25" y="124" width="30" height="30" rx="2" fill="#dbeafe" stroke="#2a5090" stroke-width="1.5"/>
+<rect x="57" y="124" width="30" height="30" rx="2" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+<rect x="89" y="124" width="30" height="30" rx="2" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+<rect x="121" y="124" width="30" height="30" rx="2" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+<rect x="25" y="156" width="30" height="30" rx="2" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+<rect x="57" y="156" width="30" height="30" rx="2" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+<rect x="89" y="156" width="30" height="30" rx="2" fill="#dbeafe" stroke="#2a5090" stroke-width="1.5"/>
+<rect x="121" y="156" width="30" height="30" rx="2" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+<text x="88" y="215" font-size="13" font-weight="600" fill="#1f2937" text-anchor="middle">%75 maskeli</text>
+<line x1="158.0" y1="124.0" x2="188.0" y2="124.0" stroke="#64748b" stroke-width="1.5" marker-end="url(#ok)"/>
+<rect x="195" y="62" width="28" height="28" rx="2" fill="#dbeafe" stroke="#2a5090" stroke-width="1.5"/>
+<rect x="195" y="94" width="28" height="28" rx="2" fill="#dbeafe" stroke="#2a5090" stroke-width="1.5"/>
+<rect x="195" y="126" width="28" height="28" rx="2" fill="#dbeafe" stroke="#2a5090" stroke-width="1.5"/>
+<rect x="195" y="158" width="28" height="28" rx="2" fill="#dbeafe" stroke="#2a5090" stroke-width="1.5"/>
+<text x="209" y="215" font-size="13" font-weight="600" fill="#2a5090" text-anchor="middle">görünenler</text>
+<line x1="228.0" y1="124.0" x2="253.0" y2="124.0" stroke="#64748b" stroke-width="1.5" marker-end="url(#ok)"/>
+<rect x="256" y="60" width="130" height="128" rx="8" fill="#dbeafe" stroke="#2a5090" stroke-width="1.5"/>
+<text x="321" y="120.25" font-size="15" font-weight="600" fill="#2a5090" text-anchor="middle">büyük ViT</text>
+<text x="321" y="138.25" font-size="15" font-weight="600" fill="#2a5090" text-anchor="middle">kodlayıcı</text>
+<line x1="386.0" y1="124.0" x2="413.0" y2="124.0" stroke="#64748b" stroke-width="1.5" marker-end="url(#ok)"/>
+<rect x="420" y="62" width="28" height="28" rx="2" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+<text x="434" y="80.2" font-size="12" font-weight="600" fill="#64748b" text-anchor="middle">M</text>
+<rect x="452" y="62" width="28" height="28" rx="2" fill="#dbeafe" stroke="#2a5090" stroke-width="1.5"/>
+<rect x="420" y="94" width="28" height="28" rx="2" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+<text x="434" y="112.2" font-size="12" font-weight="600" fill="#64748b" text-anchor="middle">M</text>
+<rect x="452" y="94" width="28" height="28" rx="2" fill="#dbeafe" stroke="#2a5090" stroke-width="1.5"/>
+<rect x="420" y="126" width="28" height="28" rx="2" fill="#dbeafe" stroke="#2a5090" stroke-width="1.5"/>
+<rect x="452" y="126" width="28" height="28" rx="2" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+<text x="466" y="144.2" font-size="12" font-weight="600" fill="#64748b" text-anchor="middle">M</text>
+<rect x="420" y="158" width="28" height="28" rx="2" fill="#dbeafe" stroke="#2a5090" stroke-width="1.5"/>
+<rect x="452" y="158" width="28" height="28" rx="2" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+<text x="466" y="176.2" font-size="12" font-weight="600" fill="#64748b" text-anchor="middle">M</text>
+<text x="450" y="215" font-size="13" font-weight="600" fill="#1f2937" text-anchor="middle">+ maske belirteci</text>
+<line x1="484.0" y1="124.0" x2="511.0" y2="124.0" stroke="#64748b" stroke-width="1.5" marker-end="url(#ok)"/>
+<rect x="514" y="80" width="110" height="88" rx="8" fill="#f3e0ee" stroke="#76456c" stroke-width="1.5"/>
+<text x="569" y="120.4" font-size="14" font-weight="600" fill="#76456c" text-anchor="middle">küçük</text>
+<text x="569" y="137.4" font-size="14" font-weight="600" fill="#76456c" text-anchor="middle">kod çözücü</text>
+<line x1="624.0" y1="124.0" x2="651.0" y2="124.0" stroke="#64748b" stroke-width="1.5" marker-end="url(#ok)"/>
+<rect x="655" y="60" width="30" height="30" rx="2" fill="#d5f0e1" stroke="#23634e" stroke-width="1.5"/>
+<rect x="687" y="60" width="30" height="30" rx="2" fill="#dbeafe" stroke="#2a5090" stroke-width="1.5"/>
+<rect x="719" y="60" width="30" height="30" rx="2" fill="#d5f0e1" stroke="#23634e" stroke-width="1.5"/>
+<rect x="751" y="60" width="30" height="30" rx="2" fill="#d5f0e1" stroke="#23634e" stroke-width="1.5"/>
+<rect x="655" y="92" width="30" height="30" rx="2" fill="#d5f0e1" stroke="#23634e" stroke-width="1.5"/>
+<rect x="687" y="92" width="30" height="30" rx="2" fill="#d5f0e1" stroke="#23634e" stroke-width="1.5"/>
+<rect x="719" y="92" width="30" height="30" rx="2" fill="#d5f0e1" stroke="#23634e" stroke-width="1.5"/>
+<rect x="751" y="92" width="30" height="30" rx="2" fill="#dbeafe" stroke="#2a5090" stroke-width="1.5"/>
+<rect x="655" y="124" width="30" height="30" rx="2" fill="#dbeafe" stroke="#2a5090" stroke-width="1.5"/>
+<rect x="687" y="124" width="30" height="30" rx="2" fill="#d5f0e1" stroke="#23634e" stroke-width="1.5"/>
+<rect x="719" y="124" width="30" height="30" rx="2" fill="#d5f0e1" stroke="#23634e" stroke-width="1.5"/>
+<rect x="751" y="124" width="30" height="30" rx="2" fill="#d5f0e1" stroke="#23634e" stroke-width="1.5"/>
+<rect x="655" y="156" width="30" height="30" rx="2" fill="#d5f0e1" stroke="#23634e" stroke-width="1.5"/>
+<rect x="687" y="156" width="30" height="30" rx="2" fill="#d5f0e1" stroke="#23634e" stroke-width="1.5"/>
+<rect x="719" y="156" width="30" height="30" rx="2" fill="#dbeafe" stroke="#2a5090" stroke-width="1.5"/>
+<rect x="751" y="156" width="30" height="30" rx="2" fill="#d5f0e1" stroke="#23634e" stroke-width="1.5"/>
+<text x="718" y="215" font-size="13" font-weight="600" fill="#23634e" text-anchor="middle">tahmin edilen piksel</text>
+<text x="400" y="255" font-size="13" font-weight="400" fill="#1f2937" text-anchor="middle">Kayıp yalnız maskeli yamalarda. Eğitimden sonra kod çözücü atılır.</text>
+</svg>

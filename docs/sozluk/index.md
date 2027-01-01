@@ -91,3 +91,40 @@
 | [Bağlamdan bağımsız dilbilgisi (CFG)](/programlar/hu-ceng-grad/cmp711/13-1-sozdizimsel-ayristirma#cfg) | *Context-Free Grammar*, öbek yapısını A → α biçimindeki kurallarla tanımlayan dilbilgisi. |
 | [Earley algoritması](/programlar/hu-ceng-grad/cmp711/13-1-sozdizimsel-ayristirma#earley) | CFG ayrıştırmasını tahmin, tarama ve tamamlama işlemleriyle bir çizelgede yapan dinamik programlama algoritması. |
 | [Olasılıksal CFG (PCFG)](/programlar/hu-ceng-grad/cmp711/13-2-istatistiksel-ayristirma#pcfg) | Her kuralı bir olasılık taşıyan ve en olası ağacı seçmeyi sağlayan CFG. |
+
+## Derin öğrenme {#derin-ogrenme}
+
+| Terim | Anlamı |
+| --- | --- |
+| [En büyük olabilirlik (maximum likelihood)](/programlar/hu-ceng-grad/cmp784/00e-olabilirlik-ve-bayesci-ogrenme#mle) | Gözlenen veriyi en olası kılan parametreleri seçme yöntemi. |
+| [KL ıraksaması (KL divergence)](/programlar/hu-ceng-grad/cmp784/00b-olasilik-ve-bilgi-kurami#bilgi-kurami) | Bir dağılımın başka bir dağılımdan ne kadar ayrıldığının simetrik olmayan ölçüsü. |
+| [Yanlılık-varyans dengesi (bias-variance trade-off)](/programlar/hu-ceng-grad/cmp784/00d-ogrenme-kapasite-ve-kestirim#yanlilik-varyans) | Kapasite arttıkça sistematik hatanın azalması, veri örneklemine duyarlılığın artması. |
+| [Çok katmanlı algılayıcı (MLP)](/programlar/hu-ceng-grad/cmp784/03a-algilayici-ve-mlp#mlp) | *Multilayer Perceptron*, tam bağlı katmanlarla doğrusal olmayan fonksiyonları ardışık uygulayan ağ. |
+| [Otomatik türev (automatic differentiation)](/programlar/hu-ceng-grad/cmp784/03b-otomatik-turev-ve-geri-yayilim#otomatik) | Programın temel işlemlerine zincir kuralını uygulayarak türevi hesaplama. |
+| [Yığın normalleştirme (batch normalization)](/programlar/hu-ceng-grad/cmp784/04a-aktivasyon-baslatma-ve-normallestirme#yigin-normallestirme) | Katman çıktısını küçük yığının ortalama ve varyansıyla ölçekleme. |
+| [Seyreltme (dropout)](/programlar/hu-ceng-grad/cmp784/04b-duzenlilestirme#seyreltme) | Eğitimde birimleri rastgele kapatan düzenlileştirme yöntemi. |
+| [Ağırlık sönümü (weight decay)](/programlar/hu-ceng-grad/cmp784/04b-duzenlilestirme#agirlik-cezasi) | Ağırlıkları her adımda sabit bir oranla küçültme. |
+| [Momentum](/programlar/hu-ceng-grad/cmp784/04c-eniyileme#momentum) | Geçmiş gradyanların birikimini güncelleme yönü olarak kullanma. |
+| [Adam](/programlar/hu-ceng-grad/cmp784/04c-eniyileme#adam) | Momentumu, parametre başına uyarlanan adımla birleştiren eniyileyici. |
+| [Evrişim (convolution)](/programlar/hu-ceng-grad/cmp784/05a-evrisim-katmani#evrisim) | Aynı küçük süzgeci girdinin her konumuna uygulayan işlem. |
+| [Algı alanı (receptive field)](/programlar/hu-ceng-grad/cmp784/05a-evrisim-katmani#algi-alani) | Bir birimin çıktısını etkileyebilen girdi bölgesi. |
+| [Artık bağlantı (residual connection)](/programlar/hu-ceng-grad/cmp784/05b-cnn-mimarileri#resnet) | Bloğun girdisini çıktısına ekleyerek gradyana doğrudan yol açan bağlantı. |
+| [Aktarımla öğrenme (transfer learning)](/programlar/hu-ceng-grad/cmp784/05c-aktarimla-ogrenme#aktarim) | Bir görevde öğrenilen ağırlıkları başka bir görevde kullanma. |
+| [Anlamsal bölütleme (semantic segmentation)](/programlar/hu-ceng-grad/cmp784/05d-anlamsal-bolutleme#bolutleme) | Her piksele bir sınıf etiketi verme. |
+| [Belirginlik haritası (saliency map)](/programlar/hu-ceng-grad/cmp784/06a-cnn-gorsellestirme#belirginlik) | Girdideki her pikselin sınıf puanını ne kadar etkilediğini gösteren harita. |
+| [Çekişmeli örnek (adversarial example)](/programlar/hu-ceng-grad/cmp784/06b-cekismeli-ornekler#neden) | Gözle zor ayırt edilen bir değişimle modeli yanıltan girdi. |
+| [Kaybolan gradyan (vanishing gradient)](/programlar/hu-ceng-grad/cmp784/07b-rnn-egitimi#kaybolan-gradyan) | Gradyanın çok sayıda çarpımla sıfıra yaklaşması ve uzak bağımlılıkların öğrenilememesi. |
+| [GRU](/programlar/hu-ceng-grad/cmp784/07c-lstm-ve-gru#gru) | *Gated Recurrent Unit*, iki kapılı ve ayrı hücre durumu olmayan tekrarlayan birim. |
+| [Görü Transformer'ı (ViT)](/programlar/hu-ceng-grad/cmp784/08c-goru-transformerlari#vit) | *Vision Transformer*, görüntüyü yama dizisi olarak işleyen Transformer. |
+| [Otokodlayıcı (autoencoder)](/programlar/hu-ceng-grad/cmp784/09a-otokodlayicilar#otokodlayici) | Girdiyi bir koda çevirip ondan yeniden kurmayı öğrenen ağ. |
+| [Özbağlanımlı model (autoregressive model)](/programlar/hu-ceng-grad/cmp784/09b-ozbaglanimli-modeller#pixelcnn) | Her öğeyi önceki öğelere koşullayarak üreten model. |
+| [GAN](/programlar/hu-ceng-grad/cmp784/10a-gan-temelleri#oyun) | *Generative Adversarial Network*, üretici ile ayırıcının karşılıklı eğitildiği üretici model. |
+| [Mod çökmesi (mode collapse)](/programlar/hu-ceng-grad/cmp784/10a-gan-temelleri#mod-cokmesi) | Üreticinin veri dağılımının yalnızca küçük bir bölümünü üretmesi. |
+| [FID](/programlar/hu-ceng-grad/cmp784/10a-gan-temelleri#degerlendirme) | *Fréchet Inception Distance*, gerçek ve üretilmiş görüntülerin öznitelik dağılımları arasındaki uzaklık. |
+| [VAE](/programlar/hu-ceng-grad/cmp784/11a-vae#kayip) | *Variational Autoencoder*, girdiyi gizil bir dağılıma kodlayan ve ondan örnek üreten model. |
+| [ELBO](/programlar/hu-ceng-grad/cmp784/11a-vae#elbo) | *Evidence Lower Bound*, verinin log olabilirliğinin eniyilenebilen alt sınırı. |
+| [VQ-VAE](/programlar/hu-ceng-grad/cmp784/11b-vq-vae#nicemleme) | *Vector Quantized VAE*, kodu öğrenilen bir kod kitabının en yakın vektörüne yuvarlayan otokodlayıcı. |
+| [Difüzyon modeli (diffusion model)](/programlar/hu-ceng-grad/cmp784/11c-difuzyon-modelleri#ileri) | Veriye adım adım eklenen gürültüyü geri almayı öğrenerek üretim yapan model. |
+| [Sınıflandırıcısız yönlendirme (classifier-free guidance)](/programlar/hu-ceng-grad/cmp784/11c-difuzyon-modelleri#yonlendirme) | Koşullu ve koşulsuz tahminin farkını büyüterek çıktıyı koşula yaklaştırma. |
+| [Öz-denetimli öğrenme (self-supervised learning)](/programlar/hu-ceng-grad/cmp784/12a-oz-denetimli-ogrenme#on-gorev) | Etiketi verinin kendisinden türeten görevle gösterim öğrenme. |
+| [Karşıtsal öğrenme (contrastive learning)](/programlar/hu-ceng-grad/cmp784/12b-karsitsal-ogrenme-mae-ve-clip#infonce) | Eş örneklerin gösterimlerini yaklaştırıp eş olmayanları uzaklaştırma. |

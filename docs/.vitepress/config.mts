@@ -7,6 +7,7 @@ const hacettepe = { text: 'Hacettepe Bilgisayar Mühendisliği', link: programs 
 const cmp634 = hacettepe.link + 'cmp634/'
 const cmp711 = hacettepe.link + 'cmp711/'
 const cmp716 = hacettepe.link + 'cmp716/'
+const cmp784 = hacettepe.link + 'cmp784/'
 const trainings = '/egitimler/'
 const chip = trainings + 'cip-tasarimi/'
 const research = '/arastirma/'
@@ -123,7 +124,140 @@ export default defineConfig({
                 { text: 'Genetik programlama: türler ve ağaç büyümesi', link: cmp716 + 'genetik-programlama-turler-ve-agac-buyumesi' },
               ],
             },
-            ...courseLinks(hacettepe.link, ['CMP720', 'CMP741', 'CMP784']),
+            ...courseLinks(hacettepe.link, ['CMP720', 'CMP741']),
+            {
+              text: 'CMP784',
+              link: cmp784,
+              collapsed: false,
+              items: [
+                {
+                  text: 'Temeller',
+                  collapsed: true,
+                  items: [
+                    { text: 'Doğrusal cebir', link: cmp784 + '00a-dogrusal-cebir' },
+                    { text: 'Olasılık ve bilgi kuramı', link: cmp784 + '00b-olasilik-ve-bilgi-kurami' },
+                    { text: 'Sayısal hesaplama', link: cmp784 + '00c-sayisal-hesaplama' },
+                    { text: 'Öğrenme, kapasite ve kestirim', link: cmp784 + '00d-ogrenme-kapasite-ve-kestirim' },
+                    { text: 'Olabilirlik ve Bayesçi öğrenme', link: cmp784 + '00e-olabilirlik-ve-bayesci-ogrenme' },
+                    { text: 'Öğrenme algoritmaları ve derin öğrenmeye geçiş', link: cmp784 + '00f-ogrenme-algoritmalari-ve-derin-ogrenmeye-gecis' },
+                  ],
+                },
+                { text: '1. Derin öğrenmeye giriş', link: cmp784 + '01-derin-ogrenmeye-giris' },
+                {
+                  text: '2. Makine öğrenmesine genel bakış',
+                  collapsed: true,
+                  items: [
+                    { text: 'Öğrenme ve doğrusal sınıflandırma', link: cmp784 + '02a-ogrenme-ve-dogrusal-siniflandirma' },
+                    { text: 'Regresyon, genelleme ve MLE', link: cmp784 + '02b-regresyon-genelleme-ve-mle' },
+                  ],
+                },
+                {
+                  text: '3. Çok katmanlı algılayıcılar',
+                  collapsed: true,
+                  items: [
+                    { text: 'Algılayıcı ve çok katmanlı ağlar', link: cmp784 + '03a-algilayici-ve-mlp' },
+                    { text: 'Otomatik türev ve geri yayılım', link: cmp784 + '03b-otomatik-turev-ve-geri-yayilim' },
+                    { text: 'Word2vec', link: cmp784 + '03c-word2vec' },
+                  ],
+                },
+                {
+                  text: '4. Derin sinir ağlarını eğitmek',
+                  collapsed: true,
+                  items: [
+                    { text: 'Aktivasyon, başlatma ve normalleştirme', link: cmp784 + '04a-aktivasyon-baslatma-ve-normallestirme' },
+                    { text: 'Düzenlileştirme', link: cmp784 + '04b-duzenlilestirme' },
+                    { text: 'Eniyileme', link: cmp784 + '04c-eniyileme' },
+                    { text: 'Eğitimi izleme ve üst parametreler', link: cmp784 + '04d-egitimi-izleme-ve-ust-parametreler' },
+                  ],
+                },
+                {
+                  text: '5. Evrişimli sinir ağları',
+                  collapsed: true,
+                  items: [
+                    { text: 'Evrişim katmanı', link: cmp784 + '05a-evrisim-katmani' },
+                    { text: 'CNN mimarileri', link: cmp784 + '05b-cnn-mimarileri' },
+                    { text: 'Aktarımla öğrenme', link: cmp784 + '05c-aktarimla-ogrenme' },
+                    { text: 'Anlamsal bölütleme', link: cmp784 + '05d-anlamsal-bolutleme' },
+                    { text: 'Nesne tespiti', link: cmp784 + '05e-nesne-tespiti' },
+                  ],
+                },
+                {
+                  text: '6. CNN’leri anlama ve görselleştirme',
+                  collapsed: true,
+                  items: [
+                    { text: 'CNN’leri anlama ve görselleştirme', link: cmp784 + '06a-cnn-gorsellestirme' },
+                    { text: 'Çekişmeli örnekler', link: cmp784 + '06b-cekismeli-ornekler' },
+                  ],
+                },
+                {
+                  text: '7. Tekrarlayan sinir ağları',
+                  collapsed: true,
+                  items: [
+                    { text: 'RNN ve uygulamaları', link: cmp784 + '07a-rnn-ve-uygulamalari' },
+                    { text: 'RNN eğitimi', link: cmp784 + '07b-rnn-egitimi' },
+                    { text: 'LSTM ve GRU', link: cmp784 + '07c-lstm-ve-gru' },
+                  ],
+                },
+                {
+                  text: '8. Dikkat, Transformer ve bellek',
+                  collapsed: true,
+                  items: [
+                    { text: 'Dikkat mekanizmaları', link: cmp784 + '08a-dikkat-mekanizmalari' },
+                    { text: 'Transformer ve doğrusal dikkat', link: cmp784 + '08b-transformer-ve-dogrusal-dikkat' },
+                    { text: 'Görü Transformer’ları', link: cmp784 + '08c-goru-transformerlari' },
+                  ],
+                },
+                {
+                  text: '9. Derin üretici modeller 1',
+                  collapsed: true,
+                  items: [
+                    { text: 'Üretici modeller ve otokodlayıcılar', link: cmp784 + '09a-otokodlayicilar' },
+                    { text: 'Özbağlanımlı modeller', link: cmp784 + '09b-ozbaglanimli-modeller' },
+                  ],
+                },
+                {
+                  text: '10. Derin üretici modeller 2',
+                  collapsed: true,
+                  items: [
+                    { text: 'GAN temelleri', link: cmp784 + '10a-gan-temelleri' },
+                    { text: 'GAN uygulamaları', link: cmp784 + '10b-gan-uygulamalari' },
+                  ],
+                },
+                {
+                  text: '11. Derin üretici modeller 3',
+                  collapsed: true,
+                  items: [
+                    { text: 'Değişimsel otokodlayıcı (VAE)', link: cmp784 + '11a-vae' },
+                    { text: 'VQ-VAE', link: cmp784 + '11b-vq-vae' },
+                    { text: 'Difüzyon modelleri', link: cmp784 + '11c-difuzyon-modelleri' },
+                  ],
+                },
+                {
+                  text: '12. Öz denetimli öğrenme',
+                  collapsed: true,
+                  items: [
+                    { text: 'Öz-denetimli öğrenme', link: cmp784 + '12a-oz-denetimli-ogrenme' },
+                    { text: 'Karşıtsal öğrenme, MAE ve CLIP', link: cmp784 + '12b-karsitsal-ogrenme-mae-ve-clip' },
+                  ],
+                },
+                {
+                  text: 'Makaleler',
+                  collapsed: true,
+                  items: [
+                    { text: 'Vadiler boyunca daha iyi en küçükler', link: cmp784 + 'makaleler/01-landscapes-along-valleys' },
+                    { text: 'ShiftwiseConv', link: cmp784 + 'makaleler/02-shiftwiseconv' },
+                    { text: 'DiffCAM', link: cmp784 + 'makaleler/03-diffcam' },
+                    { text: 'Partial Ring Scan', link: cmp784 + 'makaleler/04-partial-ring-scan' },
+                    { text: 'Affine-Scaled Attention', link: cmp784 + 'makaleler/05-affine-scaled-attention' },
+                    { text: 'NFIG', link: cmp784 + 'makaleler/06-nfig' },
+                    { text: 'DPAR', link: cmp784 + 'makaleler/07-dpar' },
+                    { text: 'GAT', link: cmp784 + 'makaleler/08-gat' },
+                    { text: 'Sparse Guidance', link: cmp784 + 'makaleler/09-sparse-guidance' },
+                  ],
+                },
+                { text: 'Formül özeti', link: cmp784 + 'formul-ozeti' },
+              ],
+            },
           ],
         },
       ],
@@ -162,6 +296,7 @@ export default defineConfig({
             { text: 'Transkriptomik', link: glossary + '#transkriptomik' },
             { text: 'Evrimsel hesaplama', link: glossary + '#evrimsel-hesaplama' },
             { text: 'Doğal dil işleme', link: glossary + '#dogal-dil-isleme' },
+            { text: 'Derin öğrenme', link: glossary + '#derin-ogrenme' },
           ],
         },
       ],

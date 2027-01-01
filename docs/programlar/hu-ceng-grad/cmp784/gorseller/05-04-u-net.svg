@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 340" width="780" height="340" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>U-Net</title>
+<defs><marker id="ok" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#64748b"/></marker><marker id="okB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2a5090"/></marker><marker id="okO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#80500c"/></marker><marker id="okG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#23634e"/></marker><marker id="okP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#76456c"/></marker></defs>
+<rect x="1" y="1" width="778" height="338" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+<rect x="40" y="60" width="40" height="150" rx="8" fill="#dbeafe" stroke="#2a5090" stroke-width="1.5"/>
+<text x="60" y="228" font-size="12" font-weight="400" fill="#1f2937" text-anchor="middle">H</text>
+<rect x="700" y="60" width="40" height="150" rx="8" fill="#d5f0e1" stroke="#23634e" stroke-width="1.5"/>
+<text x="720" y="228" font-size="12" font-weight="400" fill="#1f2937" text-anchor="middle">H</text>
+<line x1="82.0" y1="84.0" x2="697.0" y2="84.0" stroke="#80500c" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#okO)"/>
+<rect x="140" y="110" width="40" height="110" rx="8" fill="#dbeafe" stroke="#2a5090" stroke-width="1.5"/>
+<text x="160" y="238" font-size="12" font-weight="400" fill="#1f2937" text-anchor="middle">H/2</text>
+<rect x="600" y="110" width="40" height="110" rx="8" fill="#d5f0e1" stroke="#23634e" stroke-width="1.5"/>
+<text x="620" y="238" font-size="12" font-weight="400" fill="#1f2937" text-anchor="middle">H/2</text>
+<line x1="182.0" y1="134.0" x2="597.0" y2="134.0" stroke="#80500c" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#okO)"/>
+<rect x="240" y="160" width="40" height="75" rx="8" fill="#dbeafe" stroke="#2a5090" stroke-width="1.5"/>
+<text x="260" y="253" font-size="12" font-weight="400" fill="#1f2937" text-anchor="middle">H/4</text>
+<rect x="500" y="160" width="40" height="75" rx="8" fill="#d5f0e1" stroke="#23634e" stroke-width="1.5"/>
+<text x="520" y="253" font-size="12" font-weight="400" fill="#1f2937" text-anchor="middle">H/4</text>
+<line x1="282.0" y1="184.0" x2="497.0" y2="184.0" stroke="#80500c" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#okO)"/>
+<rect x="355" y="225" width="70" height="50" rx="8" fill="#f3e0ee" stroke="#76456c" stroke-width="1.5"/>
+<text x="390" y="254.2" font-size="12" font-weight="600" fill="#76456c" text-anchor="middle">dar boğaz</text>
+<line x1="82.0" y1="135.0" x2="137.0" y2="160.0" stroke="#64748b" stroke-width="1.5" marker-end="url(#ok)"/>
+<line x1="182.0" y1="175.0" x2="237.0" y2="195.0" stroke="#64748b" stroke-width="1.5" marker-end="url(#ok)"/>
+<line x1="282.0" y1="215.0" x2="352.0" y2="245.0" stroke="#64748b" stroke-width="1.5" marker-end="url(#ok)"/>
+<line x1="427.0" y1="245.0" x2="497.0" y2="215.0" stroke="#64748b" stroke-width="1.5" marker-end="url(#ok)"/>
+<line x1="542.0" y1="195.0" x2="597.0" y2="175.0" stroke="#64748b" stroke-width="1.5" marker-end="url(#ok)"/>
+<line x1="642.0" y1="160.0" x2="697.0" y2="135.0" stroke="#64748b" stroke-width="1.5" marker-end="url(#ok)"/>
+<text x="390" y="74" font-size="13" font-weight="600" fill="#80500c" text-anchor="middle">atlama bağlantıları: ayrıntı</text>
+<text x="150" y="315" font-size="14" font-weight="600" fill="#2a5090" text-anchor="middle">Kodlayıcı: ne var?</text>
+<text x="630" y="315" font-size="14" font-weight="600" fill="#23634e" text-anchor="middle">Kod çözücü: nerede?</text>
+</svg>

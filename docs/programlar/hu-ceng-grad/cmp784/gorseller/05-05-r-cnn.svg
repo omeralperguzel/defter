@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 370" width="780" height="370" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>R-CNN ailesi</title>
+<defs><marker id="ok" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#64748b"/></marker><marker id="okB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2a5090"/></marker><marker id="okO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#80500c"/></marker><marker id="okG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#23634e"/></marker><marker id="okP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#76456c"/></marker></defs>
+<rect x="1" y="1" width="778" height="368" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+<rect x="150" y="44" width="330" height="310" rx="8" fill="#f5f9ff" stroke="#2a5090" stroke-width="1.5"/>
+<rect x="490" y="44" width="275" height="310" rx="8" fill="#fffaf0" stroke="#80500c" stroke-width="1.5"/>
+<text x="315" y="30" font-size="14" font-weight="600" fill="#2a5090" text-anchor="middle">görüntü başına: 1 kez</text>
+<text x="627" y="30" font-size="14" font-weight="600" fill="#80500c" text-anchor="middle">bölge başına: N kez</text>
+<text x="135" y="88" font-size="14" font-weight="600" fill="#1f2937" text-anchor="end">R-CNN</text>
+<rect x="170" y="60" width="140" height="44" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+<text x="240" y="86.55" font-size="13" font-weight="600" fill="#64748b" text-anchor="middle">Selective Search</text>
+<line x1="310.0" y1="82.0" x2="507.0" y2="82.0" stroke="#64748b" stroke-width="1.5" marker-end="url(#ok)"/>
+<rect x="510" y="60" width="112" height="44" rx="8" fill="#fdecc8" stroke="#80500c" stroke-width="1.5"/>
+<text x="566" y="86.55" font-size="13" font-weight="600" fill="#80500c" text-anchor="middle">kes → CNN</text>
+<line x1="622.0" y1="82.0" x2="638.0" y2="82.0" stroke="#64748b" stroke-width="1.5" marker-end="url(#ok)"/>
+<rect x="640" y="60" width="112" height="44" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+<text x="696" y="86.55" font-size="13" font-weight="600" fill="#64748b" text-anchor="middle">SVM</text>
+<text x="135" y="162" font-size="14" font-weight="600" fill="#1f2937" text-anchor="end">Fast R-CNN</text>
+<rect x="170" y="134" width="140" height="44" rx="8" fill="#dbeafe" stroke="#2a5090" stroke-width="1.5"/>
+<text x="240" y="160.55" font-size="13" font-weight="600" fill="#2a5090" text-anchor="middle">CNN</text>
+<rect x="320" y="134" width="140" height="44" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+<text x="390" y="160.55" font-size="13" font-weight="600" fill="#64748b" text-anchor="middle">Selective Search</text>
+<line x1="460.0" y1="156.0" x2="507.0" y2="156.0" stroke="#64748b" stroke-width="1.5" marker-end="url(#ok)"/>
+<rect x="510" y="134" width="112" height="44" rx="8" fill="#fdecc8" stroke="#80500c" stroke-width="1.5"/>
+<text x="566" y="160.55" font-size="13" font-weight="600" fill="#80500c" text-anchor="middle">RoIPool</text>
+<line x1="622.0" y1="156.0" x2="638.0" y2="156.0" stroke="#64748b" stroke-width="1.5" marker-end="url(#ok)"/>
+<rect x="640" y="134" width="112" height="44" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+<text x="696" y="160.55" font-size="13" font-weight="600" fill="#64748b" text-anchor="middle">MLP</text>
+<text x="135" y="236" font-size="14" font-weight="600" fill="#1f2937" text-anchor="end">Faster R-CNN</text>
+<rect x="170" y="208" width="140" height="44" rx="8" fill="#dbeafe" stroke="#2a5090" stroke-width="1.5"/>
+<text x="240" y="234.55" font-size="13" font-weight="600" fill="#2a5090" text-anchor="middle">CNN</text>
+<rect x="320" y="208" width="140" height="44" rx="8" fill="#d5f0e1" stroke="#23634e" stroke-width="1.5"/>
+<text x="390" y="234.55" font-size="13" font-weight="600" fill="#23634e" text-anchor="middle">RPN</text>
+<line x1="310.0" y1="230.0" x2="318.0" y2="230.0" stroke="#64748b" stroke-width="1.5" marker-end="url(#ok)"/>
+<line x1="460.0" y1="230.0" x2="507.0" y2="230.0" stroke="#64748b" stroke-width="1.5" marker-end="url(#ok)"/>
+<rect x="510" y="208" width="112" height="44" rx="8" fill="#fdecc8" stroke="#80500c" stroke-width="1.5"/>
+<text x="566" y="234.55" font-size="13" font-weight="600" fill="#80500c" text-anchor="middle">RoIPool</text>
+<line x1="622.0" y1="230.0" x2="638.0" y2="230.0" stroke="#64748b" stroke-width="1.5" marker-end="url(#ok)"/>
+<rect x="640" y="208" width="112" height="44" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+<text x="696" y="234.55" font-size="13" font-weight="600" fill="#64748b" text-anchor="middle">MLP</text>
+<text x="135" y="310" font-size="14" font-weight="600" fill="#1f2937" text-anchor="end">Mask R-CNN</text>
+<rect x="170" y="282" width="140" height="44" rx="8" fill="#dbeafe" stroke="#2a5090" stroke-width="1.5"/>
+<text x="240" y="308.55" font-size="13" font-weight="600" fill="#2a5090" text-anchor="middle">CNN</text>
+<rect x="320" y="282" width="140" height="44" rx="8" fill="#d5f0e1" stroke="#23634e" stroke-width="1.5"/>
+<text x="390" y="308.55" font-size="13" font-weight="600" fill="#23634e" text-anchor="middle">RPN</text>
+<line x1="310.0" y1="304.0" x2="318.0" y2="304.0" stroke="#64748b" stroke-width="1.5" marker-end="url(#ok)"/>
+<line x1="460.0" y1="304.0" x2="507.0" y2="304.0" stroke="#64748b" stroke-width="1.5" marker-end="url(#ok)"/>
+<rect x="510" y="282" width="112" height="44" rx="8" fill="#d5f0e1" stroke="#23634e" stroke-width="1.5"/>
+<text x="566" y="308.55" font-size="13" font-weight="600" fill="#23634e" text-anchor="middle">RoIAlign</text>
+<line x1="622.0" y1="304.0" x2="638.0" y2="304.0" stroke="#64748b" stroke-width="1.5" marker-end="url(#ok)"/>
+<rect x="640" y="282" width="112" height="44" rx="8" fill="#d5f0e1" stroke="#23634e" stroke-width="1.5"/>
+<text x="696" y="308.55" font-size="13" font-weight="600" fill="#23634e" text-anchor="middle">MLP + maske</text>
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 360" width="780" height="360" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>Artık bloklar</title>
+<defs><marker id="ok" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#64748b"/></marker><marker id="okB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2a5090"/></marker><marker id="okO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#80500c"/></marker><marker id="okG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#23634e"/></marker><marker id="okP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#76456c"/></marker></defs>
+<rect x="1" y="1" width="778" height="358" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+<line x1="120.0" y1="30.0" x2="120.0" y2="58.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ok)"/>
+<rect x="45" y="60" width="150" height="32" rx="8" fill="#dbeafe" stroke="#2a5090" stroke-width="1.5"/>
+<text x="120" y="80.55" font-size="13" font-weight="600" fill="#2a5090" text-anchor="middle">3×3 evrişim</text>
+<line x1="120.0" y1="92.0" x2="120.0" y2="108.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ok)"/>
+<rect x="45" y="110" width="150" height="32" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+<text x="120" y="130.55" font-size="13" font-weight="600" fill="#64748b" text-anchor="middle">ReLU</text>
+<line x1="120.0" y1="142.0" x2="120.0" y2="158.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ok)"/>
+<rect x="45" y="160" width="150" height="32" rx="8" fill="#dbeafe" stroke="#2a5090" stroke-width="1.5"/>
+<text x="120" y="180.55" font-size="13" font-weight="600" fill="#2a5090" text-anchor="middle">3×3 evrişim</text>
+<line x1="120.0" y1="192.0" x2="120.0" y2="208.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ok)"/>
+<line x1="120.0" y1="210.0" x2="120.0" y2="234.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ok)"/>
+<text x="120" y="345" font-size="14" font-weight="600" fill="#1f2937" text-anchor="middle">Yalın: H(x)</text>
+<line x1="350.0" y1="30.0" x2="350.0" y2="58.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ok)"/>
+<rect x="275" y="60" width="150" height="32" rx="8" fill="#dbeafe" stroke="#2a5090" stroke-width="1.5"/>
+<text x="350" y="80.55" font-size="13" font-weight="600" fill="#2a5090" text-anchor="middle">3×3 evrişim</text>
+<line x1="350.0" y1="92.0" x2="350.0" y2="108.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ok)"/>
+<rect x="275" y="110" width="150" height="32" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+<text x="350" y="130.55" font-size="13" font-weight="600" fill="#64748b" text-anchor="middle">ReLU</text>
+<line x1="350.0" y1="142.0" x2="350.0" y2="158.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ok)"/>
+<rect x="275" y="160" width="150" height="32" rx="8" fill="#dbeafe" stroke="#2a5090" stroke-width="1.5"/>
+<text x="350" y="180.55" font-size="13" font-weight="600" fill="#2a5090" text-anchor="middle">3×3 evrişim</text>
+<line x1="350.0" y1="192.0" x2="350.0" y2="208.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ok)"/>
+<circle cx="350" cy="224" r="14" fill="#d5f0e1" stroke="#23634e" stroke-width="1.5"/>
+<text x="350" y="230.3" font-size="18" font-weight="600" fill="#23634e" text-anchor="middle">+</text>
+<path d="M350 40 H455 V224 H367" fill="none" stroke="#23634e" stroke-width="2" marker-end="url(#okG)"/>
+<text x="462" y="139" font-size="15" font-weight="600" fill="#23634e" text-anchor="start">x</text>
+<line x1="350.0" y1="238.0" x2="350.0" y2="262.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ok)"/>
+<text x="350" y="345" font-size="14" font-weight="600" fill="#1f2937" text-anchor="middle">Artık: x + F(x)</text>
+<line x1="610.0" y1="30.0" x2="610.0" y2="58.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ok)"/>
+<rect x="535" y="60" width="150" height="32" rx="8" fill="#f3e0ee" stroke="#76456c" stroke-width="1.5"/>
+<text x="610" y="80.55" font-size="13" font-weight="600" fill="#76456c" text-anchor="middle">1×1, 4C → C</text>
+<line x1="610.0" y1="92.0" x2="610.0" y2="108.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ok)"/>
+<rect x="535" y="110" width="150" height="32" rx="8" fill="#dbeafe" stroke="#2a5090" stroke-width="1.5"/>
+<text x="610" y="130.55" font-size="13" font-weight="600" fill="#2a5090" text-anchor="middle">3×3, C → C</text>
+<line x1="610.0" y1="142.0" x2="610.0" y2="158.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ok)"/>
+<rect x="535" y="160" width="150" height="32" rx="8" fill="#f3e0ee" stroke="#76456c" stroke-width="1.5"/>
+<text x="610" y="180.55" font-size="13" font-weight="600" fill="#76456c" text-anchor="middle">1×1, C → 4C</text>
+<line x1="610.0" y1="192.0" x2="610.0" y2="208.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ok)"/>
+<circle cx="610" cy="224" r="14" fill="#d5f0e1" stroke="#23634e" stroke-width="1.5"/>
+<text x="610" y="230.3" font-size="18" font-weight="600" fill="#23634e" text-anchor="middle">+</text>
+<path d="M610 40 H715 V224 H627" fill="none" stroke="#23634e" stroke-width="2" marker-end="url(#okG)"/>
+<text x="722" y="139" font-size="15" font-weight="600" fill="#23634e" text-anchor="start">x</text>
+<line x1="610.0" y1="238.0" x2="610.0" y2="262.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ok)"/>
+<text x="610" y="345" font-size="14" font-weight="600" fill="#1f2937" text-anchor="middle">Darboğaz bloğu</text>
+</svg>

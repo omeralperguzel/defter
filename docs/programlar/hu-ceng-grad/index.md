@@ -16,4 +16,4 @@ Lisansüstü
 | [CMP716](./cmp716/) | Evrimsel Hesaplama | Notlar var |
 | [CMP720](./cmp720/) | Adanmış Sistem Tasarımı | Not eklenecek |
 | [CMP741](./cmp741/) | İleri Algoritma Çözümleme I | Not eklenecek |
-| [CMP784](./cmp784/) | Derin Öğrenme | Not eklenecek |
+| [CMP784](./cmp784/) | Derin Öğrenme | Notlar var |

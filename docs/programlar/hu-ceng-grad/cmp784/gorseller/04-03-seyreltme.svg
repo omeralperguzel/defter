@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" width="720" height="320" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>Seyreltme</title>
+<defs><marker id="ok" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#64748b"/></marker><marker id="okB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2a5090"/></marker><marker id="okO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#80500c"/></marker><marker id="okG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#23634e"/></marker><marker id="okP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#76456c"/></marker></defs>
+<rect x="1" y="1" width="718" height="318" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+<line x1="85.0" y1="70.0" x2="164.0" y2="70.0" stroke="#64748b" stroke-width="1"/>
+<line x1="85.0" y1="70.0" x2="164.0" y2="130.0" stroke="#64748b" stroke-width="1"/>
+<line x1="85.0" y1="70.0" x2="164.0" y2="190.0" stroke="#64748b" stroke-width="1"/>
+<line x1="85.0" y1="70.0" x2="164.0" y2="250.0" stroke="#64748b" stroke-width="1"/>
+<line x1="85.0" y1="130.0" x2="164.0" y2="70.0" stroke="#64748b" stroke-width="1"/>
+<line x1="85.0" y1="130.0" x2="164.0" y2="130.0" stroke="#64748b" stroke-width="1"/>
+<line x1="85.0" y1="130.0" x2="164.0" y2="190.0" stroke="#64748b" stroke-width="1"/>
+<line x1="85.0" y1="130.0" x2="164.0" y2="250.0" stroke="#64748b" stroke-width="1"/>
+<line x1="85.0" y1="190.0" x2="164.0" y2="70.0" stroke="#64748b" stroke-width="1"/>
+<line x1="85.0" y1="190.0" x2="164.0" y2="130.0" stroke="#64748b" stroke-width="1"/>
+<line x1="85.0" y1="190.0" x2="164.0" y2="190.0" stroke="#64748b" stroke-width="1"/>
+<line x1="85.0" y1="190.0" x2="164.0" y2="250.0" stroke="#64748b" stroke-width="1"/>
+<line x1="85.0" y1="250.0" x2="164.0" y2="70.0" stroke="#64748b" stroke-width="1"/>
+<line x1="85.0" y1="250.0" x2="164.0" y2="130.0" stroke="#64748b" stroke-width="1"/>
+<line x1="85.0" y1="250.0" x2="164.0" y2="190.0" stroke="#64748b" stroke-width="1"/>
+<line x1="85.0" y1="250.0" x2="164.0" y2="250.0" stroke="#64748b" stroke-width="1"/>
+<line x1="195.0" y1="70.0" x2="274.0" y2="115.0" stroke="#64748b" stroke-width="1"/>
+<line x1="195.0" y1="70.0" x2="274.0" y2="205.0" stroke="#64748b" stroke-width="1"/>
+<line x1="195.0" y1="130.0" x2="274.0" y2="115.0" stroke="#64748b" stroke-width="1"/>
+<line x1="195.0" y1="130.0" x2="274.0" y2="205.0" stroke="#64748b" stroke-width="1"/>
+<line x1="195.0" y1="190.0" x2="274.0" y2="115.0" stroke="#64748b" stroke-width="1"/>
+<line x1="195.0" y1="190.0" x2="274.0" y2="205.0" stroke="#64748b" stroke-width="1"/>
+<line x1="195.0" y1="250.0" x2="274.0" y2="115.0" stroke="#64748b" stroke-width="1"/>
+<line x1="195.0" y1="250.0" x2="274.0" y2="205.0" stroke="#64748b" stroke-width="1"/>
+<circle cx="70" cy="70" r="15" fill="#dbeafe" stroke="#2a5090" stroke-width="1.5"/>
+<circle cx="70" cy="130" r="15" fill="#dbeafe" stroke="#2a5090" stroke-width="1.5"/>
+<circle cx="70" cy="190" r="15" fill="#dbeafe" stroke="#2a5090" stroke-width="1.5"/>
+<circle cx="70" cy="250" r="15" fill="#dbeafe" stroke="#2a5090" stroke-width="1.5"/>
+<circle cx="180" cy="70" r="15" fill="#f3e0ee" stroke="#76456c" stroke-width="1.5"/>
+<circle cx="180" cy="130" r="15" fill="#f3e0ee" stroke="#76456c" stroke-width="1.5"/>
+<circle cx="180" cy="190" r="15" fill="#f3e0ee" stroke="#76456c" stroke-width="1.5"/>
+<circle cx="180" cy="250" r="15" fill="#f3e0ee" stroke="#76456c" stroke-width="1.5"/>
+<circle cx="290" cy="115" r="15" fill="#d5f0e1" stroke="#23634e" stroke-width="1.5"/>
+<circle cx="290" cy="205" r="15" fill="#d5f0e1" stroke="#23634e" stroke-width="1.5"/>
+<text x="180" y="300" font-size="14" font-weight="600" fill="#1f2937" text-anchor="middle">Sınama: bütün birimler açık</text>
+<line x1="445.0" y1="70.0" x2="524.0" y2="130.0" stroke="#64748b" stroke-width="1"/>
+<line x1="445.0" y1="70.0" x2="524.0" y2="250.0" stroke="#64748b" stroke-width="1"/>
+<line x1="445.0" y1="190.0" x2="524.0" y2="130.0" stroke="#64748b" stroke-width="1"/>
+<line x1="445.0" y1="190.0" x2="524.0" y2="250.0" stroke="#64748b" stroke-width="1"/>
+<line x1="445.0" y1="250.0" x2="524.0" y2="130.0" stroke="#64748b" stroke-width="1"/>
+<line x1="445.0" y1="250.0" x2="524.0" y2="250.0" stroke="#64748b" stroke-width="1"/>
+<line x1="555.0" y1="130.0" x2="634.0" y2="115.0" stroke="#64748b" stroke-width="1"/>
+<line x1="555.0" y1="130.0" x2="634.0" y2="205.0" stroke="#64748b" stroke-width="1"/>
+<line x1="555.0" y1="250.0" x2="634.0" y2="115.0" stroke="#64748b" stroke-width="1"/>
+<line x1="555.0" y1="250.0" x2="634.0" y2="205.0" stroke="#64748b" stroke-width="1"/>
+<circle cx="430" cy="70" r="15" fill="#dbeafe" stroke="#2a5090" stroke-width="1.5"/>
+<circle cx="430" cy="130" r="15" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+<text x="430" y="135.6" font-size="16" font-weight="600" fill="#64748b" text-anchor="middle">×</text>
+<circle cx="430" cy="190" r="15" fill="#dbeafe" stroke="#2a5090" stroke-width="1.5"/>
+<circle cx="430" cy="250" r="15" fill="#dbeafe" stroke="#2a5090" stroke-width="1.5"/>
+<circle cx="540" cy="70" r="15" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+<text x="540" y="75.6" font-size="16" font-weight="600" fill="#64748b" text-anchor="middle">×</text>
+<circle cx="540" cy="130" r="15" fill="#f3e0ee" stroke="#76456c" stroke-width="1.5"/>
+<circle cx="540" cy="190" r="15" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+<text x="540" y="195.6" font-size="16" font-weight="600" fill="#64748b" text-anchor="middle">×</text>
+<circle cx="540" cy="250" r="15" fill="#f3e0ee" stroke="#76456c" stroke-width="1.5"/>
+<circle cx="650" cy="115" r="15" fill="#d5f0e1" stroke="#23634e" stroke-width="1.5"/>
+<circle cx="650" cy="205" r="15" fill="#d5f0e1" stroke="#23634e" stroke-width="1.5"/>
+<text x="540" y="300" font-size="14" font-weight="600" fill="#1f2937" text-anchor="middle">Eğitim: rastgele maske</text>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 280" width="760" height="280" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>Ön görev ve aktarım</title>
+<defs><marker id="ok" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#64748b"/></marker><marker id="okB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2a5090"/></marker><marker id="okO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#80500c"/></marker><marker id="okG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#23634e"/></marker><marker id="okP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#76456c"/></marker></defs>
+<rect x="1" y="1" width="758" height="278" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="30" y="40" font-size="14" font-weight="600" fill="#1f2937" text-anchor="start">1. Ön görev (etiketsiz, çok veri)</text>
+<rect x="30" y="60" width="100" height="50" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+<text x="80" y="90.6" font-size="16" font-weight="600" fill="#64748b" text-anchor="middle">x</text>
+<line x1="130.0" y1="85.0" x2="177.0" y2="85.0" stroke="#64748b" stroke-width="1.5" marker-end="url(#ok)"/>
+<rect x="180" y="55" width="140" height="60" rx="8" fill="#dbeafe" stroke="#2a5090" stroke-width="1.5"/>
+<text x="250" y="90.25" font-size="15" font-weight="600" fill="#2a5090" text-anchor="middle">kodlayıcı φ</text>
+<line x1="320.0" y1="85.0" x2="367.0" y2="85.0" stroke="#64748b" stroke-width="1.5" marker-end="url(#ok)"/>
+<rect x="370" y="55" width="140" height="60" rx="8" fill="#f3e0ee" stroke="#76456c" stroke-width="1.5"/>
+<text x="440" y="90.25" font-size="15" font-weight="600" fill="#76456c" text-anchor="middle">kod çözücü ψ</text>
+<line x1="510.0" y1="85.0" x2="557.0" y2="85.0" stroke="#64748b" stroke-width="1.5" marker-end="url(#ok)"/>
+<rect x="560" y="60" width="170" height="50" rx="8" fill="#fdecc8" stroke="#80500c" stroke-width="1.5"/>
+<text x="645" y="89.55" font-size="13" font-weight="600" fill="#80500c" text-anchor="middle">veriden gelen hedef</text>
+<line x1="250.0" y1="117.0" x2="250.0" y2="178.0" stroke="#2a5090" stroke-width="2" marker-end="url(#okB)"/>
+<text x="262" y="150" font-size="13" font-weight="600" fill="#2a5090" text-anchor="start">φ aktarılır</text>
+<path d="M440 117 V140" fill="none" stroke="#76456c" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="440" y="156" font-size="13" font-weight="600" fill="#76456c" text-anchor="middle">ψ atılır</text>
+<text x="30" y="175" font-size="14" font-weight="600" fill="#1f2937" text-anchor="start">2. Sonraki görev (az etiket)</text>
+<rect x="30" y="190" width="100" height="50" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+<text x="80" y="220.6" font-size="16" font-weight="600" fill="#64748b" text-anchor="middle">x</text>
+<line x1="130.0" y1="215.0" x2="177.0" y2="215.0" stroke="#64748b" stroke-width="1.5" marker-end="url(#ok)"/>
+<rect x="180" y="185" width="140" height="60" rx="8" fill="#dbeafe" stroke="#2a5090" stroke-width="1.5"/>
+<text x="250" y="220.25" font-size="15" font-weight="600" fill="#2a5090" text-anchor="middle">kodlayıcı φ</text>
+<line x1="320.0" y1="215.0" x2="367.0" y2="215.0" stroke="#64748b" stroke-width="1.5" marker-end="url(#ok)"/>
+<rect x="370" y="185" width="140" height="60" rx="8" fill="#d5f0e1" stroke="#23634e" stroke-width="1.5"/>
+<text x="440" y="220.25" font-size="15" font-weight="600" fill="#23634e" text-anchor="middle">yeni baş</text>
+<line x1="510.0" y1="215.0" x2="557.0" y2="215.0" stroke="#64748b" stroke-width="1.5" marker-end="url(#ok)"/>
+<rect x="560" y="190" width="170" height="50" rx="8" fill="#d5f0e1" stroke="#23634e" stroke-width="1.5"/>
+<text x="645" y="219.55" font-size="13" font-weight="600" fill="#23634e" text-anchor="middle">insan etiketi</text>
+</svg>

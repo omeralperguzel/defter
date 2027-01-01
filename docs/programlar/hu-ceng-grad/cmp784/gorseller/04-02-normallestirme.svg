@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 290" width="780" height="290" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>Normalleştirme eksenleri</title>
+<defs><marker id="ok" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#64748b"/></marker><marker id="okB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2a5090"/></marker><marker id="okO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#80500c"/></marker><marker id="okG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#23634e"/></marker><marker id="okP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#76456c"/></marker></defs>
+<rect x="1" y="1" width="778" height="288" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="108" y="34" font-size="15" font-weight="600" fill="#1f2937" text-anchor="middle">BatchNorm</text>
+<rect x="42" y="66" width="33" height="33" fill="#dbeafe" stroke="#2a5090" stroke-width="1.3"/>
+<rect x="75" y="66" width="33" height="33" fill="#fdecc8" stroke="#80500c" stroke-width="1.3"/>
+<rect x="108" y="66" width="33" height="33" fill="#dbeafe" stroke="#2a5090" stroke-width="1.3"/>
+<rect x="141" y="66" width="33" height="33" fill="#dbeafe" stroke="#2a5090" stroke-width="1.3"/>
+<rect x="42" y="99" width="33" height="33" fill="#dbeafe" stroke="#2a5090" stroke-width="1.3"/>
+<rect x="75" y="99" width="33" height="33" fill="#fdecc8" stroke="#80500c" stroke-width="1.3"/>
+<rect x="108" y="99" width="33" height="33" fill="#dbeafe" stroke="#2a5090" stroke-width="1.3"/>
+<rect x="141" y="99" width="33" height="33" fill="#dbeafe" stroke="#2a5090" stroke-width="1.3"/>
+<rect x="42" y="132" width="33" height="33" fill="#dbeafe" stroke="#2a5090" stroke-width="1.3"/>
+<rect x="75" y="132" width="33" height="33" fill="#fdecc8" stroke="#80500c" stroke-width="1.3"/>
+<rect x="108" y="132" width="33" height="33" fill="#dbeafe" stroke="#2a5090" stroke-width="1.3"/>
+<rect x="141" y="132" width="33" height="33" fill="#dbeafe" stroke="#2a5090" stroke-width="1.3"/>
+<rect x="42" y="165" width="33" height="33" fill="#dbeafe" stroke="#2a5090" stroke-width="1.3"/>
+<rect x="75" y="165" width="33" height="33" fill="#fdecc8" stroke="#80500c" stroke-width="1.3"/>
+<rect x="108" y="165" width="33" height="33" fill="#dbeafe" stroke="#2a5090" stroke-width="1.3"/>
+<rect x="141" y="165" width="33" height="33" fill="#dbeafe" stroke="#2a5090" stroke-width="1.3"/>
+<text x="108" y="58" font-size="12" font-weight="400" fill="#64748b" text-anchor="middle">kanal C</text>
+<text x="28" y="136" font-size="13" font-weight="400" fill="#64748b" text-anchor="middle">N</text>
+<text x="108" y="222" font-size="12" font-weight="400" fill="#1f2937" text-anchor="middle">kanal başına, yığın boyunca</text>
+<text x="296" y="34" font-size="15" font-weight="600" fill="#1f2937" text-anchor="middle">LayerNorm</text>
+<rect x="230" y="66" width="33" height="33" fill="#dbeafe" stroke="#2a5090" stroke-width="1.3"/>
+<rect x="263" y="66" width="33" height="33" fill="#dbeafe" stroke="#2a5090" stroke-width="1.3"/>
+<rect x="296" y="66" width="33" height="33" fill="#dbeafe" stroke="#2a5090" stroke-width="1.3"/>
+<rect x="329" y="66" width="33" height="33" fill="#dbeafe" stroke="#2a5090" stroke-width="1.3"/>
+<rect x="230" y="99" width="33" height="33" fill="#fdecc8" stroke="#80500c" stroke-width="1.3"/>
+<rect x="263" y="99" width="33" height="33" fill="#fdecc8" stroke="#80500c" stroke-width="1.3"/>
+<rect x="296" y="99" width="33" height="33" fill="#fdecc8" stroke="#80500c" stroke-width="1.3"/>
+<rect x="329" y="99" width="33" height="33" fill="#fdecc8" stroke="#80500c" stroke-width="1.3"/>
+<rect x="230" y="132" width="33" height="33" fill="#dbeafe" stroke="#2a5090" stroke-width="1.3"/>
+<rect x="263" y="132" width="33" height="33" fill="#dbeafe" stroke="#2a5090" stroke-width="1.3"/>
+<rect x="296" y="132" width="33" height="33" fill="#dbeafe" stroke="#2a5090" stroke-width="1.3"/>
+<rect x="329" y="132" width="33" height="33" fill="#dbeafe" stroke="#2a5090" stroke-width="1.3"/>
+<rect x="230" y="165" width="33" height="33" fill="#dbeafe" stroke="#2a5090" stroke-width="1.3"/>
+<rect x="263" y="165" width="33" height="33" fill="#dbeafe" stroke="#2a5090" stroke-width="1.3"/>
+<rect x="296" y="165" width="33" height="33" fill="#dbeafe" stroke="#2a5090" stroke-width="1.3"/>
+<rect x="329" y="165" width="33" height="33" fill="#dbeafe" stroke="#2a5090" stroke-width="1.3"/>
+<text x="296" y="58" font-size="12" font-weight="400" fill="#64748b" text-anchor="middle">kanal C</text>
+<text x="216" y="136" font-size="13" font-weight="400" fill="#64748b" text-anchor="middle">N</text>
+<text x="296" y="222" font-size="12" font-weight="400" fill="#1f2937" text-anchor="middle">örnek başına, bütün kanallar</text>
+<text x="484" y="34" font-size="15" font-weight="600" fill="#1f2937" text-anchor="middle">InstanceNorm</text>
+<rect x="418" y="66" width="33" height="33" fill="#dbeafe" stroke="#2a5090" stroke-width="1.3"/>
+<rect x="451" y="66" width="33" height="33" fill="#dbeafe" stroke="#2a5090" stroke-width="1.3"/>
+<rect x="484" y="66" width="33" height="33" fill="#dbeafe" stroke="#2a5090" stroke-width="1.3"/>
+<rect x="517" y="66" width="33" height="33" fill="#dbeafe" stroke="#2a5090" stroke-width="1.3"/>
+<rect x="418" y="99" width="33" height="33" fill="#dbeafe" stroke="#2a5090" stroke-width="1.3"/>
+<rect x="451" y="99" width="33" height="33" fill="#fdecc8" stroke="#80500c" stroke-width="1.3"/>
+<rect x="484" y="99" width="33" height="33" fill="#dbeafe" stroke="#2a5090" stroke-width="1.3"/>
+<rect x="517" y="99" width="33" height="33" fill="#dbeafe" stroke="#2a5090" stroke-width="1.3"/>
+<rect x="418" y="132" width="33" height="33" fill="#dbeafe" stroke="#2a5090" stroke-width="1.3"/>
+<rect x="451" y="132" width="33" height="33" fill="#dbeafe" stroke="#2a5090" stroke-width="1.3"/>
+<rect x="484" y="132" width="33" height="33" fill="#dbeafe" stroke="#2a5090" stroke-width="1.3"/>
+<rect x="517" y="132" width="33" height="33" fill="#dbeafe" stroke="#2a5090" stroke-width="1.3"/>
+<rect x="418" y="165" width="33" height="33" fill="#dbeafe" stroke="#2a5090" stroke-width="1.3"/>
+<rect x="451" y="165" width="33" height="33" fill="#dbeafe" stroke="#2a5090" stroke-width="1.3"/>
+<rect x="484" y="165" width="33" height="33" fill="#dbeafe" stroke="#2a5090" stroke-width="1.3"/>
+<rect x="517" y="165" width="33" height="33" fill="#dbeafe" stroke="#2a5090" stroke-width="1.3"/>
+<text x="484" y="58" font-size="12" font-weight="400" fill="#64748b" text-anchor="middle">kanal C</text>
+<text x="404" y="136" font-size="13" font-weight="400" fill="#64748b" text-anchor="middle">N</text>
+<text x="484" y="222" font-size="12" font-weight="400" fill="#1f2937" text-anchor="middle">örnek ve kanal başına</text>
+<text x="672" y="34" font-size="15" font-weight="600" fill="#1f2937" text-anchor="middle">GroupNorm</text>
+<rect x="606" y="66" width="33" height="33" fill="#dbeafe" stroke="#2a5090" stroke-width="1.3"/>
+<rect x="639" y="66" width="33" height="33" fill="#dbeafe" stroke="#2a5090" stroke-width="1.3"/>
+<rect x="672" y="66" width="33" height="33" fill="#dbeafe" stroke="#2a5090" stroke-width="1.3"/>
+<rect x="705" y="66" width="33" height="33" fill="#dbeafe" stroke="#2a5090" stroke-width="1.3"/>
+<rect x="606" y="99" width="33" height="33" fill="#fdecc8" stroke="#80500c" stroke-width="1.3"/>
+<rect x="639" y="99" width="33" height="33" fill="#fdecc8" stroke="#80500c" stroke-width="1.3"/>
+<rect x="672" y="99" width="33" height="33" fill="#dbeafe" stroke="#2a5090" stroke-width="1.3"/>
+<rect x="705" y="99" width="33" height="33" fill="#dbeafe" stroke="#2a5090" stroke-width="1.3"/>
+<rect x="606" y="132" width="33" height="33" fill="#dbeafe" stroke="#2a5090" stroke-width="1.3"/>
+<rect x="639" y="132" width="33" height="33" fill="#dbeafe" stroke="#2a5090" stroke-width="1.3"/>
+<rect x="672" y="132" width="33" height="33" fill="#dbeafe" stroke="#2a5090" stroke-width="1.3"/>
+<rect x="705" y="132" width="33" height="33" fill="#dbeafe" stroke="#2a5090" stroke-width="1.3"/>
+<rect x="606" y="165" width="33" height="33" fill="#dbeafe" stroke="#2a5090" stroke-width="1.3"/>
+<rect x="639" y="165" width="33" height="33" fill="#dbeafe" stroke="#2a5090" stroke-width="1.3"/>
+<rect x="672" y="165" width="33" height="33" fill="#dbeafe" stroke="#2a5090" stroke-width="1.3"/>
+<rect x="705" y="165" width="33" height="33" fill="#dbeafe" stroke="#2a5090" stroke-width="1.3"/>
+<text x="672" y="58" font-size="12" font-weight="400" fill="#64748b" text-anchor="middle">kanal C</text>
+<text x="592" y="136" font-size="13" font-weight="400" fill="#64748b" text-anchor="middle">N</text>
+<text x="672" y="222" font-size="12" font-weight="400" fill="#1f2937" text-anchor="middle">örnek başına, kanal grubu</text>
+<text x="390" y="262" font-size="13" font-weight="400" fill="#1f2937" text-anchor="middle">Turuncu: birlikte ortalaması ve varyansı alınan hücreler. Her hücre H × W uzam konumu içerir.</text>
+</svg>

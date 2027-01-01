@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 290" width="800" height="290" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>Grad-CAM adımları</title>
+<defs><marker id="ok" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#64748b"/></marker><marker id="okB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2a5090"/></marker><marker id="okO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#80500c"/></marker><marker id="okG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#23634e"/></marker><marker id="okP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#76456c"/></marker></defs>
+<rect x="1" y="1" width="798" height="288" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+<rect x="20" y="110" width="90" height="60" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+<text x="65" y="144.9" font-size="14" font-weight="600" fill="#64748b" text-anchor="middle">görüntü</text>
+<line x1="110.0" y1="140.0" x2="138.0" y2="140.0" stroke="#64748b" stroke-width="1.5" marker-end="url(#ok)"/>
+<rect x="140" y="100" width="100" height="80" rx="8" fill="#dbeafe" stroke="#2a5090" stroke-width="1.5"/>
+<text x="190" y="136.4" font-size="14" font-weight="600" fill="#2a5090" text-anchor="middle">evrişim</text>
+<text x="190" y="153.4" font-size="14" font-weight="600" fill="#2a5090" text-anchor="middle">katmanları</text>
+<line x1="240.0" y1="140.0" x2="268.0" y2="140.0" stroke="#64748b" stroke-width="1.5" marker-end="url(#ok)"/>
+<rect x="300" y="90" width="80" height="80" rx="8" fill="#d5f0e1" stroke="#23634e" stroke-width="1.5"/>
+<rect x="292" y="100" width="80" height="80" rx="8" fill="#d5f0e1" stroke="#23634e" stroke-width="1.5"/>
+<rect x="284" y="110" width="80" height="80" rx="8" fill="#d5f0e1" stroke="#23634e" stroke-width="1.5"/>
+<text x="324" y="156" font-size="18" font-weight="600" fill="#23634e" text-anchor="middle">A</text>
+<line x1="374.0" y1="140.0" x2="418.0" y2="140.0" stroke="#64748b" stroke-width="1.5" marker-end="url(#ok)"/>
+<rect x="420" y="110" width="120" height="60" rx="8" fill="#dbeafe" stroke="#2a5090" stroke-width="1.5"/>
+<text x="480" y="136.4" font-size="14" font-weight="600" fill="#2a5090" text-anchor="middle">kalan</text>
+<text x="480" y="153.4" font-size="14" font-weight="600" fill="#2a5090" text-anchor="middle">katmanlar</text>
+<line x1="540.0" y1="140.0" x2="578.0" y2="140.0" stroke="#64748b" stroke-width="1.5" marker-end="url(#ok)"/>
+<rect x="580" y="115" width="70" height="50" rx="8" fill="#fdecc8" stroke="#80500c" stroke-width="1.5"/>
+<text x="615" y="145.6" font-size="16" font-weight="600" fill="#80500c" text-anchor="middle">S_c</text>
+<path d="M615 167 V225 H330 V196" fill="none" stroke="#80500c" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#okO)"/>
+<text x="470" y="218" font-size="13" font-weight="600" fill="#80500c" text-anchor="middle">∂S_c / ∂A (geri geçiş)</text>
+<path d="M330 88 V52 H418" fill="none" stroke="#23634e" stroke-width="2" marker-end="url(#okG)"/>
+<rect x="420" y="26" width="290" height="52" rx="8" fill="#d5f0e1" stroke="#23634e" stroke-width="1.5"/>
+<text x="565" y="57.25" font-size="15" font-weight="600" fill="#23634e" text-anchor="middle">M = ReLU( Σ αₖ Aₖ )</text>
+<text x="560" y="98" font-size="13" font-weight="400" fill="#1f2937" text-anchor="middle">αₖ: k. kanalın ortalama gradyanı</text>
+<text x="400" y="268" font-size="13" font-weight="400" fill="#1f2937" text-anchor="middle">Yeşil: seçilen katmanın aktivasyonu ve ondan kurulan sınıf haritası</text>
+</svg>

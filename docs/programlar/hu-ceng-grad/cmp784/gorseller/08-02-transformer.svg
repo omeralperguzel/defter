@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 470" width="760" height="470" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>Transformer</title>
+<defs><marker id="ok" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#64748b"/></marker><marker id="okB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2a5090"/></marker><marker id="okO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#80500c"/></marker><marker id="okG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#23634e"/></marker><marker id="okP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#76456c"/></marker></defs>
+<rect x="1" y="1" width="758" height="468" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+<rect x="95" y="400" width="190" height="40" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+<text x="190" y="424.55" font-size="13" font-weight="600" fill="#64748b" text-anchor="middle">belirteç + konum gömmesi</text>
+<rect x="95" y="310" width="190" height="40" rx="8" fill="#fdecc8" stroke="#80500c" stroke-width="1.5"/>
+<text x="190" y="334.55" font-size="13" font-weight="600" fill="#80500c" text-anchor="middle">çok başlı öz-dikkat</text>
+<rect x="95" y="230" width="190" height="40" rx="8" fill="#dbeafe" stroke="#2a5090" stroke-width="1.5"/>
+<text x="190" y="254.55" font-size="13" font-weight="600" fill="#2a5090" text-anchor="middle">noktasal MLP</text>
+<line x1="190.0" y1="400.0" x2="190.0" y2="352.0" stroke="#64748b" stroke-width="1.5" marker-end="url(#ok)"/>
+<line x1="190.0" y1="310.0" x2="190.0" y2="272.0" stroke="#64748b" stroke-width="1.5" marker-end="url(#ok)"/>
+<line x1="190.0" y1="230.0" x2="190.0" y2="190.0" stroke="#64748b" stroke-width="1.5" marker-end="url(#ok)"/>
+<path d="M190 358 H300 V300 H194" fill="none" stroke="#23634e" stroke-width="1.6" marker-end="url(#okG)"/>
+<text x="306" y="334" font-size="12" font-weight="600" fill="#23634e" text-anchor="start">+ x, LN</text>
+<path d="M190 278 H300 V220 H194" fill="none" stroke="#23634e" stroke-width="1.6" marker-end="url(#okG)"/>
+<text x="306" y="254" font-size="12" font-weight="600" fill="#23634e" text-anchor="start">+ x, LN</text>
+<rect x="70" y="205" width="300" height="165" rx="8" fill="none" stroke="#23634e" stroke-width="1.5"/>
+<text x="60" y="290" font-size="15" font-weight="600" fill="#23634e" text-anchor="end">N ×</text>
+<text x="190" y="180" font-size="13" font-weight="600" fill="#1f2937" text-anchor="middle">kodlayıcı çıktısı</text>
+<rect x="470" y="400" width="190" height="40" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+<text x="565" y="424.55" font-size="13" font-weight="600" fill="#64748b" text-anchor="middle">belirteç + konum gömmesi</text>
+<rect x="470" y="325" width="190" height="40" rx="8" fill="#f3e0ee" stroke="#76456c" stroke-width="1.5"/>
+<text x="565" y="349.55" font-size="13" font-weight="600" fill="#76456c" text-anchor="middle">maskeli öz-dikkat</text>
+<rect x="470" y="250" width="190" height="40" rx="8" fill="#fdecc8" stroke="#80500c" stroke-width="1.5"/>
+<text x="565" y="274.55" font-size="13" font-weight="600" fill="#80500c" text-anchor="middle">çapraz dikkat</text>
+<rect x="470" y="175" width="190" height="40" rx="8" fill="#dbeafe" stroke="#2a5090" stroke-width="1.5"/>
+<text x="565" y="199.55" font-size="13" font-weight="600" fill="#2a5090" text-anchor="middle">noktasal MLP</text>
+<rect x="470" y="80" width="190" height="40" rx="8" fill="#d5f0e1" stroke="#23634e" stroke-width="1.5"/>
+<text x="565" y="104.55" font-size="13" font-weight="600" fill="#23634e" text-anchor="middle">doğrusal + softmax</text>
+<line x1="565.0" y1="400.0" x2="565.0" y2="367.0" stroke="#64748b" stroke-width="1.5" marker-end="url(#ok)"/>
+<line x1="565.0" y1="325.0" x2="565.0" y2="292.0" stroke="#64748b" stroke-width="1.5" marker-end="url(#ok)"/>
+<line x1="565.0" y1="250.0" x2="565.0" y2="217.0" stroke="#64748b" stroke-width="1.5" marker-end="url(#ok)"/>
+<line x1="565.0" y1="175.0" x2="565.0" y2="122.0" stroke="#64748b" stroke-width="1.5" marker-end="url(#ok)"/>
+<line x1="565.0" y1="80.0" x2="565.0" y2="45.0" stroke="#64748b" stroke-width="1.5" marker-end="url(#ok)"/>
+<text x="565" y="36" font-size="13" font-weight="600" fill="#1f2937" text-anchor="middle">sonraki belirteç</text>
+<rect x="445" y="155" width="240" height="225" rx="8" fill="none" stroke="#23634e" stroke-width="1.5"/>
+<text x="695" y="270" font-size="15" font-weight="600" fill="#23634e" text-anchor="start">× N</text>
+<path d="M190 160 V140 H410 V270 H467" fill="none" stroke="#80500c" stroke-width="2" marker-end="url(#okO)"/>
+<text x="405" y="210" font-size="14" font-weight="600" fill="#80500c" text-anchor="end">K, V</text>
+<text x="540" y="308" font-size="14" font-weight="600" fill="#76456c" text-anchor="middle">Q</text>
+</svg>

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 340" width="800" height="340" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>SimCLR ve MoCo</title>
+<defs><marker id="ok" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#64748b"/></marker><marker id="okB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2a5090"/></marker><marker id="okO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#80500c"/></marker><marker id="okG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#23634e"/></marker><marker id="okP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#76456c"/></marker></defs>
+<rect x="1" y="1" width="798" height="338" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="190" y="30" font-size="16" font-weight="600" fill="#1f2937" text-anchor="middle">SimCLR</text>
+<text x="600" y="30" font-size="16" font-weight="600" fill="#1f2937" text-anchor="middle">MoCo</text>
+<line x1="395.0" y1="20.0" x2="395.0" y2="320.0" stroke="#cbd5e1" stroke-width="1.5"/>
+<rect x="20" y="80" width="80" height="44" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+<text x="60" y="106.2" font-size="12" font-weight="600" fill="#64748b" text-anchor="middle">görünüş 1</text>
+<line x1="100.0" y1="102.0" x2="122.0" y2="102.0" stroke="#64748b" stroke-width="1.5" marker-end="url(#ok)"/>
+<rect x="125" y="80" width="80" height="44" rx="8" fill="#dbeafe" stroke="#2a5090" stroke-width="1.5"/>
+<text x="165" y="107.95" font-size="17" font-weight="600" fill="#2a5090" text-anchor="middle">f</text>
+<line x1="205.0" y1="102.0" x2="222.0" y2="102.0" stroke="#64748b" stroke-width="1.5" marker-end="url(#ok)"/>
+<rect x="225" y="80" width="60" height="44" rx="8" fill="#f3e0ee" stroke="#76456c" stroke-width="1.5"/>
+<text x="255" y="107.95" font-size="17" font-weight="600" fill="#76456c" text-anchor="middle">g</text>
+<line x1="285.0" y1="102.0" x2="312.0" y2="137.0" stroke="#64748b" stroke-width="1.5" marker-end="url(#ok)"/>
+<rect x="20" y="190" width="80" height="44" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+<text x="60" y="216.2" font-size="12" font-weight="600" fill="#64748b" text-anchor="middle">görünüş 2</text>
+<line x1="100.0" y1="212.0" x2="122.0" y2="212.0" stroke="#64748b" stroke-width="1.5" marker-end="url(#ok)"/>
+<rect x="125" y="190" width="80" height="44" rx="8" fill="#dbeafe" stroke="#2a5090" stroke-width="1.5"/>
+<text x="165" y="217.95" font-size="17" font-weight="600" fill="#2a5090" text-anchor="middle">f</text>
+<line x1="205.0" y1="212.0" x2="222.0" y2="212.0" stroke="#64748b" stroke-width="1.5" marker-end="url(#ok)"/>
+<rect x="225" y="190" width="60" height="44" rx="8" fill="#f3e0ee" stroke="#76456c" stroke-width="1.5"/>
+<text x="255" y="217.95" font-size="17" font-weight="600" fill="#76456c" text-anchor="middle">g</text>
+<line x1="285.0" y1="212.0" x2="312.0" y2="157.0" stroke="#64748b" stroke-width="1.5" marker-end="url(#ok)"/>
+<rect x="300" y="125" width="82" height="44" rx="8" fill="#fdecc8" stroke="#80500c" stroke-width="1.5"/>
+<text x="341" y="151.55" font-size="13" font-weight="600" fill="#80500c" text-anchor="middle">InfoNCE</text>
+<path d="M165 126 V188" fill="none" stroke="#2a5090" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="172" y="162" font-size="12" font-weight="600" fill="#2a5090" text-anchor="start">aynı ağ</text>
+<text x="190" y="275" font-size="13" font-weight="400" fill="#1f2937" text-anchor="middle">negatifler: yığındaki öteki görünüşler</text>
+<text x="190" y="300" font-size="13" font-weight="400" fill="#1f2937" text-anchor="middle">gradyan iki yoldan da geçer</text>
+<rect x="415" y="80" width="70" height="44" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+<text x="450" y="106.2" font-size="12" font-weight="600" fill="#64748b" text-anchor="middle">sorgu</text>
+<line x1="485.0" y1="102.0" x2="507.0" y2="102.0" stroke="#64748b" stroke-width="1.5" marker-end="url(#ok)"/>
+<rect x="510" y="80" width="100" height="44" rx="8" fill="#dbeafe" stroke="#2a5090" stroke-width="1.5"/>
+<text x="560" y="106.2" font-size="12" font-weight="600" fill="#2a5090" text-anchor="middle">kodlayıcı θ_q</text>
+<line x1="610.0" y1="102.0" x2="687.0" y2="137.0" stroke="#64748b" stroke-width="1.5" marker-end="url(#ok)"/>
+<rect x="415" y="190" width="70" height="44" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+<text x="450" y="216.2" font-size="12" font-weight="600" fill="#64748b" text-anchor="middle">anahtar</text>
+<line x1="485.0" y1="212.0" x2="507.0" y2="212.0" stroke="#64748b" stroke-width="1.5" marker-end="url(#ok)"/>
+<rect x="510" y="190" width="100" height="44" rx="8" fill="#d5f0e1" stroke="#23634e" stroke-width="1.5"/>
+<text x="560" y="216.2" font-size="12" font-weight="600" fill="#23634e" text-anchor="middle">momentum θ_k</text>
+<line x1="610.0" y1="212.0" x2="632.0" y2="212.0" stroke="#64748b" stroke-width="1.5" marker-end="url(#ok)"/>
+<rect x="635" y="197" width="17" height="30" rx="3" fill="#fdecc8" stroke="#80500c" stroke-width="1.5"/>
+<rect x="654" y="197" width="17" height="30" rx="3" fill="#fdecc8" stroke="#80500c" stroke-width="1.5"/>
+<rect x="673" y="197" width="17" height="30" rx="3" fill="#fdecc8" stroke="#80500c" stroke-width="1.5"/>
+<rect x="692" y="197" width="17" height="30" rx="3" fill="#fdecc8" stroke="#80500c" stroke-width="1.5"/>
+<text x="672" y="248" font-size="13" font-weight="600" fill="#80500c" text-anchor="middle">kuyruk</text>
+<line x1="672.0" y1="194.0" x2="712.0" y2="171.0" stroke="#64748b" stroke-width="1.5" marker-end="url(#ok)"/>
+<rect x="690" y="125" width="90" height="44" rx="8" fill="#fdecc8" stroke="#80500c" stroke-width="1.5"/>
+<text x="735" y="151.55" font-size="13" font-weight="600" fill="#80500c" text-anchor="middle">InfoNCE</text>
+<path d="M560 126 V187" fill="none" stroke="#23634e" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#okG)"/>
+<text x="568" y="160" font-size="12" font-weight="600" fill="#23634e" text-anchor="start">momentumla izler</text>
+<text x="600" y="285" font-size="13" font-weight="400" fill="#1f2937" text-anchor="middle">negatifler: geçmiş yığınlar</text>
+<text x="600" y="308" font-size="13" font-weight="400" fill="#1f2937" text-anchor="middle">gradyan yalnız sorgudan geçer</text>
+</svg>

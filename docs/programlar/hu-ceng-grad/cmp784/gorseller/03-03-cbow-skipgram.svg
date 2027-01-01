@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 320" width="760" height="320" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>CBOW ve skip-gram modellerinin yönü</title>
+<defs><marker id="ok" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#64748b"/></marker><marker id="okB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2a5090"/></marker><marker id="okO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#80500c"/></marker><marker id="okG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#23634e"/></marker><marker id="okP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#76456c"/></marker></defs>
+<rect x="1" y="1" width="758" height="318" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+<rect x="30" y="52" width="70" height="36" rx="8" fill="#dbeafe" stroke="#2a5090" stroke-width="1.5"/>
+<text x="65" y="74.9" font-size="14" font-weight="600" fill="#2a5090" text-anchor="middle">w₋₂</text>
+<line x1="100.0" y1="70.0" x2="170.0" y2="138.0" stroke="#64748b" stroke-width="1.5" marker-end="url(#ok)"/>
+<rect x="660" y="52" width="70" height="36" rx="8" fill="#d5f0e1" stroke="#23634e" stroke-width="1.5"/>
+<text x="695" y="74.9" font-size="14" font-weight="600" fill="#23634e" text-anchor="middle">w₋₂</text>
+<line x1="582.0" y1="138.0" x2="657.0" y2="70.0" stroke="#64748b" stroke-width="1.5" marker-end="url(#ok)"/>
+<rect x="30" y="110" width="70" height="36" rx="8" fill="#dbeafe" stroke="#2a5090" stroke-width="1.5"/>
+<text x="65" y="132.9" font-size="14" font-weight="600" fill="#2a5090" text-anchor="middle">w₋₁</text>
+<line x1="100.0" y1="128.0" x2="170.0" y2="146.0" stroke="#64748b" stroke-width="1.5" marker-end="url(#ok)"/>
+<rect x="660" y="110" width="70" height="36" rx="8" fill="#d5f0e1" stroke="#23634e" stroke-width="1.5"/>
+<text x="695" y="132.9" font-size="14" font-weight="600" fill="#23634e" text-anchor="middle">w₋₁</text>
+<line x1="582.0" y1="146.0" x2="657.0" y2="128.0" stroke="#64748b" stroke-width="1.5" marker-end="url(#ok)"/>
+<rect x="30" y="168" width="70" height="36" rx="8" fill="#dbeafe" stroke="#2a5090" stroke-width="1.5"/>
+<text x="65" y="190.9" font-size="14" font-weight="600" fill="#2a5090" text-anchor="middle">w₊₁</text>
+<line x1="100.0" y1="186.0" x2="170.0" y2="154.0" stroke="#64748b" stroke-width="1.5" marker-end="url(#ok)"/>
+<rect x="660" y="168" width="70" height="36" rx="8" fill="#d5f0e1" stroke="#23634e" stroke-width="1.5"/>
+<text x="695" y="190.9" font-size="14" font-weight="600" fill="#23634e" text-anchor="middle">w₊₁</text>
+<line x1="582.0" y1="154.0" x2="657.0" y2="186.0" stroke="#64748b" stroke-width="1.5" marker-end="url(#ok)"/>
+<rect x="30" y="226" width="70" height="36" rx="8" fill="#dbeafe" stroke="#2a5090" stroke-width="1.5"/>
+<text x="65" y="248.9" font-size="14" font-weight="600" fill="#2a5090" text-anchor="middle">w₊₂</text>
+<line x1="100.0" y1="244.0" x2="170.0" y2="162.0" stroke="#64748b" stroke-width="1.5" marker-end="url(#ok)"/>
+<rect x="660" y="226" width="70" height="36" rx="8" fill="#d5f0e1" stroke="#23634e" stroke-width="1.5"/>
+<text x="695" y="248.9" font-size="14" font-weight="600" fill="#23634e" text-anchor="middle">w₊₂</text>
+<line x1="582.0" y1="162.0" x2="657.0" y2="244.0" stroke="#64748b" stroke-width="1.5" marker-end="url(#ok)"/>
+<rect x="172" y="126" width="70" height="48" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+<text x="207" y="154.9" font-size="14" font-weight="600" fill="#64748b" text-anchor="middle">toplam</text>
+<line x1="242.0" y1="150.0" x2="290.0" y2="150.0" stroke="#64748b" stroke-width="1.5" marker-end="url(#ok)"/>
+<rect x="292" y="126" width="60" height="48" rx="8" fill="#d5f0e1" stroke="#23634e" stroke-width="1.5"/>
+<text x="322" y="154.9" font-size="14" font-weight="600" fill="#23634e" text-anchor="middle">w₀</text>
+<rect x="410" y="126" width="60" height="48" rx="8" fill="#dbeafe" stroke="#2a5090" stroke-width="1.5"/>
+<text x="440" y="154.9" font-size="14" font-weight="600" fill="#2a5090" text-anchor="middle">w₀</text>
+<line x1="470.0" y1="150.0" x2="510.0" y2="150.0" stroke="#64748b" stroke-width="1.5" marker-end="url(#ok)"/>
+<rect x="512" y="126" width="70" height="48" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+<text x="547" y="154.9" font-size="14" font-weight="600" fill="#64748b" text-anchor="middle">gömme</text>
+<text x="190" y="300" font-size="14" font-weight="600" fill="#1f2937" text-anchor="middle">CBOW: bağlam → orta sözcük</text>
+<text x="570" y="300" font-size="14" font-weight="600" fill="#1f2937" text-anchor="middle">Skip-gram: orta sözcük → bağlam</text>
+</svg>

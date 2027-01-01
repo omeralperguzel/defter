@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 300" width="780" height="300" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>Maskeli evrişim</title>
+<defs><marker id="ok" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#64748b"/></marker><marker id="okB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2a5090"/></marker><marker id="okO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#80500c"/></marker><marker id="okG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#23634e"/></marker><marker id="okP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#76456c"/></marker></defs>
+<rect x="1" y="1" width="778" height="298" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+<rect x="45" y="50" width="36" height="36" fill="#dbeafe" stroke="#2a5090" stroke-width="1.2"/>
+<text x="63" y="73.25" font-size="15" font-weight="600" fill="#2a5090" text-anchor="middle">1</text>
+<rect x="81" y="50" width="36" height="36" fill="#dbeafe" stroke="#2a5090" stroke-width="1.2"/>
+<text x="99" y="73.25" font-size="15" font-weight="600" fill="#2a5090" text-anchor="middle">1</text>
+<rect x="117" y="50" width="36" height="36" fill="#dbeafe" stroke="#2a5090" stroke-width="1.2"/>
+<text x="135" y="73.25" font-size="15" font-weight="600" fill="#2a5090" text-anchor="middle">1</text>
+<rect x="153" y="50" width="36" height="36" fill="#dbeafe" stroke="#2a5090" stroke-width="1.2"/>
+<text x="171" y="73.25" font-size="15" font-weight="600" fill="#2a5090" text-anchor="middle">1</text>
+<rect x="189" y="50" width="36" height="36" fill="#dbeafe" stroke="#2a5090" stroke-width="1.2"/>
+<text x="207" y="73.25" font-size="15" font-weight="600" fill="#2a5090" text-anchor="middle">1</text>
+<rect x="45" y="86" width="36" height="36" fill="#dbeafe" stroke="#2a5090" stroke-width="1.2"/>
+<text x="63" y="109.25" font-size="15" font-weight="600" fill="#2a5090" text-anchor="middle">1</text>
+<rect x="81" y="86" width="36" height="36" fill="#dbeafe" stroke="#2a5090" stroke-width="1.2"/>
+<text x="99" y="109.25" font-size="15" font-weight="600" fill="#2a5090" text-anchor="middle">1</text>
+<rect x="117" y="86" width="36" height="36" fill="#dbeafe" stroke="#2a5090" stroke-width="1.2"/>
+<text x="135" y="109.25" font-size="15" font-weight="600" fill="#2a5090" text-anchor="middle">1</text>
+<rect x="153" y="86" width="36" height="36" fill="#dbeafe" stroke="#2a5090" stroke-width="1.2"/>
+<text x="171" y="109.25" font-size="15" font-weight="600" fill="#2a5090" text-anchor="middle">1</text>
+<rect x="189" y="86" width="36" height="36" fill="#dbeafe" stroke="#2a5090" stroke-width="1.2"/>
+<text x="207" y="109.25" font-size="15" font-weight="600" fill="#2a5090" text-anchor="middle">1</text>
+<rect x="45" y="122" width="36" height="36" fill="#dbeafe" stroke="#2a5090" stroke-width="1.2"/>
+<text x="63" y="145.25" font-size="15" font-weight="600" fill="#2a5090" text-anchor="middle">1</text>
+<rect x="81" y="122" width="36" height="36" fill="#dbeafe" stroke="#2a5090" stroke-width="1.2"/>
+<text x="99" y="145.25" font-size="15" font-weight="600" fill="#2a5090" text-anchor="middle">1</text>
+<rect x="117" y="122" width="36" height="36" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+<text x="135" y="145.25" font-size="15" font-weight="600" fill="#64748b" text-anchor="middle">0</text>
+<rect x="153" y="122" width="36" height="36" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+<text x="171" y="145.25" font-size="15" font-weight="600" fill="#64748b" text-anchor="middle">0</text>
+<rect x="189" y="122" width="36" height="36" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+<text x="207" y="145.25" font-size="15" font-weight="600" fill="#64748b" text-anchor="middle">0</text>
+<rect x="45" y="158" width="36" height="36" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+<text x="63" y="181.25" font-size="15" font-weight="600" fill="#64748b" text-anchor="middle">0</text>
+<rect x="81" y="158" width="36" height="36" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+<text x="99" y="181.25" font-size="15" font-weight="600" fill="#64748b" text-anchor="middle">0</text>
+<rect x="117" y="158" width="36" height="36" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+<text x="135" y="181.25" font-size="15" font-weight="600" fill="#64748b" text-anchor="middle">0</text>
+<rect x="153" y="158" width="36" height="36" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+<text x="171" y="181.25" font-size="15" font-weight="600" fill="#64748b" text-anchor="middle">0</text>
+<rect x="189" y="158" width="36" height="36" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+<text x="207" y="181.25" font-size="15" font-weight="600" fill="#64748b" text-anchor="middle">0</text>
+<rect x="45" y="194" width="36" height="36" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+<text x="63" y="217.25" font-size="15" font-weight="600" fill="#64748b" text-anchor="middle">0</text>
+<rect x="81" y="194" width="36" height="36" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+<text x="99" y="217.25" font-size="15" font-weight="600" fill="#64748b" text-anchor="middle">0</text>
+<rect x="117" y="194" width="36" height="36" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+<text x="135" y="217.25" font-size="15" font-weight="600" fill="#64748b" text-anchor="middle">0</text>
+<rect x="153" y="194" width="36" height="36" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+<text x="171" y="217.25" font-size="15" font-weight="600" fill="#64748b" text-anchor="middle">0</text>
+<rect x="189" y="194" width="36" height="36" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+<text x="207" y="217.25" font-size="15" font-weight="600" fill="#64748b" text-anchor="middle">0</text>
+<rect x="117" y="122" width="36" height="36" fill="none" stroke="#80500c" stroke-width="3"/>
+<text x="135" y="258" font-size="14" font-weight="600" fill="#1f2937" text-anchor="middle">Maske A (ilk katman)</text>
+<rect x="280" y="50" width="36" height="36" fill="#dbeafe" stroke="#2a5090" stroke-width="1.2"/>
+<text x="298" y="73.25" font-size="15" font-weight="600" fill="#2a5090" text-anchor="middle">1</text>
+<rect x="316" y="50" width="36" height="36" fill="#dbeafe" stroke="#2a5090" stroke-width="1.2"/>
+<text x="334" y="73.25" font-size="15" font-weight="600" fill="#2a5090" text-anchor="middle">1</text>
+<rect x="352" y="50" width="36" height="36" fill="#dbeafe" stroke="#2a5090" stroke-width="1.2"/>
+<text x="370" y="73.25" font-size="15" font-weight="600" fill="#2a5090" text-anchor="middle">1</text>
+<rect x="388" y="50" width="36" height="36" fill="#dbeafe" stroke="#2a5090" stroke-width="1.2"/>
+<text x="406" y="73.25" font-size="15" font-weight="600" fill="#2a5090" text-anchor="middle">1</text>
+<rect x="424" y="50" width="36" height="36" fill="#dbeafe" stroke="#2a5090" stroke-width="1.2"/>
+<text x="442" y="73.25" font-size="15" font-weight="600" fill="#2a5090" text-anchor="middle">1</text>
+<rect x="280" y="86" width="36" height="36" fill="#dbeafe" stroke="#2a5090" stroke-width="1.2"/>
+<text x="298" y="109.25" font-size="15" font-weight="600" fill="#2a5090" text-anchor="middle">1</text>
+<rect x="316" y="86" width="36" height="36" fill="#dbeafe" stroke="#2a5090" stroke-width="1.2"/>
+<text x="334" y="109.25" font-size="15" font-weight="600" fill="#2a5090" text-anchor="middle">1</text>
+<rect x="352" y="86" width="36" height="36" fill="#dbeafe" stroke="#2a5090" stroke-width="1.2"/>
+<text x="370" y="109.25" font-size="15" font-weight="600" fill="#2a5090" text-anchor="middle">1</text>
+<rect x="388" y="86" width="36" height="36" fill="#dbeafe" stroke="#2a5090" stroke-width="1.2"/>
+<text x="406" y="109.25" font-size="15" font-weight="600" fill="#2a5090" text-anchor="middle">1</text>
+<rect x="424" y="86" width="36" height="36" fill="#dbeafe" stroke="#2a5090" stroke-width="1.2"/>
+<text x="442" y="109.25" font-size="15" font-weight="600" fill="#2a5090" text-anchor="middle">1</text>
+<rect x="280" y="122" width="36" height="36" fill="#dbeafe" stroke="#2a5090" stroke-width="1.2"/>
+<text x="298" y="145.25" font-size="15" font-weight="600" fill="#2a5090" text-anchor="middle">1</text>
+<rect x="316" y="122" width="36" height="36" fill="#dbeafe" stroke="#2a5090" stroke-width="1.2"/>
+<text x="334" y="145.25" font-size="15" font-weight="600" fill="#2a5090" text-anchor="middle">1</text>
+<rect x="352" y="122" width="36" height="36" fill="#dbeafe" stroke="#2a5090" stroke-width="1.2"/>
+<text x="370" y="145.25" font-size="15" font-weight="600" fill="#2a5090" text-anchor="middle">1</text>
+<rect x="388" y="122" width="36" height="36" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+<text x="406" y="145.25" font-size="15" font-weight="600" fill="#64748b" text-anchor="middle">0</text>
+<rect x="424" y="122" width="36" height="36" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+<text x="442" y="145.25" font-size="15" font-weight="600" fill="#64748b" text-anchor="middle">0</text>
+<rect x="280" y="158" width="36" height="36" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+<text x="298" y="181.25" font-size="15" font-weight="600" fill="#64748b" text-anchor="middle">0</text>
+<rect x="316" y="158" width="36" height="36" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+<text x="334" y="181.25" font-size="15" font-weight="600" fill="#64748b" text-anchor="middle">0</text>
+<rect x="352" y="158" width="36" height="36" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+<text x="370" y="181.25" font-size="15" font-weight="600" fill="#64748b" text-anchor="middle">0</text>
+<rect x="388" y="158" width="36" height="36" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+<text x="406" y="181.25" font-size="15" font-weight="600" fill="#64748b" text-anchor="middle">0</text>
+<rect x="424" y="158" width="36" height="36" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+<text x="442" y="181.25" font-size="15" font-weight="600" fill="#64748b" text-anchor="middle">0</text>
+<rect x="280" y="194" width="36" height="36" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+<text x="298" y="217.25" font-size="15" font-weight="600" fill="#64748b" text-anchor="middle">0</text>
+<rect x="316" y="194" width="36" height="36" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+<text x="334" y="217.25" font-size="15" font-weight="600" fill="#64748b" text-anchor="middle">0</text>
+<rect x="352" y="194" width="36" height="36" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+<text x="370" y="217.25" font-size="15" font-weight="600" fill="#64748b" text-anchor="middle">0</text>
+<rect x="388" y="194" width="36" height="36" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+<text x="406" y="217.25" font-size="15" font-weight="600" fill="#64748b" text-anchor="middle">0</text>
+<rect x="424" y="194" width="36" height="36" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+<text x="442" y="217.25" font-size="15" font-weight="600" fill="#64748b" text-anchor="middle">0</text>
+<rect x="352" y="122" width="36" height="36" fill="none" stroke="#80500c" stroke-width="3"/>
+<text x="370" y="258" font-size="14" font-weight="600" fill="#1f2937" text-anchor="middle">Maske B (sonraki katmanlar)</text>
+<rect x="525" y="50" width="36" height="36" fill="#dbeafe" stroke="#2a5090" stroke-width="1.2"/>
+<rect x="561" y="50" width="36" height="36" fill="#dbeafe" stroke="#2a5090" stroke-width="1.2"/>
+<rect x="597" y="50" width="36" height="36" fill="#dbeafe" stroke="#2a5090" stroke-width="1.2"/>
+<rect x="633" y="50" width="36" height="36" fill="#dbeafe" stroke="#2a5090" stroke-width="1.2"/>
+<rect x="669" y="50" width="36" height="36" fill="#dbeafe" stroke="#2a5090" stroke-width="1.2"/>
+<rect x="705" y="50" width="36" height="36" fill="#dbeafe" stroke="#2a5090" stroke-width="1.2"/>
+<rect x="525" y="86" width="36" height="36" fill="#dbeafe" stroke="#2a5090" stroke-width="1.2"/>
+<rect x="561" y="86" width="36" height="36" fill="#dbeafe" stroke="#2a5090" stroke-width="1.2"/>
+<rect x="597" y="86" width="36" height="36" fill="#dbeafe" stroke="#2a5090" stroke-width="1.2"/>
+<rect x="633" y="86" width="36" height="36" fill="#dbeafe" stroke="#2a5090" stroke-width="1.2"/>
+<rect x="669" y="86" width="36" height="36" fill="#dbeafe" stroke="#2a5090" stroke-width="1.2"/>
+<rect x="705" y="86" width="36" height="36" fill="#dbeafe" stroke="#2a5090" stroke-width="1.2"/>
+<rect x="525" y="122" width="36" height="36" fill="#dbeafe" stroke="#2a5090" stroke-width="1.2"/>
+<rect x="561" y="122" width="36" height="36" fill="#dbeafe" stroke="#2a5090" stroke-width="1.2"/>
+<rect x="597" y="122" width="36" height="36" fill="#dbeafe" stroke="#2a5090" stroke-width="1.2"/>
+<rect x="633" y="122" width="36" height="36" fill="#dbeafe" stroke="#2a5090" stroke-width="1.2"/>
+<rect x="669" y="122" width="36" height="36" fill="#dbeafe" stroke="#2a5090" stroke-width="1.2"/>
+<rect x="705" y="122" width="36" height="36" fill="#dbeafe" stroke="#2a5090" stroke-width="1.2"/>
+<rect x="525" y="158" width="36" height="36" fill="#dbeafe" stroke="#2a5090" stroke-width="1.2"/>
+<rect x="561" y="158" width="36" height="36" fill="#dbeafe" stroke="#2a5090" stroke-width="1.2"/>
+<rect x="597" y="158" width="36" height="36" fill="#dbeafe" stroke="#2a5090" stroke-width="1.2"/>
+<rect x="633" y="158" width="36" height="36" fill="#dbeafe" stroke="#2a5090" stroke-width="1.2"/>
+<rect x="669" y="158" width="36" height="36" fill="#dbeafe" stroke="#2a5090" stroke-width="1.2"/>
+<rect x="705" y="158" width="36" height="36" fill="#f3e0ee" stroke="#76456c" stroke-width="1.2"/>
+<text x="723" y="181" font-size="15" font-weight="600" fill="#76456c" text-anchor="middle">?</text>
+<rect x="525" y="194" width="36" height="36" fill="#dbeafe" stroke="#2a5090" stroke-width="1.2"/>
+<rect x="561" y="194" width="36" height="36" fill="#dbeafe" stroke="#2a5090" stroke-width="1.2"/>
+<rect x="597" y="194" width="36" height="36" fill="#dbeafe" stroke="#2a5090" stroke-width="1.2"/>
+<rect x="633" y="194" width="36" height="36" fill="#fdecc8" stroke="#80500c" stroke-width="1.2"/>
+<rect x="669" y="194" width="36" height="36" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+<rect x="705" y="194" width="36" height="36" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+<text x="633" y="258" font-size="14" font-weight="600" fill="#76456c" text-anchor="middle">Kör nokta (?)</text>
+<text x="390" y="284" font-size="13" font-weight="400" fill="#1f2937" text-anchor="middle">Turuncu: üretilen piksel. 3×3 süzgeçlerin yığını, sağ üstteki geçmişi kaçırır.</text>
+</svg>

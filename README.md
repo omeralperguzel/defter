@@ -20,8 +20,8 @@ npm run docs:preview
 
 ## Yeni not ekleme
 
-1. [Program dizininden](docs/programlar/index.md) ilgili programı bulun. Bilgisayar organizasyonu için `docs/programlar/tedu-cmpe-ug/cmpe361/`, gelişmiş bilgisayar mimarileri için `docs/programlar/hu-ceng-grad/cmp634/`, doğal dil işleme için [CMP711 ders dizinini](docs/programlar/hu-ceng-grad/cmp711/index.md) kullanın.
-2. Konu zaten işlendiyse ders dizininden mevcut sayfaya bağlantı verin. Yeni bir konuysa kaynak geldikten sonra ders dizinine küçük harfli, tireli bir `.md` dosyası ekleyin. Başlık sırası ve kaynak gösterimi için [AGENTS.md](AGENTS.md) dosyasını izleyin. CMP711 konu sayfaları sunum sırasını ve bu dosyadaki özel başlık düzenini izler.
+1. [Program dizininden](docs/programlar/index.md) ilgili programı bulun. Bilgisayar organizasyonu için `docs/programlar/tedu-cmpe-ug/cmpe361/`, gelişmiş bilgisayar mimarileri için `docs/programlar/hu-ceng-grad/cmp634/`, doğal dil işleme için [CMP711](docs/programlar/hu-ceng-grad/cmp711/index.md), derin öğrenme için [CMP784](docs/programlar/hu-ceng-grad/cmp784/index.md) ders dizinini kullanın.
+2. Konu zaten işlendiyse ders dizininden mevcut sayfaya bağlantı verin. Yeni bir konuysa kaynak geldikten sonra ders dizinine küçük harfli, tireli bir `.md` dosyası ekleyin. Başlık sırası ve kaynak gösterimi için [AGENTS.md](AGENTS.md) dosyasını izleyin. CMP711 ve CMP784 konu sayfaları sunum sırasını ve bu dosyadaki özel başlık düzenini izler.
 3. Ders dizinine ve [sol menü yapılandırmasına](docs/.vitepress/config.mts) konu bağlantısını ekleyin. Dersin ilk notuysa ders sayfasındaki ve programın ders tablosundaki durumu `Notlar var` olarak güncelleyin.
 4. Eğitim programı geldiğinde [çip tasarımı modül dizinindeki](docs/egitimler/cip-tasarimi/index.md) başlıkları ve sol menüdeki modül adlarıyla sırasını programla eşleştirin.
 5. `npm run docs:build` çalıştırın. Yerel önizlemede bölüm menülerini, konu başlıklarını ve ilgili konu bağlantılarını kontrol edin.

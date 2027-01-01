@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 290" width="780" height="290" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>RNN açma</title>
+<defs><marker id="ok" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#64748b"/></marker><marker id="okB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2a5090"/></marker><marker id="okO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#80500c"/></marker><marker id="okG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#23634e"/></marker><marker id="okP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#76456c"/></marker></defs>
+<rect x="1" y="1" width="778" height="288" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+<circle cx="90" cy="235" r="20" fill="#dbeafe" stroke="#2a5090" stroke-width="1.5"/>
+<text x="90" y="239.9" font-size="14" font-weight="600" fill="#2a5090" text-anchor="middle">x</text>
+<line x1="90.0" y1="213.0" x2="90.0" y2="166.0" stroke="#64748b" stroke-width="1.5" marker-end="url(#ok)"/>
+<rect x="58" y="118" width="64" height="46" rx="8" fill="#f3e0ee" stroke="#76456c" stroke-width="1.5"/>
+<text x="90" y="146.6" font-size="16" font-weight="600" fill="#76456c" text-anchor="middle">h</text>
+<line x1="90.0" y1="118.0" x2="90.0" y2="72.0" stroke="#64748b" stroke-width="1.5" marker-end="url(#ok)"/>
+<circle cx="90" cy="50" r="20" fill="#d5f0e1" stroke="#23634e" stroke-width="1.5"/>
+<text x="90" y="54.9" font-size="14" font-weight="600" fill="#23634e" text-anchor="middle">y</text>
+<path d="M122 130 H160 V185 H112 V166" fill="none" stroke="#76456c" stroke-width="2" marker-end="url(#okP)"/>
+<text x="168" y="160" font-size="12" font-weight="600" fill="#76456c" text-anchor="start">W_hh</text>
+<text x="235" y="148" font-size="26" font-weight="600" fill="#1f2937" text-anchor="middle">=</text>
+<rect x="270" y="122" width="40" height="38" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+<text x="290" y="145.9" font-size="14" font-weight="600" fill="#64748b" text-anchor="middle">h₀</text>
+<line x1="310.0" y1="141.0" x2="372.0" y2="141.0" stroke="#76456c" stroke-width="2" marker-end="url(#okP)"/>
+<text x="341.5" y="131" font-size="12" font-weight="600" fill="#76456c" text-anchor="middle">W_hh</text>
+<circle cx="405" cy="235" r="20" fill="#dbeafe" stroke="#2a5090" stroke-width="1.5"/>
+<text x="405" y="239.9" font-size="14" font-weight="600" fill="#2a5090" text-anchor="middle">x₁</text>
+<line x1="405.0" y1="213.0" x2="405.0" y2="166.0" stroke="#64748b" stroke-width="1.5" marker-end="url(#ok)"/>
+<rect x="373" y="118" width="64" height="46" rx="8" fill="#f3e0ee" stroke="#76456c" stroke-width="1.5"/>
+<text x="405" y="146.6" font-size="16" font-weight="600" fill="#76456c" text-anchor="middle">h₁</text>
+<line x1="405.0" y1="118.0" x2="405.0" y2="72.0" stroke="#64748b" stroke-width="1.5" marker-end="url(#ok)"/>
+<circle cx="405" cy="50" r="20" fill="#d5f0e1" stroke="#23634e" stroke-width="1.5"/>
+<text x="405" y="54.9" font-size="14" font-weight="600" fill="#23634e" text-anchor="middle">y₁</text>
+<text x="413" y="195" font-size="12" font-weight="600" fill="#2a5090" text-anchor="start">W_xh</text>
+<line x1="437.0" y1="141.0" x2="507.0" y2="141.0" stroke="#76456c" stroke-width="2" marker-end="url(#okP)"/>
+<text x="472.5" y="131" font-size="12" font-weight="600" fill="#76456c" text-anchor="middle">W_hh</text>
+<circle cx="540" cy="235" r="20" fill="#dbeafe" stroke="#2a5090" stroke-width="1.5"/>
+<text x="540" y="239.9" font-size="14" font-weight="600" fill="#2a5090" text-anchor="middle">x₂</text>
+<line x1="540.0" y1="213.0" x2="540.0" y2="166.0" stroke="#64748b" stroke-width="1.5" marker-end="url(#ok)"/>
+<rect x="508" y="118" width="64" height="46" rx="8" fill="#f3e0ee" stroke="#76456c" stroke-width="1.5"/>
+<text x="540" y="146.6" font-size="16" font-weight="600" fill="#76456c" text-anchor="middle">h₂</text>
+<line x1="540.0" y1="118.0" x2="540.0" y2="72.0" stroke="#64748b" stroke-width="1.5" marker-end="url(#ok)"/>
+<circle cx="540" cy="50" r="20" fill="#d5f0e1" stroke="#23634e" stroke-width="1.5"/>
+<text x="540" y="54.9" font-size="14" font-weight="600" fill="#23634e" text-anchor="middle">y₂</text>
+<text x="548" y="195" font-size="12" font-weight="600" fill="#2a5090" text-anchor="start">W_xh</text>
+<line x1="572.0" y1="141.0" x2="642.0" y2="141.0" stroke="#76456c" stroke-width="2" marker-end="url(#okP)"/>
+<text x="607.5" y="131" font-size="12" font-weight="600" fill="#76456c" text-anchor="middle">W_hh</text>
+<circle cx="675" cy="235" r="20" fill="#dbeafe" stroke="#2a5090" stroke-width="1.5"/>
+<text x="675" y="239.9" font-size="14" font-weight="600" fill="#2a5090" text-anchor="middle">x₃</text>
+<line x1="675.0" y1="213.0" x2="675.0" y2="166.0" stroke="#64748b" stroke-width="1.5" marker-end="url(#ok)"/>
+<rect x="643" y="118" width="64" height="46" rx="8" fill="#f3e0ee" stroke="#76456c" stroke-width="1.5"/>
+<text x="675" y="146.6" font-size="16" font-weight="600" fill="#76456c" text-anchor="middle">h₃</text>
+<line x1="675.0" y1="118.0" x2="675.0" y2="72.0" stroke="#64748b" stroke-width="1.5" marker-end="url(#ok)"/>
+<circle cx="675" cy="50" r="20" fill="#d5f0e1" stroke="#23634e" stroke-width="1.5"/>
+<text x="675" y="54.9" font-size="14" font-weight="600" fill="#23634e" text-anchor="middle">y₃</text>
+<text x="683" y="195" font-size="12" font-weight="600" fill="#2a5090" text-anchor="start">W_xh</text>
+<line x1="707.0" y1="141.0" x2="760.0" y2="141.0" stroke="#76456c" stroke-width="2" marker-end="url(#okP)"/>
+<text x="545" y="278" font-size="13" font-weight="600" fill="#1f2937" text-anchor="middle">Her adımda aynı ağırlıklar</text>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" width="720" height="320" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>Çok katmanlı algılayıcı</title>
+<defs><marker id="ok" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#64748b"/></marker><marker id="okB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2a5090"/></marker><marker id="okO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#80500c"/></marker><marker id="okG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#23634e"/></marker><marker id="okP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#76456c"/></marker></defs>
+<rect x="1" y="1" width="718" height="318" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+<line x1="132.0" y1="100.0" x2="317.0" y2="60.0" stroke="#64748b" stroke-width="1.2" marker-end="url(#ok)"/>
+<line x1="132.0" y1="100.0" x2="317.0" y2="155.0" stroke="#64748b" stroke-width="1.2" marker-end="url(#ok)"/>
+<line x1="132.0" y1="100.0" x2="317.0" y2="250.0" stroke="#64748b" stroke-width="1.2" marker-end="url(#ok)"/>
+<line x1="132.0" y1="210.0" x2="317.0" y2="60.0" stroke="#64748b" stroke-width="1.2" marker-end="url(#ok)"/>
+<line x1="132.0" y1="210.0" x2="317.0" y2="155.0" stroke="#64748b" stroke-width="1.2" marker-end="url(#ok)"/>
+<line x1="132.0" y1="210.0" x2="317.0" y2="250.0" stroke="#64748b" stroke-width="1.2" marker-end="url(#ok)"/>
+<line x1="362.0" y1="60.0" x2="547.0" y2="155.0" stroke="#64748b" stroke-width="1.2" marker-end="url(#ok)"/>
+<line x1="362.0" y1="155.0" x2="547.0" y2="155.0" stroke="#64748b" stroke-width="1.2" marker-end="url(#ok)"/>
+<line x1="362.0" y1="250.0" x2="547.0" y2="155.0" stroke="#64748b" stroke-width="1.2" marker-end="url(#ok)"/>
+<circle cx="110" cy="100" r="22" fill="#dbeafe" stroke="#2a5090" stroke-width="1.5"/>
+<text x="110" y="104.9" font-size="14" font-weight="600" fill="#2a5090" text-anchor="middle">x₁</text>
+<circle cx="110" cy="210" r="22" fill="#dbeafe" stroke="#2a5090" stroke-width="1.5"/>
+<text x="110" y="214.9" font-size="14" font-weight="600" fill="#2a5090" text-anchor="middle">x₂</text>
+<circle cx="340" cy="60" r="22" fill="#f3e0ee" stroke="#76456c" stroke-width="1.5"/>
+<text x="340" y="64.9" font-size="14" font-weight="600" fill="#76456c" text-anchor="middle">h₁</text>
+<circle cx="340" cy="155" r="22" fill="#f3e0ee" stroke="#76456c" stroke-width="1.5"/>
+<text x="340" y="159.9" font-size="14" font-weight="600" fill="#76456c" text-anchor="middle">h₂</text>
+<circle cx="340" cy="250" r="22" fill="#f3e0ee" stroke="#76456c" stroke-width="1.5"/>
+<text x="340" y="254.9" font-size="14" font-weight="600" fill="#76456c" text-anchor="middle">h₃</text>
+<circle cx="570" cy="155" r="22" fill="#d5f0e1" stroke="#23634e" stroke-width="1.5"/>
+<text x="570" y="159.9" font-size="14" font-weight="600" fill="#23634e" text-anchor="middle">o</text>
+<text x="225" y="40" font-size="14" font-weight="600" fill="#80500c" text-anchor="middle">W⁽¹⁾, b⁽¹⁾</text>
+<text x="455" y="60" font-size="14" font-weight="600" fill="#80500c" text-anchor="middle">W⁽²⁾, b⁽²⁾</text>
+<text x="110" y="300" font-size="13" font-weight="400" fill="#1f2937" text-anchor="middle">girdi</text>
+<text x="340" y="300" font-size="13" font-weight="400" fill="#1f2937" text-anchor="middle">h = g(b⁽¹⁾ + W⁽¹⁾x)</text>
+<text x="590" y="300" font-size="13" font-weight="400" fill="#1f2937" text-anchor="middle">f(x) = o(b⁽²⁾ + W⁽²⁾h)</text>
+</svg>

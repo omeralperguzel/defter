@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 340" width="800" height="340" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>CLIP</title>
+<defs><marker id="ok" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#64748b"/></marker><marker id="okB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2a5090"/></marker><marker id="okO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#80500c"/></marker><marker id="okG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#23634e"/></marker><marker id="okP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#76456c"/></marker></defs>
+<rect x="1" y="1" width="798" height="338" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="200" y="28" font-size="15" font-weight="600" fill="#1f2937" text-anchor="middle">Eğitim</text>
+<text x="610" y="28" font-size="15" font-weight="600" fill="#1f2937" text-anchor="middle">Sıfır örnekle sınıflandırma</text>
+<line x1="400.0" y1="20.0" x2="400.0" y2="320.0" stroke="#cbd5e1" stroke-width="1.5"/>
+<rect x="20" y="160" width="90" height="60" rx="8" fill="#dbeafe" stroke="#2a5090" stroke-width="1.5"/>
+<text x="65" y="186.55" font-size="13" font-weight="600" fill="#2a5090" text-anchor="middle">görüntü</text>
+<text x="65" y="202.55" font-size="13" font-weight="600" fill="#2a5090" text-anchor="middle">kodlayıcı</text>
+<rect x="190" y="45" width="140" height="36" rx="8" fill="#f3e0ee" stroke="#76456c" stroke-width="1.5"/>
+<text x="260" y="67.55" font-size="13" font-weight="600" fill="#76456c" text-anchor="middle">metin kodlayıcı</text>
+<line x1="110.0" y1="190.0" x2="157.0" y2="137.0" stroke="#2a5090" stroke-width="1.1" marker-end="url(#okB)"/>
+<text x="172" y="142" font-size="14" font-weight="600" fill="#2a5090" text-anchor="middle">I₁</text>
+<line x1="260.0" y1="82.0" x2="210.0" y2="100.0" stroke="#76456c" stroke-width="1.1" marker-end="url(#okP)"/>
+<text x="210" y="114" font-size="14" font-weight="600" fill="#76456c" text-anchor="middle">T₁</text>
+<line x1="110.0" y1="190.0" x2="157.0" y2="177.0" stroke="#2a5090" stroke-width="1.1" marker-end="url(#okB)"/>
+<text x="172" y="182" font-size="14" font-weight="600" fill="#2a5090" text-anchor="middle">I₂</text>
+<line x1="260.0" y1="82.0" x2="250.0" y2="100.0" stroke="#76456c" stroke-width="1.1" marker-end="url(#okP)"/>
+<text x="250" y="114" font-size="14" font-weight="600" fill="#76456c" text-anchor="middle">T₂</text>
+<line x1="110.0" y1="190.0" x2="157.0" y2="217.0" stroke="#2a5090" stroke-width="1.1" marker-end="url(#okB)"/>
+<text x="172" y="222" font-size="14" font-weight="600" fill="#2a5090" text-anchor="middle">I₃</text>
+<line x1="260.0" y1="82.0" x2="290.0" y2="100.0" stroke="#76456c" stroke-width="1.1" marker-end="url(#okP)"/>
+<text x="290" y="114" font-size="14" font-weight="600" fill="#76456c" text-anchor="middle">T₃</text>
+<line x1="110.0" y1="190.0" x2="157.0" y2="257.0" stroke="#2a5090" stroke-width="1.1" marker-end="url(#okB)"/>
+<text x="172" y="262" font-size="14" font-weight="600" fill="#2a5090" text-anchor="middle">I₄</text>
+<line x1="260.0" y1="82.0" x2="330.0" y2="100.0" stroke="#76456c" stroke-width="1.1" marker-end="url(#okP)"/>
+<text x="330" y="114" font-size="14" font-weight="600" fill="#76456c" text-anchor="middle">T₄</text>
+<rect x="190" y="120" width="40" height="40" fill="#fdecc8" stroke="#80500c" stroke-width="1.2"/>
+<rect x="230" y="120" width="40" height="40" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+<rect x="270" y="120" width="40" height="40" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+<rect x="310" y="120" width="40" height="40" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+<rect x="190" y="160" width="40" height="40" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+<rect x="230" y="160" width="40" height="40" fill="#fdecc8" stroke="#80500c" stroke-width="1.2"/>
+<rect x="270" y="160" width="40" height="40" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+<rect x="310" y="160" width="40" height="40" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+<rect x="190" y="200" width="40" height="40" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+<rect x="230" y="200" width="40" height="40" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+<rect x="270" y="200" width="40" height="40" fill="#fdecc8" stroke="#80500c" stroke-width="1.2"/>
+<rect x="310" y="200" width="40" height="40" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+<rect x="190" y="240" width="40" height="40" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+<rect x="230" y="240" width="40" height="40" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+<rect x="270" y="240" width="40" height="40" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+<rect x="310" y="240" width="40" height="40" fill="#fdecc8" stroke="#80500c" stroke-width="1.2"/>
+<text x="270" y="304" font-size="12" font-weight="400" fill="#1f2937" text-anchor="middle">köşegen: doğru çiftler yüksek, ötekiler düşük</text>
+<rect x="430" y="60" width="175" height="110" rx="8" fill="#f3e0ee" stroke="#76456c" stroke-width="1.5"/>
+<text x="517.5" y="103.55" font-size="13" font-weight="600" fill="#76456c" text-anchor="middle">“a photo of a kedi”</text>
+<text x="517.5" y="119.55" font-size="13" font-weight="600" fill="#76456c" text-anchor="middle">“a photo of a köpek”</text>
+<text x="517.5" y="135.55" font-size="13" font-weight="600" fill="#76456c" text-anchor="middle">“a photo of a uçak”</text>
+<line x1="605.0" y1="115.0" x2="627.0" y2="115.0" stroke="#64748b" stroke-width="1.5" marker-end="url(#ok)"/>
+<rect x="630" y="90" width="75" height="50" rx="8" fill="#f3e0ee" stroke="#76456c" stroke-width="1.5"/>
+<text x="667.5" y="111.7" font-size="12" font-weight="600" fill="#76456c" text-anchor="middle">metin</text>
+<text x="667.5" y="126.7" font-size="12" font-weight="600" fill="#76456c" text-anchor="middle">kodl.</text>
+<line x1="705.0" y1="115.0" x2="722.0" y2="115.0" stroke="#64748b" stroke-width="1.5" marker-end="url(#ok)"/>
+<rect x="725" y="72" width="45" height="26" rx="3" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+<text x="747.5" y="89.2" font-size="12" font-weight="600" fill="#64748b" text-anchor="middle">0,12</text>
+<rect x="725" y="104" width="45" height="26" rx="3" fill="#fdecc8" stroke="#80500c" stroke-width="1.5"/>
+<text x="747.5" y="121.2" font-size="12" font-weight="600" fill="#80500c" text-anchor="middle">0,81</text>
+<rect x="725" y="136" width="45" height="26" rx="3" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+<text x="747.5" y="153.2" font-size="12" font-weight="600" fill="#64748b" text-anchor="middle">0,07</text>
+<rect x="430" y="220" width="175" height="50" rx="8" fill="#dbeafe" stroke="#2a5090" stroke-width="1.5"/>
+<text x="517.5" y="249.55" font-size="13" font-weight="600" fill="#2a5090" text-anchor="middle">köpek görüntüsü</text>
+<line x1="605.0" y1="245.0" x2="627.0" y2="245.0" stroke="#64748b" stroke-width="1.5" marker-end="url(#ok)"/>
+<rect x="630" y="220" width="75" height="50" rx="8" fill="#dbeafe" stroke="#2a5090" stroke-width="1.5"/>
+<text x="667.5" y="241.7" font-size="12" font-weight="600" fill="#2a5090" text-anchor="middle">görüntü</text>
+<text x="667.5" y="256.7" font-size="12" font-weight="600" fill="#2a5090" text-anchor="middle">kodl.</text>
+<path d="M705 245 H747 V172" fill="none" stroke="#2a5090" stroke-width="1.6" marker-end="url(#okB)"/>
+<text x="600" y="304" font-size="14" font-weight="600" fill="#80500c" text-anchor="middle">en benzer tümce: “köpek”</text>
+</svg>

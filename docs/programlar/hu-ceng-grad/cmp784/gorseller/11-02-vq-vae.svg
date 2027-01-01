@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 330" width="800" height="330" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>VQ-VAE</title>
+<defs><marker id="ok" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#64748b"/></marker><marker id="okB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2a5090"/></marker><marker id="okO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#80500c"/></marker><marker id="okG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#23634e"/></marker><marker id="okP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#76456c"/></marker></defs>
+<rect x="1" y="1" width="798" height="328" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+<rect x="25" y="120" width="70" height="70" rx="8" fill="#dbeafe" stroke="#2a5090" stroke-width="1.5"/>
+<text x="60" y="161.3" font-size="18" font-weight="600" fill="#2a5090" text-anchor="middle">x</text>
+<line x1="96.0" y1="155.0" x2="123.0" y2="155.0" stroke="#64748b" stroke-width="1.5" marker-end="url(#ok)"/>
+<rect x="125" y="125" width="90" height="60" rx="8" fill="#f3e0ee" stroke="#76456c" stroke-width="1.5"/>
+<text x="170" y="159.55" font-size="13" font-weight="600" fill="#76456c" text-anchor="middle">kodlayıcı</text>
+<line x1="216.0" y1="155.0" x2="243.0" y2="155.0" stroke="#64748b" stroke-width="1.5" marker-end="url(#ok)"/>
+<text x="290" y="105" font-size="14" font-weight="600" fill="#76456c" text-anchor="middle">E(x)</text>
+<rect x="247" y="113" width="27" height="27" rx="3" fill="#f3e0ee" stroke="#76456c" stroke-width="1.5"/>
+<rect x="276" y="113" width="27" height="27" rx="3" fill="#f3e0ee" stroke="#76456c" stroke-width="1.5"/>
+<rect x="305" y="113" width="27" height="27" rx="3" fill="#f3e0ee" stroke="#76456c" stroke-width="1.5"/>
+<rect x="247" y="142" width="27" height="27" rx="3" fill="#f3e0ee" stroke="#76456c" stroke-width="1.5"/>
+<rect x="276" y="142" width="27" height="27" rx="3" fill="#f3e0ee" stroke="#76456c" stroke-width="1.5"/>
+<rect x="305" y="142" width="27" height="27" rx="3" fill="#f3e0ee" stroke="#76456c" stroke-width="1.5"/>
+<rect x="247" y="171" width="27" height="27" rx="3" fill="#f3e0ee" stroke="#76456c" stroke-width="1.5"/>
+<rect x="276" y="171" width="27" height="27" rx="3" fill="#f3e0ee" stroke="#76456c" stroke-width="1.5"/>
+<rect x="305" y="171" width="27" height="27" rx="3" fill="#f3e0ee" stroke="#76456c" stroke-width="1.5"/>
+<line x1="337.0" y1="155.0" x2="378.0" y2="155.0" stroke="#64748b" stroke-width="1.5" marker-end="url(#ok)"/>
+<rect x="382" y="111" width="29" height="29" fill="#fdecc8" stroke="#80500c" stroke-width="1.2"/>
+<text x="396.5" y="130.05" font-size="13" font-weight="600" fill="#80500c" text-anchor="middle">3</text>
+<rect x="411" y="111" width="29" height="29" fill="#fdecc8" stroke="#80500c" stroke-width="1.2"/>
+<text x="425.5" y="130.05" font-size="13" font-weight="600" fill="#80500c" text-anchor="middle">1</text>
+<rect x="440" y="111" width="29" height="29" fill="#fdecc8" stroke="#80500c" stroke-width="1.2"/>
+<text x="454.5" y="130.05" font-size="13" font-weight="600" fill="#80500c" text-anchor="middle">1</text>
+<rect x="382" y="140" width="29" height="29" fill="#fdecc8" stroke="#80500c" stroke-width="1.2"/>
+<text x="396.5" y="159.05" font-size="13" font-weight="600" fill="#80500c" text-anchor="middle">3</text>
+<rect x="411" y="140" width="29" height="29" fill="#fdecc8" stroke="#80500c" stroke-width="1.2"/>
+<text x="425.5" y="159.05" font-size="13" font-weight="600" fill="#80500c" text-anchor="middle">7</text>
+<rect x="440" y="140" width="29" height="29" fill="#fdecc8" stroke="#80500c" stroke-width="1.2"/>
+<text x="454.5" y="159.05" font-size="13" font-weight="600" fill="#80500c" text-anchor="middle">2</text>
+<rect x="382" y="169" width="29" height="29" fill="#fdecc8" stroke="#80500c" stroke-width="1.2"/>
+<text x="396.5" y="188.05" font-size="13" font-weight="600" fill="#80500c" text-anchor="middle">5</text>
+<rect x="411" y="169" width="29" height="29" fill="#fdecc8" stroke="#80500c" stroke-width="1.2"/>
+<text x="425.5" y="188.05" font-size="13" font-weight="600" fill="#80500c" text-anchor="middle">5</text>
+<rect x="440" y="169" width="29" height="29" fill="#fdecc8" stroke="#80500c" stroke-width="1.2"/>
+<text x="454.5" y="188.05" font-size="13" font-weight="600" fill="#80500c" text-anchor="middle">2</text>
+<text x="425" y="222" font-size="13" font-weight="600" fill="#80500c" text-anchor="middle">indis ızgarası</text>
+<rect x="330" y="30" width="21" height="40" rx="3" fill="#fdecc8" stroke="#80500c" stroke-width="1.5"/>
+<text x="340.5" y="53.85" font-size="11" font-weight="600" fill="#80500c" text-anchor="middle">1</text>
+<rect x="355" y="30" width="21" height="40" rx="3" fill="#fdecc8" stroke="#80500c" stroke-width="1.5"/>
+<text x="365.5" y="53.85" font-size="11" font-weight="600" fill="#80500c" text-anchor="middle">2</text>
+<rect x="380" y="30" width="21" height="40" rx="3" fill="#fdecc8" stroke="#80500c" stroke-width="1.5"/>
+<text x="390.5" y="53.85" font-size="11" font-weight="600" fill="#80500c" text-anchor="middle">3</text>
+<rect x="405" y="30" width="21" height="40" rx="3" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+<text x="415.5" y="53.85" font-size="11" font-weight="600" fill="#64748b" text-anchor="middle">4</text>
+<rect x="430" y="30" width="21" height="40" rx="3" fill="#fdecc8" stroke="#80500c" stroke-width="1.5"/>
+<text x="440.5" y="53.85" font-size="11" font-weight="600" fill="#80500c" text-anchor="middle">5</text>
+<rect x="455" y="30" width="21" height="40" rx="3" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+<text x="465.5" y="53.85" font-size="11" font-weight="600" fill="#64748b" text-anchor="middle">6</text>
+<rect x="480" y="30" width="21" height="40" rx="3" fill="#fdecc8" stroke="#80500c" stroke-width="1.5"/>
+<text x="490.5" y="53.85" font-size="11" font-weight="600" fill="#80500c" text-anchor="middle">7</text>
+<rect x="505" y="30" width="21" height="40" rx="3" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+<text x="515.5" y="53.85" font-size="11" font-weight="600" fill="#64748b" text-anchor="middle">8</text>
+<text x="300" y="56" font-size="13" font-weight="600" fill="#80500c" text-anchor="end">kod kitabı</text>
+<line x1="425.0" y1="72.0" x2="425.0" y2="108.0" stroke="#80500c" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#okO)"/>
+<text x="435" y="94" font-size="12" font-weight="400" fill="#1f2937" text-anchor="start">en yakın</text>
+<line x1="471.0" y1="155.0" x2="513.0" y2="155.0" stroke="#64748b" stroke-width="1.5" marker-end="url(#ok)"/>
+<rect x="517" y="113" width="27" height="27" rx="3" fill="#fdecc8" stroke="#80500c" stroke-width="1.5"/>
+<rect x="546" y="113" width="27" height="27" rx="3" fill="#fdecc8" stroke="#80500c" stroke-width="1.5"/>
+<rect x="575" y="113" width="27" height="27" rx="3" fill="#fdecc8" stroke="#80500c" stroke-width="1.5"/>
+<rect x="517" y="142" width="27" height="27" rx="3" fill="#fdecc8" stroke="#80500c" stroke-width="1.5"/>
+<rect x="546" y="142" width="27" height="27" rx="3" fill="#fdecc8" stroke="#80500c" stroke-width="1.5"/>
+<rect x="575" y="142" width="27" height="27" rx="3" fill="#fdecc8" stroke="#80500c" stroke-width="1.5"/>
+<rect x="517" y="171" width="27" height="27" rx="3" fill="#fdecc8" stroke="#80500c" stroke-width="1.5"/>
+<rect x="546" y="171" width="27" height="27" rx="3" fill="#fdecc8" stroke="#80500c" stroke-width="1.5"/>
+<rect x="575" y="171" width="27" height="27" rx="3" fill="#fdecc8" stroke="#80500c" stroke-width="1.5"/>
+<text x="560" y="105" font-size="14" font-weight="600" fill="#80500c" text-anchor="middle">e</text>
+<line x1="606.0" y1="155.0" x2="631.0" y2="155.0" stroke="#64748b" stroke-width="1.5" marker-end="url(#ok)"/>
+<rect x="633" y="125" width="80" height="60" rx="8" fill="#d5f0e1" stroke="#23634e" stroke-width="1.5"/>
+<text x="673" y="159.55" font-size="13" font-weight="600" fill="#23634e" text-anchor="middle">kod çöz.</text>
+<line x1="714.0" y1="155.0" x2="731.0" y2="155.0" stroke="#64748b" stroke-width="1.5" marker-end="url(#ok)"/>
+<rect x="733" y="125" width="48" height="60" rx="8" fill="#dbeafe" stroke="#2a5090" stroke-width="1.5"/>
+<text x="757" y="161.3" font-size="18" font-weight="600" fill="#2a5090" text-anchor="middle">x̂</text>
+<path d="M560 205 V262 H290 V205" fill="none" stroke="#23634e" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#okG)"/>
+<text x="425" y="282" font-size="13" font-weight="600" fill="#23634e" text-anchor="middle">düz geçiş: gradyan olduğu gibi kopyalanır</text>
+<text x="425" y="308" font-size="13" font-weight="400" fill="#1f2937" text-anchor="middle">2. aşama: indis ızgarasında özbağlanımlı önsel eğitilir</text>
+</svg>

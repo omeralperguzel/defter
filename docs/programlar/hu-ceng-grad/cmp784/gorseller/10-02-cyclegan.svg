@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" width="760" height="300" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>CycleGAN</title>
+<defs><marker id="ok" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#64748b"/></marker><marker id="okB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2a5090"/></marker><marker id="okO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#80500c"/></marker><marker id="okG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#23634e"/></marker><marker id="okP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#76456c"/></marker></defs>
+<rect x="1" y="1" width="758" height="298" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+<rect x="150" y="105" width="100" height="70" rx="8" fill="#dbeafe" stroke="#2a5090" stroke-width="1.5"/>
+<text x="200" y="145.6" font-size="16" font-weight="600" fill="#2a5090" text-anchor="middle">X: at</text>
+<rect x="510" y="105" width="100" height="70" rx="8" fill="#fdecc8" stroke="#80500c" stroke-width="1.5"/>
+<text x="560" y="145.6" font-size="16" font-weight="600" fill="#80500c" text-anchor="middle">Y: zebra</text>
+<path d="M252 120 C330 70 430 70 507 118" fill="none" stroke="#23634e" stroke-width="2.4" marker-end="url(#okG)"/>
+<text x="380" y="72" font-size="15" font-weight="600" fill="#23634e" text-anchor="middle">G: X → Y</text>
+<path d="M508 162 C430 212 330 212 253 164" fill="none" stroke="#76456c" stroke-width="2.4" marker-end="url(#okP)"/>
+<text x="380" y="222" font-size="15" font-weight="600" fill="#76456c" text-anchor="middle">F: Y → X</text>
+<line x1="150.0" y1="140.0" x2="98.0" y2="140.0" stroke="#64748b" stroke-width="1.5" marker-end="url(#ok)"/>
+<circle cx="75" cy="140" r="22" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+<text x="75" y="144.55" font-size="13" font-weight="600" fill="#64748b" text-anchor="middle">D_X</text>
+<line x1="610.0" y1="140.0" x2="660.0" y2="140.0" stroke="#64748b" stroke-width="1.5" marker-end="url(#ok)"/>
+<circle cx="685" cy="140" r="22" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+<text x="685" y="144.55" font-size="13" font-weight="600" fill="#64748b" text-anchor="middle">D_Y</text>
+<text x="380" y="136" font-size="15" font-weight="600" fill="#1f2937" text-anchor="middle">F(G(x)) ≈ x</text>
+<text x="380" y="158" font-size="15" font-weight="600" fill="#1f2937" text-anchor="middle">G(F(y)) ≈ y</text>
+<text x="380" y="272" font-size="13" font-weight="400" fill="#1f2937" text-anchor="middle">Ayırıcılar kümeye benzemeyi, döngü kaybı girdiyle ilgiyi sağlar</text>
+</svg>
